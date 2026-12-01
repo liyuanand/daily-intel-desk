@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:26:18.429Z",
+  "generatedAt": "2026-12-01T02:08:07.621Z",
   "status": "ok",
   "failedSources": [],
   "ai": {
@@ -7,7 +7,7 @@
     "status": "ok",
     "model": "deepseek-chat",
     "analyzed": 12,
-    "reused": 25
+    "reused": 17
   },
   "categories": {
     "ai": "AI 实操",
@@ -194,14 +194,77 @@
       "priority": 89
     },
     {
-      "id": "bff1c51cc215",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "id": "08654c12bf15",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "category": "industry",
+      "source": "MIT Technology Review",
+      "sourceFeed": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "publishedAt": "2026-11-30T13:00:00.000Z",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 82,
+      "opportunity": 67,
+      "priority": 80
+    },
+    {
+      "id": "764b97b04e88",
+      "title": "AI learns from us. How can we learn from AI?",
+      "category": "industry",
+      "source": "MIT Technology Review",
+      "sourceFeed": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction R",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 82,
+      "opportunity": 67,
+      "priority": 80
+    },
+    {
+      "id": "311197bf6929",
+      "title": "Best Buy will officially sell physical media in stores again",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "publishedAt": "2026-11-30T00:53:27.000Z",
-      "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 165 # Comments: 89",
+      "link": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "publishedAt": "2026-11-30T22:58:26.000Z",
+      "summary": "Article URL: https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/ Comments URL: https://news.ycombinator.com/item?id=50707866 Points: 145 # Comments: 83",
+      "actionSteps": [
+        "定义付费客户和高频痛点",
+        "在 48 小时内做一个可售卖的最小方案",
+        "先访谈 5 位潜在客户，再决定是否投入"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 58,
+      "opportunity": 92,
+      "priority": 79
+    },
+    {
+      "id": "cca000f6b00f",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://cirg.org/statements/1/?dedupe",
+      "publishedAt": "2026-11-30T22:55:32.000Z",
+      "summary": "Article URL: https://cirg.org/statements/1/?dedupe Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 300 # Comments: 201",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -213,14 +276,14 @@
       "priority": 79
     },
     {
-      "id": "d2d2f78d4296",
-      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "id": "953a5811fd69",
+      "title": "Opus 5.5 is the most condescending model",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://health.clevelandclinic.org/ozempic-babies",
-      "publishedAt": "2026-11-29T23:42:42.000Z",
-      "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies Comments URL: https://news.ycombinator.com/item?id=50693701 Points: 182 # Comments: 135",
+      "link": "https://micjm.com/blog/opus-5.5-most-condescending/",
+      "publishedAt": "2026-11-30T22:54:47.000Z",
+      "summary": "Article URL: https://micjm.com/blog/opus-5.5-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=50707829 Points: 60 # Comments: 62",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -232,14 +295,14 @@
       "priority": 79
     },
     {
-      "id": "ba7e4e05a7c0",
-      "title": "Claude and I found a dwarf planet candidate",
+      "id": "7b01205b9cf0",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "publishedAt": "2026-11-29T23:39:37.000Z",
-      "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 326 # Comments: 136",
+      "link": "https://bel.belfortlabs.com/",
+      "publishedAt": "2026-11-30T22:27:19.000Z",
+      "summary": "Article URL: https://bel.belfortlabs.com/ Comments URL: https://news.ycombinator.com/item?id=50707490 Points: 39 # Comments: 12",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -251,14 +314,14 @@
       "priority": 79
     },
     {
-      "id": "12a3e9db5bea",
-      "title": "Porting Old Llamasoft Games to iOS",
+      "id": "80679bd01cfa",
+      "title": "ItaliaCiv",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-      "publishedAt": "2026-11-29T23:37:49.000Z",
-      "summary": "Article URL: https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/ Comments URL: https://news.ycombinator.com/item?id=50693631 Points: 34 # Comments: 7",
+      "link": "https://italiaciv.it/",
+      "publishedAt": "2026-11-30T22:18:48.000Z",
+      "summary": "Article URL: https://italiaciv.it/ Comments URL: https://news.ycombinator.com/item?id=50707363 Points: 64 # Comments: 5",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -270,14 +333,14 @@
       "priority": 79
     },
     {
-      "id": "36bb40e8c7e2",
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "id": "c8e3a76d5cfb",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "publishedAt": "2026-11-29T23:36:54.000Z",
-      "summary": "Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/ Comments URL: https://news.ycombinator.com/item?id=50693623 Points: 88 # Comments: ",
+      "link": "https://usb2shell.com/",
+      "publishedAt": "2026-11-30T21:26:04.000Z",
+      "summary": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 123 # Comments: 46",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -289,33 +352,14 @@
       "priority": 79
     },
     {
-      "id": "c8667f0c5b8d",
-      "title": "Self-hosted software development factory",
+      "id": "814309aca308",
+      "title": "Behringer shuts down its German development center after 37 Years",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "publishedAt": "2026-11-29T23:36:19.000Z",
-      "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 159 # Comments: 65",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
-      "id": "595ecc5724d4",
-      "title": "Post-quantum encryption adoption",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://radar.cloudflare.com/post-quantum",
-      "publishedAt": "2026-11-29T23:31:48.000Z",
-      "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 237 # Comments: 109",
+      "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "publishedAt": "2026-11-30T20:35:08.000Z",
+      "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 219 # Comments: 134",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -358,57 +402,36 @@
       }
     },
     {
-      "id": "b2d82cecd4e8",
-      "title": "韩国“亚洲最大”GW 级数据中心动工，消息称 Anthropic 有意租赁",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/465.htm",
-      "publishedAt": "2026-11-30T07:40:15.000Z",
-      "summary": "IT之家 11 月 30 日消息，据韩联社当地时间 28 日报道，该国财阀 GS Group 同日在江原道东海市举行了“东海 GS AI 数据中心开工仪式”。 这是韩国“三大超级项目”计划下首个动工的 GW 级数据中心，号称“亚洲最大”。韩国总统李在明也出席了这一仪式。 图源：Pexels GS Group 计划分 2 阶段、每阶段 1.2GW 建成共计 2.4GW 的 AI 数据中心，建筑与算力投资合计达 120 万亿韩元 （IT之家",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "10e83175386b",
-      "title": "豆包工作独家接入即梦插件：对话就能创作视频，电脑、手机端均可用",
+      "id": "09b41566cb09",
+      "title": "上海：鼓励脑机接口与人形机器人融合的产品解决方案",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/451.htm",
-      "publishedAt": "2026-11-30T07:33:35.000Z",
-      "summary": "IT之家 11 月 30 日消息，豆包工作今天（30 日）下午宣布接入即梦插件，用户可通过对话直连即梦 Web 专业画布， 支持 3D 导演台、深度动作捕捉、智能粗剪等多项专业能力，电脑、手机端均可使用 。调用即梦短剧创作插件还能一键使用即梦短剧成熟工作流，内置剧本模型 DreamScript 等能力，支持批量生成多集内容。 据IT之家了解，就在本月 27 日，豆包工作独家接入剪映官方插件，一句话就能剪辑视频。 豆包工作是豆包面向生产力",
+      "link": "https://www.ithome.com/1/034/819.htm",
+      "publishedAt": "2026-12-01T01:57:23.000Z",
+      "summary": "IT之家 12 月 1 日消息，上海市科学技术委员会副主任屈炜在《新型工业化》期刊发表《培育发展脑机接口未来产业，推动形成新经济增长点》一文。文中提到，聚焦脑机接口长期生物相容性问题，一方面，支持脑机接口企业联合高校、科研院所面向柔性电极等器件长期有效性问题，开展科学研究。另一方面，支持检测机构开展脑机接口电极材料生物相容性检测标准研究及能力建设。 IT之家获悉，文中提到，聚焦缺乏高质量脑电数据问题，积极推进国家级脑机数据平台建设，构建",
       "actionSteps": [
         "找到两个独立数据源交叉验证",
-        "先做 15 秒分镜，分别验证画面、口播和字幕",
+        "拆分受益与受损环节",
         "跟踪接下来 30 天的关键指标"
       ],
       "tags": [
         "AI",
-        "视频"
+        "机器人"
       ],
       "trust": 58,
       "opportunity": 67,
       "priority": 70
     },
     {
-      "id": "8108fb4ea9b8",
-      "title": "12 月 1 日起进口小客车上牌可线上一站办理，5 项交管便民利企新措施全国推行",
+      "id": "333542e659a2",
+      "title": "一加 Turbo 7 系列手机官宣本月发布：定位“史上最强 Turbo”",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/450.htm",
-      "publishedAt": "2026-11-30T07:32:04.000Z",
-      "summary": "IT之家 11 月 30 日消息，进口小客车新车上牌“一件事”等 5 项公安交管便民利企改革新措施，将自 12 月 1 日起在全国全面推行。 推行进口小客车新车上牌“一件事” 。在与税务、金融监管等部门共享车辆销售发票、购置税、保险等信息，实现国产小客车新车上牌“一件事”基础上，进一步加强与市场监管部门信息联网，共享进口小客车预查验信息。群众购买进口小客车后，可通过“交管 12123”App，网上一站办结所有选号上牌业务，不再需要到办事",
+      "link": "https://www.ithome.com/1/034/817.htm",
+      "publishedAt": "2026-12-01T01:56:47.000Z",
+      "summary": "IT之家 12 月 1 日消息，一加手机今日正式宣布，一加 Turbo 7 系列将于本月登场，官方宣传语为“掀起 Turbo 性能新风暴”。这是继数字系列、Ace 系列之后，一加 2026 年产品布局的最后一款新品，一加中国区总裁李杰将其定义为“史上最强 Turbo”。 从一加同步放出的预热海报看，Turbo 7 系列采用横向大矩阵镜头模组，模组边缘为弧度较大的圆角过渡，右侧疑似留有散热风道结构。外界解读认为新机可能引入主动散热设计，若",
       "actionSteps": [
         "找到两个独立数据源交叉验证",
         "拆分受益与受损环节",
@@ -420,17 +443,182 @@
       "priority": 70
     },
     {
-      "id": "ff0e2cd251fe",
-      "title": "年薪 40 万美元的谷歌电气工程师自述：AI 时代我们被忽视了",
+      "id": "00e566b63eee",
+      "title": "“手搓代码时代已结束”：微软 Copilot 负责人称未来编程会“说人话”就行，推荐试用 Claude Code 等",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/034/816.htm",
+      "publishedAt": "2026-12-01T01:54:02.000Z",
+      "summary": "IT之家 12 月 1 日消息，科技媒体 Windows Latest 今天（12 月 1 日）发布博文，报道称微软 Copilot 负责人查尔斯 · 拉曼纳（Charles Lamanna）近日表示， 逐行读写代码的时代已经过去，未来开发者将更多通过自然语言向 AI 描述软件需求，由系统自动生成并转换为可运行代码。 拉曼纳认为，这一转变过程，类似于汇编语言逐渐被高级编程语言取代。他指出，随着 AI 编程工具不断成熟，掌握具体编程语法的",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "a7d8e3ad390f",
+      "title": "超原定目标：鸿蒙智行享界 G9 汽车 11 月 ToC 交付破 6000 台，成交均价破 50 万元",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/034/815.htm",
+      "publishedAt": "2026-12-01T01:51:54.000Z",
+      "summary": "IT之家 12 月 1 日消息，华为智选车产品总监（享界系列）彭磊今日发文，宣布鸿蒙智行享界 G9 在 11 月的 ToC 交付数据达到了 6084 辆 ，超过了月初制定的交付 5000 辆目标， 成交均价超过 50 万元 。 据IT之家此前报道， 鸿蒙智行首款科技豪华硬派 SUV 享界 G9 已于今年 8 月上市发布 。该车首发搭载鸿蒙智行智能全地形系统、800V 全主动可断开稳定杆、自适应牙嵌式差速锁等硬核配置，去露营还能升起电动顶",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [
+        "新能源"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "ad62838e5feb",
+      "title": "消息称明年某款阔直板新机屏幕、自研芯、影像都是“真旗舰”，预计为小米旗下",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/034/814.htm",
+      "publishedAt": "2026-12-01T01:50:56.000Z",
+      "summary": "IT之家 12 月 1 日消息，博主 @数码闲聊站 今天（1 日）上午发文爆料，正在“积极打磨中”的明年的某款阔直板手机 定位更高 ，并拥有“ 真旗舰屏 + 真旗舰自研芯 + 真旗舰影像 ”。 该博主的配图是华为 Pura X View 手机，不过结合其以往爆料习惯及此次评论区的讨论，预计新机属于小米旗下。 据IT之家此前报道， 小米阔直板手机此前被曝已开屏 ，目前早期方案是 6.3-6.4 英寸 ±，屏幕比例 16:9，采用 1mm±",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "bff0cba831b1",
+      "title": "歼 10 双座外贸版战斗机首次亮相中国航展，命名歼-10CSE",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/034/813.htm",
+      "publishedAt": "2026-12-01T01:47:42.000Z",
+      "summary": "IT之家 12 月 1 日消息，据央视军事今日报道，歼 10 双座外贸版战斗机首次亮相中国航展。 歼-10CSE 战斗机模型 将亮相本届中国航展。这款战机是歼-10 双座外贸版，相比歼-10C，该机机背高高隆起空间变大，机腹挂点也明显增多。 IT之家查询获悉，歼 10 单座外贸版 —— 歼-10CE 于 2024 年首次亮相中国航展， 是我国自主研制的全天候、单发、单座、多用途战斗机 ，具有强大的体系协同作战、强电磁对抗环境下先进的超视",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "e9ff0610a3b1",
+      "title": "苹果升级对 OpenAI 的诉讼，指控前高管唐坦离职前拷贝了数万份机密文件",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/034/811.htm",
+      "publishedAt": "2026-12-01T01:43:21.000Z",
+      "summary": "IT之家 12 月 1 日消息，苹果正在升级和 OpenAI 的法律纠纷，于当地时间周一提交了修改诉状草案。 苹果在文件中指控，OpenAI 硬件负责人唐坦（Tang Tan）在 2024 年离职前不久，借助迁移助理工具， 把数万份机密文件以及他在苹果的全部工作邮箱内容复制到了一台个人 MacBook Air 上 。 苹果称，法院下令开展的证据开示，帮助取证专家查到唐坦离职之后还访问过数百份机密文件。 唐坦曾在苹果任职 24 年，担任 ",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "40d528b881c3",
+      "title": "消息称《传送门 2》游戏完整源代码泄露，含《半衰期 2：第三章》相关线索",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/034/809.htm",
+      "publishedAt": "2026-12-01T01:40:08.000Z",
+      "summary": "IT之家 12 月 1 日消息，科技媒体 TechPowerUp 今天（12 月 1 日）发布博文， 报道称《传送门 2》（Portal 2）游戏完整源代码近日在网络泄露，已由数据挖掘者 Gabe Follower 发现，部分代码副本已被上传至 GitHub。 IT之家曾于今年 8 月报道， 一份容量约 12TB 的 Steam2 存档泄露 ，文件时间跨度从 2003 年至 2013 年，包含《传送门 2》、《求生之路》及《CSGO》的",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "2d4c48fb521f",
+      "title": "苹果称 OpenAI 涉嫌窃取其至少 481 项商业机密，且这个数字只是“冰山一角”",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/447.htm",
-      "publishedAt": "2026-11-30T07:22:33.000Z",
-      "summary": "IT之家 11 月 30 日消息，本文为口述文章，内容整理自加利福尼亚州 38 岁谷歌电气工程师尼基拉 · 波图库奇（Nikhila Pothukuchi）的《商业内幕》访谈，原文经过精简与润色，保证表述清晰。 时光飞逝。我从事电气与电子工程行业已经大约 12 年，先后任职于英特尔、微软，现在在谷歌工作，年薪超过 40 万美元 （IT之家注：现汇率约合 266.6 万元人民币） 。 随着 AI 需求变得愈发复杂，我负责研发的硬件系统难度",
+      "link": "https://www.ithome.com/1/034/783.htm",
+      "publishedAt": "2026-12-01T00:13:55.000Z",
+      "summary": "IT之家 12 月 1 日消息，据彭博社报道，苹果公司已经查实至少 481 项其声称被 OpenAI 通过挖角窃取的商业秘密，这家 iPhone 厂商在当地时间周一提交的法庭文件中表示，这个数字“仅仅是冰山一角”。 苹果计划更新今年七月提起的诉讼，补充更多细节。苹果指控这家 ChatGPT 开发企业有组织地通过应聘人员和入职员工，窃取其在硬件与设计方面的商业秘密。 苹果的代理律师表示，随着证据进一步核查，预计还会发现更多泄密事项。 IT",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "81714b936e69",
+      "title": "工程师被谷歌误封号，皮查伊承诺改进自动化账户封禁机制",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/034/782.htm",
+      "publishedAt": "2026-12-01T00:10:18.000Z",
+      "summary": "IT之家 12 月 1 日消息，据《商业内幕》报道，一名软件工程师遭谷歌封号的经历近日引发广泛关注。谷歌 CEO 桑达尔 · 皮查伊对此作出承诺：公司将采取措施，避免类似事件再次发生。 当地时间 11 月 29 日，皮查伊在 X 上发文称，谷歌将 改进自动化账户封禁机制 。公司会扩大短信验证的适用范围，让被锁定账户的用户能够 通过短信验证重新获得访问权限 。 此前，AI 智能体初创公司 Railway 的技术支持工程师诺亚 · 邓纳根在",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "画出触发器、数据、决策和输出四段流程",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI",
+        "自动化",
+        "创业"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "c82d5c8b426d",
+      "title": "苹果 macOS 27.3 开发者预览版 Beta 3 发布：精细化管理隐私权限、Siri AI 开放视频架构域",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/034/779.htm",
+      "publishedAt": "2026-12-01T00:03:15.000Z",
+      "summary": "IT之家 12 月 1 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 开发者预览版 Beta 3 更新（内部版本号：26C5056a），本次更新距离上次发布 Beta / RC 间隔 14 天。 IT之家查询苹果官方更新日志，macOS 27.3 开发者预览版 Beta 3 重点强化隐私权限管理、Siri 人工智能集成与多用户订阅能力。 其中，“设备控制和数据访问”被拆分为“系统和应用保护覆盖”及“辅助功能”两项设置",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "先做 15 秒分镜，分别验证画面、口播和字幕",
         "记录成本、耗时和可复用模板"
       ],
       "tags": [
@@ -442,14 +630,83 @@
       "priority": 70
     },
     {
-      "id": "25b82194ccf1",
-      "title": "集邦咨询：今年全球 AR 眼镜出货将达 131 万台，2030 年有望增至 3211 万台",
+      "id": "05c38a5c7430",
+      "title": "前以色列军官创办初创企业，用 AI+ 卫星影像技术提前识别建筑、桥梁坍塌风险",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/444.htm",
-      "publishedAt": "2026-11-30T07:19:41.000Z",
-      "summary": "IT之家 11 月 30 日消息，据集邦咨询发布的《2026 近眼显示市场趋势与技术分析》，2026 年全球 AR 眼镜出货量正式 跨越百万台门槛 ，出货量将达 131 万台，同比增长 118.2%，并有望于 2030 年 成长至 3211 万台 。随着品牌加速产品布局，市场呈现产品定位分化、整机设计优化与 AI 生态整合三大趋势，带动光引擎与光波导供应链朝向技术创新、成本改善及量产规模扩张。 IT之家从报告中获悉，2026 年 Met",
+      "link": "https://www.ithome.com/1/034/776.htm",
+      "publishedAt": "2026-11-30T23:57:13.000Z",
+      "summary": "IT之家 12 月 1 日消息，阿米特 · 赫尔曼（Amit Hellman）和德罗尔 · 沙尔夫（Dror Sharf）都曾在以色列军队服役约六年，负责借助人工智能与计算机视觉技术分析无人机和卫星拍摄的目标影像。如今，这两位前军官把同类技术转向了民用领域：预测建筑、桥梁与道路的结构损毁情况。 去年，二人联合创立了凯勒斯太空（Caelus Space）这家初创企业。公司自研的人工智能模型能够捕捉岩石、土层以及人工构筑物的微小位移，提前识",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI",
+        "创业"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "5566590e4df1",
+      "title": "从提出构想到试验分析，AI 已能自主推进化学发现",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/034/774.htm",
+      "publishedAt": "2026-11-30T23:46:48.000Z",
+      "summary": "IT之家 12 月 1 日消息，长久以来，科学研究一直遵循这套模式：一名科学家或是一支研究团队提出假说，再开展一系列实验，验证这个假说是否不成立。 如今，人工智能也能完成这套流程，至少大部分环节可以做到。 在一个月的时间里，一支人工智能团队搭配由 Molecule.one 与谷歌联合开发的自主实验室，协助研究人员锁定一个具备探索价值的化学研究方向，拟定实验方案，依托自动化实验设备完成操作，并分析实验结果。整个过程依旧离不开人类，但大幅减",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI",
+        "自动化",
+        "机器人",
+        "创业"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "05e618fbc25d",
+      "title": "谷歌让步：用户不用再为了阻止 AI 训练而关闭搜索历史记录功能",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/034/771.htm",
+      "publishedAt": "2026-11-30T23:34:37.000Z",
+      "summary": "IT之家 12 月 1 日消息，谷歌正在撤回今年早些时候宣布的一项有争议的政策调整，该政策原本允许这家科技巨头利用用户的搜索记录来训练其人工智能模型，除非用户完全关闭搜索记录功能。 按照旧政策，谷歌可以调取用户在搜索、地图、购物、航班、酒店、新闻、翻译等服务里的历史记录训练 AI。 谷歌当地时间周一宣布，会把搜索历史记录功能和 AI 数据训练权限相互解耦。也就是说，用户可以正常留存、查看账号下的搜索记录， 不再需要为了阻止 AI 训练而",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI",
+        "视频",
+        "政策"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "5f8543f18130",
+      "title": "以色列到 2030 年将拥有包含 20 万块 NVIDIA GPU 的 AI 工厂",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/034/754.htm",
+      "publishedAt": "2026-11-30T17:05:36.000Z",
+      "summary": "IT之家 12 月 1 日消息，NVIDIA（英伟达）当地时间 11 月 30 日宣布，将与合作伙伴一道在以色列大规模建设 AI 基础设施， 目标到 2030 年构建拥有 20 万块 Blackwell / Rubin GPU 的 AI 工厂 。 Crusoe 正与当地合作伙伴携手部署数万块 Rubin GPU；Highrise AI 计划与 Kardan 合作，大规模导入基于 Blackwell 和 Vera Rubin 的 AI 算",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -463,43 +720,20 @@
       "priority": 70
     },
     {
-      "id": "a03c8292c763",
-      "title": "提升高性能 AI 芯片封装基板产能，日企 IBIDEN 宣布投资计划、土地收购",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/442.htm",
-      "publishedAt": "2026-11-30T07:19:01.000Z",
-      "summary": "IT之家 11 月 30 日消息，日本企业 IBIDEN（揖斐电）当地时间今日宣布一项投资计划和一项土地收购， 旨在提升企业高性能 IC 封装基板生产能力 。IBIDEN 是 NVIDIA（英伟达）近期宣布的多家供应链合作伙伴之一。 IBIDEN 计划在日本岐阜县揖斐郡大野町下矶地区的大野事业场斥资 1,715 亿日元 （IT之家注：现汇率约合 71.62 亿元人民币） 扩产面向高性能 GPU 等芯片的封装基板 。新产能预计将于 203",
+      "id": "b409e4a7b1ad",
+      "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+      "category": "knowledge",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
+      "publishedAt": "2026-11-30T09:30:26.000Z",
+      "summary": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
       "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
+        "找到原始研究或权威资料",
+        "区分事实、推测和传播口号",
+        "写下这条知识会改变的一个决策"
       ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "65810e2a9554",
-      "title": "前 OpenAI 研究员、“AI 预言家”阿申布伦纳：SK 海力士将是强化学习时代的英伟达",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/434.htm",
-      "publishedAt": "2026-11-30T07:00:33.000Z",
-      "summary": "IT之家 11 月 30 日消息，今天（30 日）下午，据韩媒 Chosun Daily 报道，因预见 AI 快速发展而被称为“AI 预言家”的利奥波德 · 阿申布伦纳，将 SK 海力士誉为“ 强化学习时代的英伟达 ”。 ▲ 图源阿申布伦纳个人博客 在他看来，随着 AI 技术不断进步，SK 海力士有望成长为 能够与英伟达比肩的半导体巨头 。 阿申布伦纳旗下的对冲基金 Situational Awareness（SA）在当地时间 24 日",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [
-        "AI"
-      ],
+      "tags": [],
       "trust": 58,
       "opportunity": 67,
       "priority": 70
@@ -524,79 +758,6 @@
       "trust": 58,
       "opportunity": 67,
       "priority": 70
-    },
-    {
-      "id": "7076a9fd3527",
-      "title": "曝韩国考虑延长互联网日志保存期限至 1 年，旨在打击 AI 作弊行为",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/432.htm",
-      "publishedAt": "2026-11-30T06:57:30.000Z",
-      "summary": "IT之家 11 月 30 日消息，据韩媒 Etnews 今天报道，韩国政府正在研究修法，意图将互联网日志记录的保存期限由 3 个月延长至 1 年，希望通过此举查处更多 AI 作弊行为。 据政府部门及通信行业消息，韩国科学技术情报通信部正在研究修订《通信秘密保护法实施令》，以制定防范利用 AI 进行高考作弊的措施。 据悉，此次讨论的核心是延长该法案 41 条规定的通信事实确认资料保存期限。在利用 AI 请求解答试题的过程中，系统会留下互联",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "76a562c9bf48",
-      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-      "category": "ai",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119766",
-      "publishedAt": "2026-11-29T23:29:35.000Z",
-      "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "03a39277bc81",
-      "title": "派早报：1Password 确认内部系统遭入侵等",
-      "category": "knowledge",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119632",
-      "publishedAt": "2026-11-27T00:27:38.000Z",
-      "summary": "派早报汇总：1Password确认内部系统遭入侵，另有索尼耳机发售、Windows Server 2028功能清理等消息。",
-      "actionSteps": [
-        "查看1Password官方安全公告确认影响范围",
-        "检查账户是否开启双因素认证",
-        "对高价值账户评估是否需要更换主密码"
-      ],
-      "tags": [
-        "网络安全",
-        "密码管理",
-        "数据泄露"
-      ],
-      "trust": 55,
-      "opportunity": 20,
-      "priority": 70,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-27T08:36:59.899Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "密码管理器厂商被入侵直接关系用户凭据安全，使用1Password的个人与企业应关注官方通报并评估是否需要轮换密钥。",
-        "riskNotes": "摘要仅提及标题级信息，入侵范围、是否涉及用户数据均未确认，须以1Password官方公告为准。"
-      }
     },
     {
       "id": "6b6043b9033e",
@@ -662,6 +823,27 @@
       }
     },
     {
+      "id": "76a562c9bf48",
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "category": "ai",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/post/119766",
+      "publishedAt": "2026-11-29T23:29:35.000Z",
+      "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 58,
+      "opportunity": 65,
+      "priority": 67
+    },
+    {
       "id": "24114b9f9a7a",
       "title": "中医药传统知识保护条例",
       "category": "policy",
@@ -690,6 +872,69 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "中医药企业、诊所与传承人可能面临知识登记、使用授权等新合规要求，需提前梳理自有传统知识。",
         "riskNotes": "摘要未含条款细节，属官方一手来源但需下载原文核对适用范围与生效日期，不得据摘要推断具体义务。"
+      }
+    },
+    {
+      "id": "707585796694",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "category": "industry",
+      "source": "MIT Technology Review",
+      "sourceFeed": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "publishedAt": "2026-11-30T16:40:30.000Z",
+      "summary": "MIT科技评论解释AI对加密的潜在威胁，提及某前沿实验室传闻，但摘要信息不完整。",
+      "actionSteps": [
+        "查阅MIT科技评论原文确认具体威胁场景",
+        "盘点企业现有加密方案与数据敏感等级",
+        "关注NIST等机构的后量子加密迁移指引"
+      ],
+      "tags": [
+        "AI安全",
+        "加密",
+        "隐私",
+        "技术趋势"
+      ],
+      "trust": 55,
+      "opportunity": 40,
+      "priority": 60,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-01T02:08:07.621Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "若AI加速破解或削弱现有加密体系，个人隐私、企业数据安全和金融系统都可能受影响，需关注技术演进。",
+        "riskNotes": "摘要被截断，未给出具体实验室、技术路径或时间表；属媒体解读而非官方研究结论，需核对原文。"
+      }
+    },
+    {
+      "id": "54035b9e52fe",
+      "title": "跨境赌博防治条例",
+      "category": "policy",
+      "source": "中国政府网",
+      "sourceFeed": "中国政府网",
+      "link": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "summary": "中国政府网发布《跨境赌博防治条例》，具体适用对象、执行时间与申报要求需查阅原文附件。",
+      "actionSteps": [
+        "下载条例原文核对生效日期与适用范围",
+        "排查自身业务是否涉及跨境赌博相关支付或推广",
+        "必要时咨询法律专业人士评估合规风险"
+      ],
+      "tags": [
+        "政策",
+        "跨境",
+        "合规"
+      ],
+      "trust": 70,
+      "opportunity": 20,
+      "priority": 60,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-01T02:08:07.620Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "涉及跨境资金往来、支付与出境相关业务的企业和个人需关注合规边界，避免触碰法律红线。",
+        "riskNotes": "摘要未提供条款细节，来源标注为政府网但需确认是否为正式公布文本及生效日期，不得据此推断具体罚则。"
       }
     },
     {
@@ -819,86 +1064,86 @@
       }
     },
     {
-      "id": "3c8557e84b9f",
-      "title": "雄忻高铁河北段开始联调联试，设计时速 350 公里",
-      "category": "industry",
+      "id": "d40a136135b1",
+      "title": "小米汽车：2026 年 11 月交付量超过 5 万台",
+      "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/480.htm",
-      "publishedAt": "2026-11-30T07:48:31.000Z",
-      "summary": "雄忻高铁河北段进入联调联试，线路全长342公里、设计时速350公里，为京昆通道组成部分，河北段新建6座车站。",
+      "link": "https://www.ithome.com/1/034/798.htm",
+      "publishedAt": "2026-12-01T01:04:45.000Z",
+      "summary": "小米汽车称2026年11月交付量超5万台，三季度相关创新业务收入239亿元，澎程系列首销锁单超7万。",
       "actionSteps": [
-        "关注铁路12306后续开通与售票公告",
-        "评估沿线站点对通勤或置业的影响",
-        "企业可提前规划区域物流与差旅路线"
+        "核对小米官方财报与月度交付公告",
+        "关注第三方上险量与交付周期数据",
+        "对比竞品后再做购车或供应链合作判断"
       ],
       "tags": [
-        "雄忻高铁",
-        "基建",
-        "京津冀"
+        "小米汽车",
+        "交付量",
+        "新能源"
       ],
-      "trust": 75,
-      "opportunity": 40,
+      "trust": 55,
+      "opportunity": 50,
       "priority": 45,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
+        "analyzedAt": "2026-12-01T02:08:07.621Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "沿线雄安、保定至忻州出行时间有望缩短，利好区域通勤、旅游与物流；具体开通时间与票价尚未公布。",
-        "riskNotes": "信息源自央视报道经IT之家转述，联调联试距正式开通仍有周期，开通时间、票价及运营方案需以铁路部门公告为准。"
+        "whyItMatters": "显示小米汽车规模扩张，消费者可关注交付周期与车型口碑，供应链企业可评估合作机会。",
+        "riskNotes": "交付量与锁单均为企业自宣数据，未经审计；收入口径含AI等创新业务，不能直接等同汽车业务。"
       }
     },
     {
-      "id": "deec498c449f",
-      "title": "ColorOS 17 十二月升级适配计划公布，覆盖 OPPO、一加、真我",
+      "id": "02b0f20a7896",
+      "title": "比 Arc B390 快约 156%：曝英特尔 Razor Lake-AX 核显性能媲美英伟达 RTX 5070 Ti 笔记本独显",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/540.htm",
-      "publishedAt": "2026-11-30T08:16:59.000Z",
-      "summary": "ColorOS官方公布2026年12月ColorOS 17升级适配计划，覆盖OPPO、一加、真我共30款机型，含Find X6系列、Reno13系列及多款平板。",
+      "link": "https://www.ithome.com/1/034/793.htm",
+      "publishedAt": "2026-12-01T00:58:58.000Z",
+      "summary": "IT之家援引Notebookcheck报道，称英特尔Razor Lake-AX核显性能或比Arc B390快约156%，接近RTX 5070 Ti移动版。",
       "actionSteps": [
-        "核对自有设备是否在官方完整适配名单内",
-        "关注ColorOS官方社区获取分批推送时间",
-        "升级前备份数据并确认常用App兼容性"
+        "等待英特尔官方规格与发布时间确认",
+        "查阅多家独立评测对比实际性能与功耗",
+        "购机决策前对比同价位独显笔记本方案"
       ],
       "tags": [
-        "ColorOS",
-        "系统升级",
-        "OPPO",
-        "一加"
+        "英特尔",
+        "核显",
+        "硬件",
+        "传闻"
       ],
-      "trust": 70,
-      "opportunity": 30,
-      "priority": 40,
+      "trust": 40,
+      "opportunity": 55,
+      "priority": 45,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
+        "analyzedAt": "2026-12-01T02:08:07.621Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "持有名单内机型的用户可关注系统升级带来的功能与安全更新；未在名单内的老机型用户需评估换机或继续等待。",
-        "riskNotes": "信息来自IT之家转述ColorOS官方公告，摘要中一加、真我机型列表被截断，具体推送时间与分批顺序需以ColorOS官方渠道为准。"
+        "whyItMatters": "若属实，轻薄本图形性能将大幅提升，影响购机选择与内容创作、游戏等场景的成本结构。",
+        "riskNotes": "属媒体爆料与跑分传闻，非英特尔官方数据；对比条件、功耗与散热未知，需等官方发布和独立评测。"
       }
     },
     {
-      "id": "154ca42ab6a4",
-      "title": "AI 大模型周榜：谷歌 Gemini 4 Neon xHigh 登综合榜第 3，字节 Seedream 5.5 首秀杀入生图榜第 11",
+      "id": "e3229d9981f8",
+      "title": "连续 3 个月超 3 万：深蓝汽车 11 月全球销量 30088 辆",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/506.htm",
-      "publishedAt": "2026-11-30T08:01:33.000Z",
-      "summary": "Arena第48周榜单称谷歌Gemini 4 Neon xHigh综合榜第3，字节Seedream 5.5首次入榜生图第11、ELO 1296。",
+      "link": "https://www.ithome.com/1/034/803.htm",
+      "publishedAt": "2026-12-01T01:18:54.000Z",
+      "summary": "深蓝汽车称11月全球销量30088辆，连续3个月超3万辆，并宣布与华为辅助驾驶合作及品牌中心开业。",
       "actionSteps": [
-        "到Arena官网核对原始榜单与评测口径",
-        "用自有业务样本对候选模型做小规模对比测试",
-        "关注榜单更新频率再决定是否调整采购"
+        "核对深蓝官方公告与乘联会等第三方销量数据",
+        "查阅华为与深蓝合作车型的正式发布信息",
+        "对比同价位竞品配置后再做购车或合作决策"
       ],
       "tags": [
-        "AI模型",
-        "榜单",
-        "文生图"
+        "新能源汽车",
+        "销量",
+        "华为智驾"
       ],
       "trust": 55,
       "opportunity": 45,
@@ -906,41 +1151,42 @@
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
+        "analyzedAt": "2026-12-01T02:08:07.621Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "企业选型可参考榜单趋势，但排名波动大；国产生图模型进步对内容创作与电商素材成本有潜在影响。",
-        "riskNotes": "来源为媒体转述第三方榜单，非官方一手数据；ELO分数与排名口径、样本量未披露，需到Arena原榜复核。"
+        "whyItMatters": "反映新能源车竞争加剧，消费者可关注华为智驾合作车型的配置与价格；经销商可评估渠道扩张机会。",
+        "riskNotes": "销量为企业自宣口径，未经第三方核实；'华为星驰'系统名称与合作细节需以官方发布为准；摘要末尾被截断。"
       }
     },
     {
-      "id": "b4e61911e477",
-      "title": "Our 2027 Innovators Under 35 competition is now open",
+      "id": "c21cbd212b9f",
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
       "category": "industry",
       "source": "MIT Technology Review",
       "sourceFeed": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-      "publishedAt": "2026-11-27T10:48:47.000Z",
-      "summary": "MIT科技评论宣布2027年35岁以下创新者评选开放报名，面向全球青年科学家、创业者与发明家。",
+      "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "publishedAt": "2026-11-30T13:10:00.000Z",
+      "summary": "MIT科技评论每日简报，涉及AI预测革命与星链在伊朗的争议，摘要信息不完整。",
       "actionSteps": [
-        "访问官网阅读评选规则",
-        "确认提名或自荐流程与截止时间",
-        "整理成果材料并寻找推荐人"
+        "查阅简报原文确认AI预测与星链事件细节",
+        "评估相关技术对自身业务决策流程的影响",
+        "涉及跨境通信业务时复核当地监管要求"
       ],
       "tags": [
-        "科技评选",
-        "青年人才",
-        "国际曝光"
+        "AI预测",
+        "星链",
+        "科技简报",
+        "合规"
       ],
-      "trust": 65,
-      "opportunity": 50,
+      "trust": 50,
+      "opportunity": 40,
       "priority": 40,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-11-27T21:18:46.108Z",
+        "analyzedAt": "2026-12-01T02:08:07.621Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "为青年科技人才提供国际曝光与网络资源机会，有助于个人品牌与融资对接。",
-        "riskNotes": "摘要未给出截止日期、提名方式与评审标准，需以官网为准；入选不代表任何收益承诺。"
+        "whyItMatters": "AI预测能力提升可能影响决策工具市场；星链争议涉及通信监管与地缘合规，企业出海需留意。",
+        "riskNotes": "摘要被截断，未提供具体事件细节与来源；星链争议涉及敏感地区，需以官方与多方报道核实。"
       }
     },
     {
@@ -975,65 +1221,35 @@
       }
     },
     {
-      "id": "fd476e4a15d3",
-      "title": "鸿蒙智行推出雪天服务保障活动，智界、享界、尊界、尚界车主可参与",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/481.htm",
-      "publishedAt": "2026-11-30T07:50:11.000Z",
-      "summary": "鸿蒙智行宣布2026年12月2日至2027年2月28日在北方多省推出雪天服务保障，含冬胎更换免工时费、免费借用防滑链及道路救援。",
+      "id": "008e79103fab",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "publishedAt": "2026-11-30T23:00:42.000Z",
+      "summary": "Hacker News热传一篇关于整数与模格上的银河准多项式量子算法论文，属前沿密码学与数学研究。",
       "actionSteps": [
-        "确认所在省份是否在活动区域内",
-        "通过官方App或门店预约冬胎更换",
-        "出行前检查防滑链借用与救援申请流程"
+        "阅读论文摘要与结论评估实际贡献",
+        "关注密码学界对该论文的同行评议",
+        "企业安全团队跟踪后量子加密标准进展"
       ],
       "tags": [
-        "鸿蒙智行",
-        "冬季用车",
-        "车主服务"
+        "量子算法",
+        "格密码",
+        "学术研究",
+        "安全"
       ],
-      "trust": 65,
+      "trust": 45,
       "opportunity": 35,
       "priority": 35,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
+        "analyzedAt": "2026-12-01T02:08:07.621Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "北方智界、享界、尊界、尚界车主冬季用车成本可降低，换胎与救援更便利；其他地区及非鸿蒙智行车主不受益。",
-        "riskNotes": "信息源自IT之家转述鸿蒙智行微博，摘要中活动区域与救援细则被截断，免工时费的具体范围、预约方式需以官方公告核实。"
-      }
-    },
-    {
-      "id": "e77e96f3af7e",
-      "title": "华为自研第三代音频 AI 芯片情报公开，已搭载于 HUAWEI FreeBuds 7 耳机",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/470.htm",
-      "publishedAt": "2026-11-30T07:42:09.000Z",
-      "summary": "华为公开自研第三代音频AI芯片，称双核DSP与NPU、算力提升100%、噪声采集40万次每秒、时延8微秒，已用于FreeBuds 7。",
-      "actionSteps": [
-        "查阅华为官方技术说明与产品页参数",
-        "等待第三方评测对比降噪与通话表现",
-        "供应链相关方跟踪芯片代工与出货信息"
-      ],
-      "tags": [
-        "华为",
-        "音频芯片",
-        "TWS"
-      ],
-      "trust": 55,
-      "opportunity": 40,
-      "priority": 35,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "耳机降噪与通话体验可能提升；对音频芯片与TWS供应链企业是关注信号。",
-        "riskNotes": "数据来自厂商发布会现场口径，未经第三方实测；实际体验与量产规模需评测验证。"
+        "whyItMatters": "格密码是后量子加密的核心方向，此类算法研究长期可能影响加密标准与数据安全布局。",
+        "riskNotes": "为学术预印本，未经同行评审验证；标题含戏谑表述，实际安全影响需专业评估，不宜过度解读。"
       }
     },
     {
@@ -1068,34 +1284,65 @@
       }
     },
     {
-      "id": "5d1b8c92dc6e",
-      "title": "无需购买门票，嫦娥六号月背样品 12 月起在上海科技馆免费展出",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/461.htm",
-      "publishedAt": "2026-11-30T07:39:39.000Z",
-      "summary": "央视报道嫦娥六号月背样品85.5毫克自12月1日起在上海科技馆免费展出两个月，无需购票。",
+      "id": "da2c72acdd35",
+      "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
+      "category": "knowledge",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/post/119840",
+      "publishedAt": "2026-12-01T00:21:28.000Z",
+      "summary": "少数派早报提及英伟达扩大国家安全与出口管制合规措施，另含站点推广内容。",
       "actionSteps": [
-        "查看上海科技馆官方公告确认展期与入场规则",
-        "规划错峰参观时间",
-        "关注是否有配套科普讲座或预约名额"
+        "找到原始研究或权威资料",
+        "区分事实、推测和传播口号",
+        "写下这条知识会改变的一个决策"
       ],
       "tags": [
-        "航天",
-        "科普",
-        "展览"
+        "英伟达",
+        "出口管制",
+        "半导体"
       ],
-      "trust": 65,
-      "opportunity": 25,
+      "trust": 35,
+      "opportunity": 35,
       "priority": 30,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
+        "analyzedAt": "2026-12-01T02:08:07.621Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "公众可低成本近距离观看人类首份月背样品，适合亲子科普；对场馆周边客流有短期带动。",
-        "riskNotes": "信息源自央视转述，具体展期、开放时间与是否需预约应以科技馆官方公告为准。"
+        "whyItMatters": "若属实，反映芯片出口合规趋严，相关供应链企业需关注管制范围变化。",
+        "riskNotes": "摘要主要为站点推广，英伟达合规措施的具体内容缺失，需查官方声明与管制清单原文。"
+      }
+    },
+    {
+      "id": "dc902ab0ee5a",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "category": "industry",
+      "source": "MIT Technology Review",
+      "sourceFeed": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "publishedAt": "2026-11-30T18:19:07.000Z",
+      "summary": "MIT科技评论报道AI在数学重大问题上的进展，讨论数学家Timothy Gowers在英议会相关会议上的观点。",
+      "actionSteps": [
+        "阅读原文确认具体数学问题与AI贡献范围",
+        "跟踪相关学术社区对结论的验证与讨论",
+        "评估对自身科研或教育场景的借鉴价值"
+      ],
+      "tags": [
+        "AI",
+        "数学",
+        "科研"
+      ],
+      "trust": 50,
+      "opportunity": 40,
+      "priority": 30,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-01T02:08:07.621Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "提示AI在科研领域的应用加速，教育、科研及AI工具从业者可关注方法论变化。",
+        "riskNotes": "摘要信息不完整，'破解数学第一难题'的具体所指与结论需读原文核实，避免夸大解读。"
       }
     },
     {
@@ -1130,128 +1377,65 @@
       }
     },
     {
-      "id": "f7c430bedf7a",
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "category": "industry",
-      "source": "MIT Technology Review",
-      "sourceFeed": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "publishedAt": "2026-11-27T10:00:00.000Z",
-      "summary": "MIT科技评论讲述与瘫痪并失去左手的Avi Davidson的对话，探讨先进假肢如何帮助探测人类心智。",
-      "actionSteps": [
-        "阅读原文了解具体技术与研究背景",
-        "关注神经接口与假肢领域的同行评审研究",
-        "评估康复医疗相关投资或合作的信息需求"
-      ],
-      "tags": [
-        "假肢",
-        "神经接口",
-        "医疗科技"
-      ],
-      "trust": 50,
-      "opportunity": 35,
-      "priority": 30,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-27T21:18:46.108Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "假肢与神经接口技术进展可能影响残障辅助、康复医疗与脑机接口产业，普通患者与医疗企业值得长期关注。",
-        "riskNotes": "为科普访谈类报道，非临床研究数据；技术成熟度、可及性与成本未说明，不宜据此判断商业化时点。"
-      }
-    },
-    {
-      "id": "c17dfc79ecde",
-      "title": "「黑五」值得买：不容错过的 App 和服务优惠",
+      "id": "2e7bcefba95d",
+      "title": "派评 | 近期值得关注的 App",
       "category": "knowledge",
       "source": "少数派",
       "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119601",
-      "publishedAt": "2026-11-27T03:48:17.000Z",
-      "summary": "少数派发布黑五App与服务优惠汇总，涵盖多款应用和订阅服务折扣信息。",
+      "link": "https://sspai.com/post/119811",
+      "publishedAt": "2026-11-30T09:47:40.000Z",
+      "summary": "少数派发布近期值得关注App的派评栏目，但摘要仅为推广引导，无具体应用信息。",
       "actionSteps": [
-        "列出确有需求的软件再比对折扣",
-        "前往官方渠道核实价格与条款",
-        "避免为凑优惠购买非必要订阅"
+        "打开少数派原文获取具体App清单",
+        "按自身需求筛选并核实应用隐私政策",
+        "对推荐应用做小范围试用再决定是否采用"
       ],
       "tags": [
-        "黑五",
-        "软件优惠",
-        "订阅",
-        "消费"
+        "应用推荐",
+        "效率工具",
+        "消费科技"
       ],
-      "trust": 40,
-      "opportunity": 40,
-      "priority": 30,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-27T08:36:59.899Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对个人用户是降低软件订阅成本的参考，但优惠时效性强，需核对是否适用于自身地区和账户。",
-        "riskNotes": "内容为媒体促销汇总，非官方优惠公告；折扣力度、截止时间和适用条件可能变化，存在推广性质，需逐项核实。"
-      }
-    },
-    {
-      "id": "abd5c508f906",
-      "title": "紫光展锐：完成 6G 推进组 2026 年度多项技术试验",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/515.htm",
-      "publishedAt": "2026-11-30T08:07:45.000Z",
-      "summary": "紫光展锐宣布完成IMT-2030（6G）推进组2026年度多项技术试验，覆盖沉浸式通信、无线AI、天地一体化等场景。",
-      "actionSteps": [
-        "查阅IMT-2030推进组官方试验公告",
-        "跟踪紫光展锐后续技术白皮书",
-        "评估6G相关产业链的长期研究价值"
-      ],
-      "tags": [
-        "6G",
-        "紫光展锐",
-        "通信技术"
-      ],
-      "trust": 60,
+      "trust": 35,
       "opportunity": 30,
       "priority": 25,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
+        "analyzedAt": "2026-12-01T02:08:07.621Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "反映国内6G研发进展，对通信产业链企业与从业者有参考意义；6G商用尚远，普通用户短期无直接影响。",
-        "riskNotes": "信息源自企业官方发布经媒体转述，试验属技术验证阶段，不代表商用时间表或产品落地，需以推进组官方信息复核。"
+        "whyItMatters": "应用推荐可帮助用户发现效率工具，但摘要缺乏实质内容，实际参考价值需看全文。",
+        "riskNotes": "摘要为客户端推广语，未列出任何App名称或评测结论，信息严重不足。"
       }
     },
     {
-      "id": "f5aee6a60fb2",
-      "title": "Sudoku's Hidden Rule",
+      "id": "8d9c957920a3",
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "publishedAt": "2026-11-30T03:49:48.000Z",
-      "summary": "Hacker News 热帖介绍用数独唯一解规则辅助解题的思路文章，获162点、70条评论。",
+      "link": "https://adventofpuzzles.io/",
+      "publishedAt": "2026-12-01T00:01:11.000Z",
+      "summary": "Hacker News分享一个含25道逻辑谜题的降临节日历网站，属轻量娱乐与思维训练资源。",
       "actionSteps": [
-        "打开原文阅读唯一性推理的具体步骤",
-        "用经典数独题手动验证该方法是否成立",
-        "评估能否迁移到其他约束满足问题"
+        "访问网站确认谜题质量与适用人群",
+        "评估是否用于团队破冰或教学场景",
+        "如用于商业场景先核实版权与授权"
       ],
       "tags": [
-        "数独",
-        "算法",
-        "逻辑推理"
+        "益智",
+        "社区分享",
+        "教育"
       ],
-      "trust": 45,
-      "opportunity": 30,
-      "priority": 25,
+      "trust": 40,
+      "opportunity": 25,
+      "priority": 20,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
+        "analyzedAt": "2026-12-01T02:08:07.621Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "对普通人是免费的逻辑思维训练素材；对开发者可启发约束求解与唯一性校验的算法设计。",
-        "riskNotes": "仅有标题与链接，未核实文章具体方法与正确性；热度不代表结论严谨，需阅读原文验证。"
+        "whyItMatters": "对个人是低成本益智娱乐，对教育或团队活动可作为互动素材，商业价值有限。",
+        "riskNotes": "仅社区分享，无商业或政策信息；网站质量与安全性未验证，访问需注意。"
       }
     },
     {
@@ -1286,37 +1470,6 @@
       }
     },
     {
-      "id": "f09dcbe3bb0a",
-      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-      "publishedAt": "2026-11-30T01:40:11.000Z",
-      "summary": "Hacker News 分享查理·芒格哈佛演讲要点的博客文章，获71点、15条评论。",
-      "actionSteps": [
-        "阅读原文并对照芒格公开演讲原始记录",
-        "提炼2至3条可落地的决策原则",
-        "在个人复盘清单中加入对应检查项"
-      ],
-      "tags": [
-        "芒格",
-        "决策",
-        "思维模型"
-      ],
-      "trust": 50,
-      "opportunity": 20,
-      "priority": 20,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对个人决策与长期主义思维有启发，适合作为投资与职业选择的反思材料。",
-        "riskNotes": "为二手转述的演讲总结，非原始全文；观点属经验性建议，不构成投资依据。"
-      }
-    },
-    {
       "id": "92ecd4c53b19",
       "title": "ArcZip：更关心「下一步」的解压工具",
       "category": "knowledge",
@@ -1345,68 +1498,6 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "对需要频繁处理压缩文件的办公用户可能提升效率，但属个人体验分享，非权威评测。",
         "riskNotes": "摘要为社区推荐且内容截断，未提供功能对比、兼容性与安全性数据；文章代表作者个人观点，需自行试用验证。"
-      }
-    },
-    {
-      "id": "9c67b778c0b2",
-      "title": "爆料称三星短期内不会将 One UI 系统更名为 Galaxy OS",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/034/452.htm",
-      "publishedAt": "2026-11-30T07:35:38.000Z",
-      "summary": "外媒爆料称三星短期不会将One UI更名为Galaxy OS，代码显示One UI 9.5测试版已推送S26系列。",
-      "actionSteps": [
-        "关注三星官方系统更新公告",
-        "开发者留意One UI 9.5 API变更说明",
-        "对爆料结论保持观望不下结论"
-      ],
-      "tags": [
-        "三星",
-        "One UI",
-        "系统"
-      ],
-      "trust": 40,
-      "opportunity": 15,
-      "priority": 15,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对三星用户意味着系统生态与升级路径短期稳定；对开发者影响较小。",
-        "riskNotes": "属外媒爆料与代码拆解推断，三星未官方确认，命名计划仍可能变化。"
-      }
-    },
-    {
-      "id": "75e32433fc3b",
-      "title": "Emulator for Symbolics XL-1200 Lisp machine",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://unya.github.io/xl1200-emu/",
-      "publishedAt": "2026-11-30T04:17:15.000Z",
-      "summary": "开发者发布Symbolics XL-1200 Lisp机模拟器项目，Hacker News讨论热度较低，属技术怀旧与复古计算兴趣内容。",
-      "actionSteps": [
-        "访问项目页面查看功能与许可协议",
-        "在隔离环境试运行并评估稳定性",
-        "关注HN评论区获取使用反馈"
-      ],
-      "tags": [
-        "Lisp",
-        "模拟器",
-        "复古计算"
-      ],
-      "trust": 50,
-      "opportunity": 20,
-      "priority": 15,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对Lisp语言、复古硬件与计算机历史爱好者有学习研究价值，对普通消费者和企业无直接商业影响。",
-        "riskNotes": "仅凭标题与链接无法确认模拟器完成度、开源许可与可运行性，需访问项目页面核实。"
       }
     },
     {
@@ -1441,98 +1532,33 @@
       }
     },
     {
-      "id": "ec18c1554498",
-      "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-      "category": "ai",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/116773",
-      "publishedAt": "2026-11-26T09:30:00.000Z",
-      "summary": "少数派介绍开源Android端LLM聊天客户端Agora，主打易用性，面向自行通过API调用模型的用户，可替代商业AI客户端。",
+      "id": "9958920a2059",
+      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://retrocomputing.stackexchange.com/questions/15611",
+      "publishedAt": "2026-12-01T00:27:51.000Z",
+      "summary": "Hacker News讨论键盘与电话数字排列顺序不同的历史原因，链接指向复古计算问答。",
       "actionSteps": [
-        "查阅Agora官方仓库确认开源协议与更新活跃度",
-        "在隔离设备上测试API密钥存储与网络请求行为",
-        "对比现有商业客户端评估是否值得迁移"
+        "定义付费客户和高频痛点",
+        "在 48 小时内做一个可售卖的最小方案",
+        "先访谈 5 位潜在客户，再决定是否投入"
       ],
       "tags": [
-        "开源",
-        "Android",
-        "LLM客户端",
-        "隐私"
+        "科普",
+        "交互设计"
       ],
-      "trust": 2,
-      "opportunity": 2,
-      "priority": 2,
+      "trust": 40,
+      "opportunity": 10,
+      "priority": 10,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-11-26T21:34:19.502Z",
+        "analyzedAt": "2026-12-01T02:08:07.621Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "普通用户可零成本获得类商业客户端的聊天体验，开发者可自建或二次开发，降低对单一商业AI应用的依赖。",
-        "riskNotes": "仅为媒体评测，非官方发布；未提供代码审计、隐私政策、API密钥存储方式等安全信息，实际体验与稳定性需自行验证。"
-      }
-    },
-    {
-      "id": "ddad6bd46fa1",
-      "title": "How data centers are driving a US natural-gas boom",
-      "category": "industry",
-      "source": "MIT Technology Review",
-      "sourceFeed": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "summary": "MIT科技评论称数据中心用电需求正推动美国天然气扩张，AI算力增长使天然气依赖延续，印证此前预测。",
-      "actionSteps": [
-        "查阅美国能源信息署电力与天然气消费数据",
-        "评估自身业务对电价与能源成本的敏感度",
-        "关注数据中心选址与供电政策的官方动向"
-      ],
-      "tags": [
-        "数据中心",
-        "天然气",
-        "AI算力",
-        "能源"
-      ],
-      "trust": 3,
-      "opportunity": 2,
-      "priority": 2,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-25T21:43:32.211Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "AI算力扩张推高电力与天然气需求，可能影响电价、能源成本及相关产业链；关注能源与数据中心的企业需评估长期用电成本。",
-        "riskNotes": "为评论性文章，缺乏具体数据与官方统计；天然气与数据中心的具体关联强度需以EIA等一手能源数据复核。"
-      }
-    },
-    {
-      "id": "b40fbfa47223",
-      "title": "国家统计局职能配置、内设机构和人员编制规定",
-      "category": "policy",
-      "source": "中国政府网",
-      "sourceFeed": "中国政府网",
-      "link": "https://www.gov.cn/zhengce/202611/content_7085350.htm",
-      "publishedAt": "2026-11-05T16:00:00.000Z",
-      "summary": "中国政府网发布国家统计局职能配置、内设机构和人员编制规定，属机构编制类官方文件。",
-      "actionSteps": [
-        "下载政府网原文附件核对内设机构与职责变化",
-        "比对现行统计申报对接部门是否调整",
-        "将变化同步至企业数据合规与报表流程"
-      ],
-      "tags": [
-        "统计",
-        "机构编制",
-        "官方文件"
-      ],
-      "trust": 4,
-      "opportunity": 1,
-      "priority": 2,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-06T15:56:16.713Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "涉及统计口径与数据发布体系的组织安排，企业做宏观数据引用和统计申报时可关注对接部门是否变化。",
-        "riskNotes": "来源为政府网，属官方一手渠道，可信度较高；但摘要未给出具体条款、生效时间与适用对象，需下载原文附件核实。"
+        "whyItMatters": "属科普趣味内容，对普通人实际影响有限，可作为产品设计与交互史的知识补充。",
+        "riskNotes": "为社区讨论帖，非权威史料，具体历史结论需查证原始资料。"
       }
     },
     {
@@ -1594,68 +1620,6 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "为玩家提供选游戏参考，也为游戏内容创作者提供选题线索；但信息为个人观点，不构成购买或投资依据。",
         "riskNotes": "摘要为编辑主观汇总，未列具体发售日期、平台与价格，GTA VI等大作档期需以官方公告为准。"
-      }
-    },
-    {
-      "id": "df757b3ca1dd",
-      "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-      "category": "industry",
-      "source": "MIT Technology Review",
-      "sourceFeed": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-      "publishedAt": "2026-11-26T13:10:00.000Z",
-      "summary": "MIT科技评论每日简报，涵盖可感知压力的新一代仿生手，以及AI数据中心带动天然气需求增长两条科技动态。",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [
-        "仿生手",
-        "AI能耗",
-        "能源"
-      ],
-      "trust": 2,
-      "opportunity": 1,
-      "priority": 1,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-26T21:34:19.502Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "仿生手进展关系残障人士康复选择；AI算力扩张推高天然气与电力需求，可能间接影响能源价格与企业用能成本。",
-        "riskNotes": "为新闻简报汇编，摘要信息不完整，具体技术成熟度、商业化时间与能源数据均需查原文核实。"
-      }
-    },
-    {
-      "id": "3351794e6a63",
-      "title": "The next generation of bionic hands is here—and they can feel",
-      "category": "industry",
-      "source": "MIT Technology Review",
-      "sourceFeed": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-      "publishedAt": "2026-11-26T09:59:00.000Z",
-      "summary": "MIT科技评论报道新一代仿生手接入前臂神经，使用者可感知压力，截肢者Avi Davidson已试用多款假肢后的最新体验。",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [
-        "仿生手",
-        "神经接口",
-        "医疗科技"
-      ],
-      "trust": 2,
-      "opportunity": 2,
-      "priority": 1,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-26T21:34:19.502Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "神经接口假肢提升残障人士生活质量和操作精度，相关康复医疗与器械市场或迎来新产品。",
-        "riskNotes": "单一案例报道，样本极小；长期安全性、成本、可及性与监管审批状态均未说明。"
       }
     },
     {
