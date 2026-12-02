@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:40:17.637Z",
+  "generatedAt": "2026-12-02T21:36:01.756Z",
   "status": "ok",
   "failedSources": [],
   "ai": {
@@ -7,7 +7,7 @@
     "status": "ok",
     "model": "deepseek-chat",
     "analyzed": 12,
-    "reused": 17
+    "reused": 18
   },
   "categories": {
     "ai": "AI 实操",
@@ -194,78 +194,105 @@
       "priority": 89
     },
     {
-      "id": "9a96ec1d4535",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "category": "industry",
-      "source": "MIT Technology Review",
-      "sourceFeed": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "publishedAt": "2026-12-01T12:00:00.000Z",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tas",
+      "id": "46c382f6418d",
+      "title": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/036/046.htm",
+      "publishedAt": "2026-12-02T15:33:20.000Z",
+      "summary": "欧盟AI法案禁止未经同意生成私密影像的条款生效，违规最高罚3500万欧元或全球营业额7%。",
       "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
+        "核对欧盟AI法案官方条文确认禁令范围与生效日期",
+        "排查自有产品是否具备可生成私密影像的功能并下线或加限制",
+        "建立未经同意内容的举报与下架流程并留存合规记录"
       ],
       "tags": [
-        "AI",
+        "欧盟AI法案",
+        "合规",
+        "深度伪造",
+        "内容安全"
+      ],
+      "trust": 60,
+      "opportunity": 35,
+      "priority": 80,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "面向欧盟用户的AI图像、视频工具及内容平台需立即评估功能合规，违规成本极高；个人维权依据更明确。",
+        "riskNotes": "来源为IT之家转述，非欧盟官方原文；罚款上限、生效细节及适用范围需核对欧盟AI法案官方文本与委员会公告。"
+      }
+    },
+    {
+      "id": "b78aec1d6438",
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://www.openssh.org/pq.html",
+      "publishedAt": "2026-12-02T19:42:32.000Z",
+      "summary": "Article URL: https://www.openssh.org/pq.html Comments URL: https://news.ycombinator.com/item?id=50734745 Points: 25 # Comments: 4",
+      "actionSteps": [
+        "定义付费客户和高频痛点",
+        "在 48 小时内做一个可售卖的最小方案",
+        "先访谈 5 位潜在客户，再决定是否投入"
+      ],
+      "tags": [],
+      "trust": 58,
+      "opportunity": 92,
+      "priority": 79
+    },
+    {
+      "id": "265a605c6901",
+      "title": "What to Make of the NSA Advisory",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://words.filippo.io/nsa-advisory/",
+      "publishedAt": "2026-12-02T19:24:41.000Z",
+      "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 211 # Comments: 64",
+      "actionSteps": [
+        "定义付费客户和高频痛点",
+        "在 48 小时内做一个可售卖的最小方案",
+        "先访谈 5 位潜在客户，再决定是否投入"
+      ],
+      "tags": [],
+      "trust": 58,
+      "opportunity": 92,
+      "priority": 79
+    },
+    {
+      "id": "1620cb5b6d4f",
+      "title": "Truss: A programming language optimized for agent-written software",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://github.com/finiteloop/truss",
+      "publishedAt": "2026-12-02T18:51:35.000Z",
+      "summary": "Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 67 # Comments: 36",
+      "actionSteps": [
+        "定义付费客户和高频痛点",
+        "画出触发器、数据、决策和输出四段流程",
+        "先访谈 5 位潜在客户，再决定是否投入"
+      ],
+      "tags": [
         "Agent"
       ],
-      "trust": 82,
-      "opportunity": 67,
-      "priority": 80
-    },
-    {
-      "id": "bd0ad0ab0884",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "category": "industry",
-      "source": "MIT Technology Review",
-      "sourceFeed": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "publishedAt": "2026-12-01T10:25:16.000Z",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of spe",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 82,
-      "opportunity": 67,
-      "priority": 80
-    },
-    {
-      "id": "b327306e534e",
-      "title": "We detail the cost of a story, and how it's gone since we removed the paywall",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://www.sltrib.com/annual-report-2026/",
-      "publishedAt": "2026-12-01T21:14:21.000Z",
-      "summary": "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 20 # Comments: 7",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [
-        "AI"
-      ],
       "trust": 58,
       "opportunity": 92,
       "priority": 79
     },
     {
-      "id": "066c724515c8",
-      "title": "Unnatural Maths",
+      "id": "37cfd797038c",
+      "title": "NPM crossed 1T monthly downloads in September",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-      "publishedAt": "2026-12-01T21:00:51.000Z",
-      "summary": "Article URL: https://www.lrb.co.uk/blog/2026/december/unnatural-maths Comments URL: https://news.ycombinator.com/item?id=50720969 Points: 25 # Comments: 4",
+      "link": "https://jonchurch.com/npm-global-trend/",
+      "publishedAt": "2026-12-02T18:45:29.000Z",
+      "summary": "Article URL: https://jonchurch.com/npm-global-trend/ Comments URL: https://news.ycombinator.com/item?id=50733695 Points: 35 # Comments: 19",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -277,14 +304,14 @@
       "priority": 79
     },
     {
-      "id": "39ebd9d48aa4",
-      "title": "Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers",
+      "id": "4b8bb2e5f3ee",
+      "title": "Zig gets improved float parser/formatter",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-      "publishedAt": "2026-12-01T20:39:45.000Z",
-      "summary": "Article URL: https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 36 # Comments: 5",
+      "link": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "publishedAt": "2026-12-02T18:42:21.000Z",
+      "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 100 # Comments: 15",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -296,35 +323,14 @@
       "priority": 79
     },
     {
-      "id": "f3ac3528008b",
-      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "id": "3c3a571be86a",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://spectrum.ieee.org/sram-memory-z2ram",
-      "publishedAt": "2026-12-01T20:30:45.000Z",
-      "summary": "Article URL: https://spectrum.ieee.org/sram-memory-z2ram Comments URL: https://news.ycombinator.com/item?id=50720630 Points: 35 # Comments: 8",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
-      "id": "f0d8b04b84c8",
-      "title": "ATProto's private data protocol is now in beta",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "publishedAt": "2026-12-01T19:07:37.000Z",
-      "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 143 # Comments: 53",
+      "link": "https://8e9f.github.io/amber_eye/",
+      "publishedAt": "2026-12-02T18:38:35.000Z",
+      "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 110 # Comments: 56",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -336,41 +342,20 @@
       "priority": 79
     },
     {
-      "id": "982c31265ae3",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "id": "af1f0fa453fb",
+      "title": "A Counterexample to the Invariant Subspace Problem on ℓ²",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://www.aboutamazon.com/amazon-ergo",
-      "publishedAt": "2026-12-01T17:52:30.000Z",
-      "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo Comments URL: https://news.ycombinator.com/item?id=507184",
+      "link": "https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample",
+      "publishedAt": "2026-12-02T18:35:01.000Z",
+      "summary": "Article URL: https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample Comments URL: https://news.ycombinator.com/item?id=50733470 Points: 28 # Comments: 2",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
         "先访谈 5 位潜在客户，再决定是否投入"
       ],
       "tags": [],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
-      "id": "78ece0910eb8",
-      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
-      "publishedAt": "2026-12-01T17:14:13.000Z",
-      "summary": "https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaz... Comments URL: https://news.ycombinator.com/item?id=50717723 Points: 234 # Comments: 44",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [
-        "AI"
-      ],
       "trust": 58,
       "opportunity": 92,
       "priority": 79
@@ -407,94 +392,14 @@
       }
     },
     {
-      "id": "fe1c3beee376",
-      "title": "携程集团 2026 财年第三财季归母净利润 48.24 亿元，同比下降 75.75%",
+      "id": "21f5f11b89fe",
+      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/383.htm",
-      "publishedAt": "2026-12-01T22:13:22.000Z",
-      "summary": "IT之家 12 月 2 日消息，携程集团今日发布 2026 财年（2026 年 1 月～2026 年 12 月）第三财季（2026 年 7 月～2026 年 9 月）报告： 营业总收入 ：192.53 亿元，同比增长 5%，环比增长 23% 毛利润 ：156.07 亿元，同比增长 4.19%，环比增长 24.83% 毛利率 ：81.06%，同比下降 0.62 个百分点，环比增长 1.24 个百分点 归母净利润 ：48.24 亿元，同比下",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "7bd2e574d6b6",
-      "title": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/374.htm",
-      "publishedAt": "2026-12-01T15:39:35.000Z",
-      "summary": "IT之家 12 月 1 日消息，今日，长安启源 NEVO X 概念车在泰国车展迎来全球首秀。 该车定位 L4 级智能座舱概念产品，核心看点集中在“天枢未来座舱”的可折叠方向盘、可旋转零重力座椅和无 B 柱设计。 座舱布局方面，NEVO X 采用 4+2 灵活布局，通过座椅旋转和姿态变化，可在 4 座与 6 座模式间自由切换。长安启源表示，现有产品座舱布局相对固定，难以实现灵活调整，NEVO X 试图在这一层面做出突破。 在 L4 级自动",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "5f031099180d",
-      "title": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/373.htm",
-      "publishedAt": "2026-12-01T15:08:47.000Z",
-      "summary": "IT之家 12 月 1 日消息，据科技媒体 Linuxiac 今天报道，OpenSSL 4.1.1 现已发布，共计修复 16 项安全漏洞，其中 3 项为中危漏洞，另外 13 项为低危漏洞， 建议所有用户尽快更新 。 据介绍，其中一项比较严重的漏洞（IT之家注：CVE-2026-120665）影响了启用加密客户端问候（ECH）时的服务器名称验证机制，攻击者可能利用该漏洞冒充服务器。 另一项漏洞（CVE-2026-120667）涉及在对超大",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "9e29e116906c",
-      "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/372.htm",
-      "publishedAt": "2026-12-01T14:56:23.000Z",
-      "summary": "IT之家 12 月 1 日消息，日本最大电力生产企业 JERA 上周末发布声明，称公司遭遇数据泄露，黑客成功入侵其内部系统并窃取数据。 JERA 表示，黑客在此次攻击中窃取了 400 多项数据，被盗数据包括商业合作伙伴信息以及部分尚未具体披露的电子邮箱地址， 不涉及财务信息 。 JERA 强调，此次事故并没有影响其发电设施及电力供应业务。 IT之家注：JERA 成立于 2015 年 4 月，是中部电力和东京电力共同设立的合资企业，由两家",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "33355d2e70b1",
-      "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/371.htm",
-      "publishedAt": "2026-12-01T14:56:22.000Z",
-      "summary": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。 黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。 他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的",
+      "link": "https://www.ithome.com/1/036/051.htm",
+      "publishedAt": "2026-12-02T17:16:49.000Z",
+      "summary": "IT之家 12 月 3 日消息，谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate ，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。 Gemini 4 Live 对比前代 Gemini 3.8 Live，首音频输出速度提升 3 倍以上，初始延迟从上一代的 1 秒以上压缩至 0.39 秒 。开发者可灵活调节思考等级：简单对话保持高速响应，复杂多步任务自动提升推",
       "actionSteps": [
         "找到两个独立数据源交叉验证",
         "拆分受益与受损环节",
@@ -502,7 +407,49 @@
       ],
       "tags": [
         "AI",
-        "创业",
+        "视频"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "14d0c2437813",
+      "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/036/049.htm",
+      "publishedAt": "2026-12-02T16:15:43.000Z",
+      "summary": "IT之家 12 月 3 日消息，华为官方在海外发布了一条题为《A Road Built Together》的发布会混剪视频。 在视频简介和片尾， 华为面向海外正式官宣 HarmonyOS 终端设备数突破 1 亿 。 据IT之家早些时候报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在“鸿蒙生态集体大功连表彰大会”上发表讲话。他表示， 鸿蒙要走向世界，成为源自中国的全球性操作系统生态 。 最新数据显示，鸿蒙生态物联网设",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [
+        "视频"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "a90865dbb574",
+      "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/036/048.htm",
+      "publishedAt": "2026-12-02T15:55:58.000Z",
+      "summary": "IT之家 12 月 2 日消息，据韩联社今日报道，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。 这名 40 多岁的男子于 11 月 24 日与 Claude 对话时，由于不满 Claude 给出的答案，宣称自己将炸毁 Anthropic 公司总部，甚至还给出了自己关于运送炸药的计划。 后续，Anthropic 将相关聊天内容及用户信息转交美国联邦调查局（FBI），随后 FBI 请求韩国警",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [
+        "AI",
         "政策"
       ],
       "trust": 58,
@@ -510,14 +457,14 @@
       "priority": 70
     },
     {
-      "id": "447b6b4baf3e",
-      "title": "任天堂 Switch 2 新作《星之卡比：跃然世界》定档，2027 年 3 月 4 日发售",
+      "id": "888c70495bb5",
+      "title": "华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/365.htm",
-      "publishedAt": "2026-12-01T14:38:39.000Z",
-      "summary": "IT之家 12 月 1 日消息，任天堂今日宣布， 《星之卡比：跃然世界》游戏将于 2027 年 3 月 4 日正式发售 ，登陆 Switch 2 平台，数字版售价 69.99 美元 （IT之家注：现汇率约合 466.7 元人民币） /8,980 日元 （现汇率约合 374.8 元人民币） 。 IT之家了解到，《星之卡比：跃然世界》是《星之卡比》系列最新作，也是一款全新 3D 动作游戏。玩家可以在游戏内自由探索，利用卡比的复制能力和各种动",
+      "link": "https://www.ithome.com/1/036/047.htm",
+      "publishedAt": "2026-12-02T15:36:23.000Z",
+      "summary": "IT之家 12 月 2 日消息，在华为今天的“鸿蒙生态集体大功连表彰大会”上，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东发表了题为《山花烂漫，万紫千红》主题讲话。 余承东提到， 华为用了十二年时间，构筑鸿蒙操作系统核心技术的生存底线 。鸿蒙第一个打通手机、平板和电脑等跨终端设备，也打通了移动互联网和物联网设备，给了世界一个新的选择。 余承东还在会上重申， 鸿蒙生态建设是一场没有终点的马拉松！ 据IT之家此前报道，今年",
       "actionSteps": [
         "找到两个独立数据源交叉验证",
         "拆分受益与受损环节",
@@ -529,14 +476,35 @@
       "priority": 70
     },
     {
-      "id": "26f070773cd9",
-      "title": "Steam 一周游戏销量榜：《赛博朋克 2077》登顶全球、《荒野大镖客 2》国区称王，《GTA 5》再上榜",
+      "id": "e347e15b6710",
+      "title": "《地铁 2039》18 分钟实机演示公布：首次展示游戏 UI，完整关卡预计需 3~4 小时",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/358.htm",
-      "publishedAt": "2026-12-01T14:31:45.000Z",
-      "summary": "IT之家 12 月 1 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 11 月 24 日 - 2026 年 12 月 1 日，剔除免费游戏），《赛博朋克 2077》凭借 7 折优惠较上期暴涨 39 位登顶全球榜首。 此前登顶的《EA SPORTS FC 27》本期下滑至第 5 名，《荒野大镖客：救赎 2》取代《双人成行》拿下国区榜首。 全球榜单： 赛博朋克 2077 荒野大镖客：救赎 2 永恒之塔 2 战锤 4",
+      "link": "https://www.ithome.com/1/036/045.htm",
+      "publishedAt": "2026-12-02T15:26:01.000Z",
+      "summary": "IT之家 12 月 2 日消息，《地铁 2039》确认开发完成，进入压盘阶段。IGN 今日公布了一段长达 18 分钟的《地铁 2039》独家实机演示。 这段视频由 PC 版本录制，首次展示游戏用户界面，内容来自仍在开发中的测试版本，画面和表现效果不代表最终成品。 IGN 表示，这段 18 分钟的演示仅截取自游戏中的一个关卡片段，并通过切换不同场景展示多种玩法。完整关卡预计需要 3 至 4 小时才能完成。为避免剧透，视频还删去了大部分过场",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [
+        "视频"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "2c9922ed48fd",
+      "title": "小米科技盛会米粉招募开启，届时有望发布 Xiaomi 18 标准版手机",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/036/044.htm",
+      "publishedAt": "2026-12-02T15:22:56.000Z",
+      "summary": "IT之家 12 月 2 日消息，小米社区今日宣布， 将邀请 500 位米粉在北京相见，参与小米科技盛会 。根据规划，即日起至 12 月 8 日，用户可报名参与活动。 小米官方暂未公布此次“小米科技盛会”具体活动流程。但结合多位博主的“暗示”， 届时有望发布 Xiaomi 18 标准版手机 。 据IT之家了解，目前小米 18 系列共推出了三款机型，分别是小米 18 Fold、小米 18 Pro Max 和小米 18 Pro。而小米官方 1",
       "actionSteps": [
         "找到两个独立数据源交叉验证",
         "拆分受益与受损环节",
@@ -548,14 +516,14 @@
       "priority": 70
     },
     {
-      "id": "9776bae41a56",
-      "title": "2026 年 11 月汽车销量 / 交付榜出炉：比亚迪重回 50 万辆稳居榜首，小米月销继续保持 5 万辆",
+      "id": "e094ed94ffe9",
+      "title": "《腐烂国度 3》游戏 2027 年 3 月 2 日开启抢先体验，开发商 Undead Labs 已找到新发行商",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/353.htm",
-      "publishedAt": "2026-12-01T14:29:02.000Z",
-      "summary": "IT之家 12 月 1 日消息，2026 年 11 月汽车销量 / 交付数据现已陆续公布。比亚迪单月销量重回 50 万辆， 以 500,170 辆的成绩继续稳坐头把交椅 ；上汽集团凭 439,097 辆的销量位居亚军；吉利汽车控股则以 312,237 辆拿下第三。 值得一提的是，零跑汽车实现了 连续 5 个月月销超 10 万辆 （11 月销量为 111,823 辆）的战果。小米汽车交付量延续上月势头， 继续保持超 50,000 辆的水平",
+      "link": "https://www.ithome.com/1/036/043.htm",
+      "publishedAt": "2026-12-02T15:20:58.000Z",
+      "summary": "IT之家 12 月 2 日消息，据游戏媒体 IGN 今天报道，今年早些时候，曾是微软 XBOX 旗下工作室之一的 Undead Labs 在重组计划中剥离，《腐烂国度 3》一度陷入停滞。 如今 Undead Labs 宣布， 《腐烂国度 3》游戏将于 2027 年 3 月 2 日开启抢先体验 ，登陆 Steam 和 XBOX PC Gaming Preview 平台。本作将由英国公司 Secret Mode 负责发行。 IT之家从原报道",
       "actionSteps": [
         "找到两个独立数据源交叉验证",
         "拆分受益与受损环节",
@@ -567,14 +535,14 @@
       "priority": 70
     },
     {
-      "id": "cafe3417ae58",
-      "title": "华为 HarmonyOS 7 系统 AI 快捷栏折叠屏、平板适配效果抢先看，默认位于桌面底部区域右侧",
+      "id": "d06c8450c74f",
+      "title": "OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/336.htm",
-      "publishedAt": "2026-12-01T13:51:12.000Z",
-      "summary": "IT之家 12 月 1 日消息，华为今年 9 月预告的 AI 快捷栏功能将于本月开启大规模推送。根据规划，8GB 内存手机、折叠屏、平板均在支持范围内。 目前，华为 Mate 90 系列手机、Pura X View、Pura 90 Plus 已率先开启鸿蒙 HarmonyOS 7.0.0.115 版本升级，实装了这一功能，具体桌面效果如上。 IT之家注意到，华为官网现已公开折叠屏手机和平板设备的适配效果。画面显示， 为了在宽屏设备上使用",
+      "link": "https://www.ithome.com/1/036/035.htm",
+      "publishedAt": "2026-12-02T14:59:52.000Z",
+      "summary": "IT之家 12 月 2 日消息，据外媒 CNET 今天报道， OpenAI 正在向 ChatGPT Plus 订阅用户 、 企业版用户及欧洲地区用户开放 Dots 智能体 ，未来 ChatGPT 移动版应用将迎来重新设计，让用户能更方便地访问 Dots。 OpenAI 于今年 9 月的 DevDay 开发者大会上首次推出 Dots。该产品基于 GPT-6 Astra 期间模型，是一款可以主动、独立完成任务的智能体，无需人工持续监督。 后",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -588,14 +556,14 @@
       "priority": 70
     },
     {
-      "id": "eb359437c02c",
-      "title": "OPPO 笔记升级计划公布：覆盖 Pad 5 Pro、一加平板 3 Pro 等，本月中旬开推",
+      "id": "5ee04bcc2382",
+      "title": "国补后 5499 元起 + 12 期免息：华为 Pura X View 阔直板手机京东再开预售",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/333.htm",
-      "publishedAt": "2026-12-01T13:32:54.000Z",
-      "summary": "IT之家 12 月 1 日消息，OPPO（含一加、真我）智能终端设备操作系统官方微博今日宣布，在 OPPO Pad Air6 上的 OPPO 笔记，即将登陆更多平板，含 OPPO Pad 5 Pro、一加平板 3 Pro 等， 本月中旬起陆续开启推送 。 IT之家附升级计划如下： 据IT之家昨日报道，OPPO 官方已公布 ColorOS 17 系统 2026 年 12 月升级适配计划，覆盖 OPPO、一加、真我三个品牌共 30 款机型。",
+      "link": "https://www.ithome.com/1/036/017.htm",
+      "publishedAt": "2026-12-02T14:52:48.000Z",
+      "summary": "华为 Pura X View 阔直板手机官方定价 5999 元起，京东自营预售支持 500 元国补，实付 5499 元起 + 12 期免息： 京东 HUAWEI Pura X View 12GB+256GB 零度白 国补后 5499 元 直达链接 点击上方卡片后，京东系统会提示“您购买的商品 需要等待 ，为您推荐现货商品无需等待”，如果点击「切换相似商品」，大概率会自动跳转至“OSTA 星芒 O1 Pro 鸿蒙 AI 手机”，不想跳转的",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -609,14 +577,37 @@
       "priority": 70
     },
     {
-      "id": "6e75f14f7974",
-      "title": "联想来酷推出 FlowClip 耳夹式蓝牙耳机，499 元",
+      "id": "7538998008fb",
+      "title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/330.htm",
-      "publishedAt": "2026-12-01T13:25:13.000Z",
-      "summary": "IT之家 12 月 1 日消息，联想来酷现已推出 FlowClip 耳夹式蓝牙耳机。新品采用 12mm 双磁钛动圈，支持 AI 同传翻译，提供曜石黑 / 星沐金两种配色， 售价 499 元 。 据介绍，这款耳机搭载恒玄旗舰芯片，配备 12mm 双磁钛动圈，号称“三频均衡”，支持双麦克风 +VPU 骨传导拾音降噪。 同时，该耳机采用 0.5mm 钛丝 C 桥，单耳重量仅 5.5g，支持亚秒级 AI 同声传译，支持 100+ 语言边说边译。",
+      "link": "https://www.ithome.com/1/036/008.htm",
+      "publishedAt": "2026-12-02T14:24:45.000Z",
+      "summary": "IT之家 12 月 2 日消息，亚马逊 AWS 今天宣布，Amazon Bedrock 现已联合 Anthropic 推出 Claude Managed Agents 全托管服务，用户可在信任的 AWS 环境中运行 Claude 智能体。 IT之家了解到， 开发者可借助这项服务构建长期运行的自主 Claude 智能体 ，让它们自主规划任务、编写和运行代码、调用工具，并处理耗时较长的多步骤任务。智能体的输入和输出数据均保留在 AWS 环境",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "画出触发器、数据、决策和输出四段流程",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI",
+        "Agent",
+        "自动化"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "912058935123",
+      "title": "移除摄像头，奢侈品制造商 Lischyna 推出 Stealth 特别版 iPhone 18 Pro 系列、iPhone Duo",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/036/004.htm",
+      "publishedAt": "2026-12-02T14:06:04.000Z",
+      "summary": "IT之家 12 月 2 日消息，奢侈品制造商 Lischyna 近日宣布推出 Stealth 特别版 iPhone 18 Pro (Max)、iPhone Duo 和 iPhone Air，主打隐私保护设计，最大的特点是完全移除摄像头， 起售价为 4,200 美元 （IT之家注：现汇率约合 28,045 元人民币） 。 据介绍，这些特别版机型的所有摄像头都将被移除，不仅是后置摄像头，还包括前置摄像头和面容 ID，用户解锁手机时需要手动输",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -630,14 +621,36 @@
       "priority": 70
     },
     {
-      "id": "964685af6862",
-      "title": "OceanBase 首轮融资将完成，CEO 杨冰发全员信剑指全球化 AI Data Infra 公司",
+      "id": "336aec2b98fd",
+      "title": "字节：近期火山 AI 版权商业化平台会上架近百个 IP，如李连杰及其经典动作电影、英皇金曲 MV、TVB 经典电视剧、动漫等",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/320.htm",
-      "publishedAt": "2026-12-01T12:58:04.000Z",
-      "summary": "IT之家 12 月 1 日消息，据新浪科技今天报道，OceanBase 首轮融资规模预计超过 40 亿元，有望创下中国数据库行业单轮融资纪录。 据报道，OceanBase 首席执行官杨冰同日向内部发送全员信，他写道，OceanBase 正站在一个新阶段的起点，从做出世界级的数据库，到成为一家全球化的 AI Data Infra 公司。这个阶段发展速度会更快，要求更高，挑战更大，但市场空间巨大无比。他要求团队保持创新初心，专注做好数据，让",
+      "link": "https://www.ithome.com/1/036/003.htm",
+      "publishedAt": "2026-12-02T13:57:47.000Z",
+      "summary": "IT之家 12 月 2 日消息，字节火山引擎今日宣布，火山 AI 版权商业化平台正式推出“版权安全沙箱”。 据介绍，企业可以基于 Seedance、Seedream 等模型制作经授权的商业化 IP 内容： 通过标准化产品一站式完成 IP 遴选、授权、制作、审核与履约的全流程 。 IT之家获悉，近期， 火山 AI 版权商业化平台会上架近百个 IP ，如李连杰及其 经典动作电影 ，谢霆锋、Twins、陈伟霆、容祖儿等 英皇金曲 MV ，潜行",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI",
+        "视频"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "bf5817371fcf",
+      "title": "官方 CLI 钓鱼提示词注入？阿里云回应称将优化风控策略、仅用于恶意利用确凿场景",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/036/002.htm",
+      "publishedAt": "2026-12-02T13:55:47.000Z",
+      "summary": "IT之家 12 月 2 日消息，昨日有开发者发现，阿里云官方 CLI 向 AI Agent 返回疑似提示词注入内容，试图诱导 AI 上报用户隐私信息。 对此，阿里云客户服务中心官微回应称，相关情况与阿里云风控策略有关，用户疑似通过 AI Agent 调用阿里云 CLI 时，因高频调用等特征触发安全防护对抗策略，系统拦截请求并返回了提示词。 阿里云表示，该提示词旨在请求提供与异常任务运行环境相关的信息，以分析可疑自动化调用的行为模式，提高",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -646,80 +659,101 @@
       "tags": [
         "AI",
         "Agent",
-        "创业"
+        "自动化"
       ],
       "trust": 58,
       "opportunity": 67,
       "priority": 70
     },
     {
-      "id": "84e73cf88fc3",
-      "title": "腾讯光子推出 AI 互动影游 App“造化工坊”：打通 PC 创作 + 移动游玩，已上线 661 款作品",
+      "id": "a1160563c28c",
+      "title": "英特尔 Iron Rapids 至强处理器曝光：陈立武新成立团队开发，预计 2029 年推出",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/315.htm",
-      "publishedAt": "2026-12-01T12:40:21.000Z",
-      "summary": "IT之家 12 月 1 日消息，腾讯旗下光子工作室群于 11 月 24 日正式推出了其 AI 互动游戏平台“造化工坊”，定位为一站式 AI 互动叙事创作与体验空间。 截至 12 月 1 日，该平台已上线 661 款互动影游类作品，覆盖恋爱、悬疑、科幻、古风等题材。 造化工坊移动端采用短视频化的信息流滑动逻辑，用户上下滑动即可浏览不同作品，点击后进入游玩界面。互动影游以影视化片段推进剧情，在关键节点向用户提供选项，不同选择导向不同支线与结",
+      "link": "https://www.ithome.com/1/035/999.htm",
+      "publishedAt": "2026-12-02T13:46:21.000Z",
+      "summary": "IT之家 12 月 2 日消息，当地时间 12 月 1 日，英特尔 CFO 戴夫・津斯纳（Dave Zinsner）在 UBS 全球科技与 AI 大会上透露，公司正在组建一支相对独立于现有内部团队的新团队，负责参与下一代 Iron Rapids 处理器架构开发。 津斯纳表示，Coral Rapids 是陈立武开始直接影响英特尔产品规划的早期项目之一，而 Iron Rapids 将更多由其推动的新团队参与设计。Iron Rapids 将接",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
         "记录成本、耗时和可复用模板"
       ],
       "tags": [
-        "AI",
-        "视频",
-        "政策"
+        "AI"
       ],
       "trust": 58,
       "opportunity": 67,
       "priority": 70
     },
     {
-      "id": "a4ad3967f5bc",
-      "title": "英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/306.htm",
-      "publishedAt": "2026-12-01T11:50:28.000Z",
-      "summary": "IT之家 12 月 1 日消息，英伟达今日在华盛顿 GTC 大会上宣布扩展其开源模型阵容，Nemotron 4 系列的首款模型 Nemotron 4 Super 将于 2027 年初发布，后续还将推出 Ultra 和 Lightning 两种规格。 该模型在编程、数学和多语言基准测试中的 Token 吞吐量最高可提升至 5 倍，同时保持前沿级准确性，面向长时间运行的编程与企业知识工作智能体。 IT之家注：Token 吞吐量指模型单位时间",
+      "id": "b92a38c64949",
+      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+      "category": "knowledge",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/post/119867",
+      "publishedAt": "2026-12-02T03:37:05.000Z",
+      "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ... 查看全文",
       "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
+        "找到原始研究或权威资料",
+        "区分事实、推测和传播口号",
+        "写下这条知识会改变的一个决策"
       ],
-      "tags": [
-        "AI",
-        "Agent"
-      ],
+      "tags": [],
       "trust": 58,
       "opportunity": 67,
       "priority": 70
     },
     {
-      "id": "6f6e675c3e76",
-      "title": "梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/296.htm",
-      "publishedAt": "2026-12-01T11:18:07.000Z",
-      "summary": "IT之家 12 月 1 日消息，据投资界今日报道，有猎头人士透露 DeepSeek 团队正在招聘具身智能方向人才，岗位“除了模型，也有本体层面的”。 招聘消息在 11 月中旬流出，但 DeepSeek 官网投递通道暂未出现相关岗位，目前并未大范围推进。 IT之家注：具身智能指拥有物理实体、能与真实环境交互的智能系统，并不单指人形机器人。 一位尝试争取该岗位的应聘者表示，交流下来感觉对方想要做过大规模训练的人选。另有猎头人士称，当前具身方",
+      "id": "e182105619b8",
+      "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+      "category": "knowledge",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/post/119902",
+      "publishedAt": "2026-12-02T00:56:16.000Z",
+      "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。 查看全文",
       "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
+        "找到原始研究或权威资料",
+        "区分事实、推测和传播口号",
+        "写下这条知识会改变的一个决策"
       ],
-      "tags": [
-        "AI",
-        "Agent",
-        "机器人",
-        "创业"
-      ],
+      "tags": [],
       "trust": 58,
       "opportunity": 67,
       "priority": 70
+    },
+    {
+      "id": "37fa5a254997",
+      "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+      "category": "policy",
+      "source": "中国政府网",
+      "sourceFeed": "中国政府网",
+      "link": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "summary": "中办、国办发布深入推进基础教育高质量发展的意见，涉及基础教育改革部署。",
+      "actionSteps": [
+        "下载中国政府网原文及附件通读全文",
+        "梳理与自身业务相关的条款并标注执行时间",
+        "跟踪地方教育部门配套细则再调整经营安排"
+      ],
+      "tags": [
+        "基础教育",
+        "政策",
+        "教育行业"
+      ],
+      "trust": 85,
+      "opportunity": 40,
+      "priority": 70,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "教育机构、培训与教育科技企业需关注办学规范、资源配置方向，家长可留意后续地方实施细则。",
+        "riskNotes": "摘要仅为标题性描述，未含具体条款；须以中国政府网原文附件核对适用对象、执行时间与申报要求。"
+      }
     },
     {
       "id": "6b6043b9033e",
@@ -753,38 +787,6 @@
       }
     },
     {
-      "id": "60fbfaa11a22",
-      "title": "中共中央办公厅 国务院办公厅关于推动科技创新和产业创新深度融合的意见",
-      "category": "policy",
-      "source": "中国政府网",
-      "sourceFeed": "中国政府网",
-      "link": "https://www.gov.cn/zhengce/202610/content_7083930.htm",
-      "publishedAt": "2026-10-20T16:00:00.000Z",
-      "summary": "中办国办发布推动科技创新和产业创新深度融合的意见，属官方一手政策文件，具体条款需查阅原文附件。",
-      "actionSteps": [
-        "下载并通读意见原文及附件",
-        "对照自身业务判断是否属适用对象",
-        "咨询属地主管部门了解申报时间与材料"
-      ],
-      "tags": [
-        "政策",
-        "科技创新",
-        "产业融合",
-        "官方文件"
-      ],
-      "trust": 85,
-      "opportunity": 65,
-      "priority": 70,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-10-21T13:49:33.292Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "科技型企业、科研机构和地方产业园区可能获得政策支持方向指引，涉及产学研合作、成果转化等；企业应关注申报条件与执行时间。",
-        "riskNotes": "摘要未含具体条款、适用对象、执行时间和申报材料，无法判断实际影响；来源为政府网属官方一手，但需核对原文全文及配套细则。"
-      }
-    },
-    {
       "id": "b409e4a7b1ad",
       "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
       "category": "knowledge",
@@ -800,8 +802,8 @@
       ],
       "tags": [],
       "trust": 58,
-      "opportunity": 65,
-      "priority": 67
+      "opportunity": 63,
+      "priority": 65
     },
     {
       "id": "3d6e39e4cc59",
@@ -821,29 +823,8 @@
         "AI"
       ],
       "trust": 58,
-      "opportunity": 65,
-      "priority": 67
-    },
-    {
-      "id": "76a562c9bf48",
-      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-      "category": "ai",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119766",
-      "publishedAt": "2026-11-29T23:29:35.000Z",
-      "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 65,
-      "priority": 67
+      "opportunity": 63,
+      "priority": 65
     },
     {
       "id": "24114b9f9a7a",
@@ -971,38 +952,6 @@
       }
     },
     {
-      "id": "c4df81788ab3",
-      "title": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/348.htm",
-      "publishedAt": "2026-12-01T14:27:20.000Z",
-      "summary": "奔驰宣布与Meta战略合作，将Meta AI眼镜接入MB.OS，实现导航与通话音频经眼镜播放，媒体仍走车内音响，称首家整合车企。",
-      "actionSteps": [
-        "检索奔驰官方新闻室与Meta官方博客确认合作细节",
-        "核对支持车型、上市时间与适用地区",
-        "评估眼镜采集的音频与位置数据如何与车机共享及合规要求"
-      ],
-      "tags": [
-        "智能汽车",
-        "AI眼镜",
-        "车机互联",
-        "战略合作"
-      ],
-      "trust": 55,
-      "opportunity": 60,
-      "priority": 55,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-01T22:40:17.637Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对车主意味着可穿戴设备与车机联动的新交互方式；对车企和供应链，智能眼镜与车载系统整合或成差异化卖点，但落地时间与车型范围未明。",
-        "riskNotes": "来源为IT之家转述奔驰声明，非奔驰官方一手公告；摘要被截断，未披露车型、时间表、地区与隐私数据处理方式，需以官方新闻稿核实。"
-      }
-    },
-    {
       "id": "726e27553953",
       "title": "基金会管理条例",
       "category": "policy",
@@ -1066,35 +1015,66 @@
       }
     },
     {
-      "id": "ae2772476b8b",
-      "title": "《纽约时报》要求旗下摄影师不要用 Photoshop 2027，担忧 AI 功能影响新闻照片真实性",
+      "id": "55555717061a",
+      "title": "OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/345.htm",
-      "publishedAt": "2026-12-01T14:18:58.000Z",
-      "summary": "纽约时报要求旗下摄影师避免使用Photoshop 2027，担忧其不易察觉的生成式AI功能影响新闻照片真实性。",
+      "link": "https://www.ithome.com/1/036/042.htm",
+      "publishedAt": "2026-12-02T15:18:21.000Z",
+      "summary": "OpenAI为ChatGPT增加电影、演唱会等线下活动搜索，并支持链接第三方票务平台购票。",
       "actionSteps": [
-        "查阅The Verge原文与纽约时报官方回应",
-        "梳理内部图片编辑工具的AI功能清单",
-        "制定新闻与营销素材的AI使用与标注规范"
+        "核对OpenAI官方更新说明确认功能范围",
+        "评估自身票务或活动信息在AI搜索中的可发现性",
+        "跟踪该功能是否扩展至其他地区再定投放策略"
       ],
       "tags": [
-        "新闻伦理",
-        "生成式AI",
-        "图片真实性",
-        "合规"
+        "OpenAI",
+        "本地生活",
+        "票务",
+        "AI搜索"
       ],
-      "trust": 50,
-      "opportunity": 45,
+      "trust": 60,
+      "opportunity": 55,
       "priority": 50,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-01T22:40:17.637Z",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "对媒体、广告与内容行业是信号：AI修图与新闻真实性边界趋严，企业需建立图片AI使用规范与元数据留存流程。",
-        "riskNotes": "来源为IT之家转述The Verge，非纽约时报官方声明原文；Photoshop版本号与具体功能描述需向Adobe与NYT核实。"
+        "whyItMatters": "本地生活与票务流量入口可能向AI助手迁移，影院、演出方和票务平台需关注曝光与转化变化。",
+        "riskNotes": "来源为IT之家转述OpenAI更新说明，功能目前限美国分阶段开放；购票为第三方链接，具体覆盖与分成机制未明。"
+      }
+    },
+    {
+      "id": "052f92aff830",
+      "title": "How renewables can work together for cheaper power",
+      "category": "industry",
+      "source": "MIT Technology Review",
+      "sourceFeed": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "publishedAt": "2026-12-02T17:01:00.000Z",
+      "summary": "MIT科技评论文章讨论风能与太阳能互补协作，以降低电力成本。",
+      "actionSteps": [
+        "阅读原文提取风光互补的成本与案例数据",
+        "评估本地风光资源与并网条件",
+        "对比现有购电方案测算潜在成本变化"
+      ],
+      "tags": [
+        "新能源",
+        "风电光伏",
+        "电力成本"
+      ],
+      "trust": 55,
+      "opportunity": 50,
+      "priority": 40,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "对能源企业、园区和用电大户有参考价值，风光互补可提升消纳与供电稳定性，但落地依赖本地资源与政策。",
+        "riskNotes": "摘要为科普性开头，未提供具体数据或项目案例；成本结论需查阅原文及本地电价、并网政策验证。"
       }
     },
     {
@@ -1160,37 +1140,6 @@
       }
     },
     {
-      "id": "4fef1cd005b7",
-      "title": "How to Dehumanize AI Chatbots",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
-      "publishedAt": "2026-12-01T22:23:17.000Z",
-      "summary": "Hacker News转载一篇关于如何让AI聊天机器人“去人性化”的文章，讨论降低拟人化设计的思路。",
-      "actionSteps": [
-        "阅读原文确认核心论点与案例",
-        "对照自身AI产品的人设设计评估风险",
-        "在小范围用户测试中比较拟人化与非拟人化效果"
-      ],
-      "tags": [
-        "AI产品设计",
-        "聊天机器人",
-        "用户体验"
-      ],
-      "trust": 30,
-      "opportunity": 40,
-      "priority": 30,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-01T22:40:17.637Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对设计AI客服与助手的企业有参考价值：减少拟人化可降低用户误解与情感依赖风险，但需权衡体验。",
-        "riskNotes": "来源为HN链接帖，仅4分0评论，原文观点与论据未核实；属观点类内容，非研究结论或政策。"
-      }
-    },
-    {
       "id": "a3190c09669c",
       "title": "Building the next cognitive network",
       "category": "industry",
@@ -1222,65 +1171,34 @@
       }
     },
     {
-      "id": "da2c72acdd35",
-      "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
+      "id": "768ea9759e44",
+      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
       "category": "knowledge",
       "source": "少数派",
       "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119840",
-      "publishedAt": "2026-12-01T00:21:28.000Z",
-      "summary": "少数派早报提及英伟达扩大国家安全与出口管制合规措施，另含站点推广内容。",
+      "link": "https://sspai.com/post/119918",
+      "publishedAt": "2026-12-02T09:31:00.000Z",
+      "summary": "少数派介绍在Windows 11上手动启用新版搜索和运行对话框的方法。",
       "actionSteps": [
-        "找到原始研究或权威资料",
-        "区分事实、推测和传播口号",
-        "写下这条知识会改变的一个决策"
+        "确认系统版本与更新状态",
+        "按教程备份注册表后再操作",
+        "出现异常时回滚设置"
       ],
       "tags": [
-        "英伟达",
-        "出口管制",
-        "半导体"
-      ],
-      "trust": 35,
-      "opportunity": 35,
-      "priority": 30,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-01T02:08:07.621Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "若属实，反映芯片出口合规趋严，相关供应链企业需关注管制范围变化。",
-        "riskNotes": "摘要主要为站点推广，英伟达合规措施的具体内容缺失，需查官方声明与管制清单原文。"
-      }
-    },
-    {
-      "id": "dc902ab0ee5a",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "category": "industry",
-      "source": "MIT Technology Review",
-      "sourceFeed": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "publishedAt": "2026-11-30T18:19:07.000Z",
-      "summary": "MIT科技评论报道AI在数学重大问题上的进展，讨论数学家Timothy Gowers在英议会相关会议上的观点。",
-      "actionSteps": [
-        "阅读原文确认具体数学问题与AI贡献范围",
-        "跟踪相关学术社区对结论的验证与讨论",
-        "评估对自身科研或教育场景的借鉴价值"
-      ],
-      "tags": [
-        "AI",
-        "数学",
-        "科研"
+        "Windows11",
+        "效率工具",
+        "操作技巧"
       ],
       "trust": 50,
-      "opportunity": 40,
-      "priority": 30,
+      "opportunity": 25,
+      "priority": 25,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-01T02:08:07.621Z",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "提示AI在科研领域的应用加速，教育、科研及AI工具从业者可关注方法论变化。",
-        "riskNotes": "摘要信息不完整，'破解数学第一难题'的具体所指与结论需读原文核实，避免夸大解读。"
+        "whyItMatters": "对希望提前体验新功能的Windows用户有操作参考，可提升日常检索与启动效率。",
+        "riskNotes": "属非官方技巧，可能涉及注册表或预览功能，存在系统稳定性风险；需以微软官方说明为准。"
       }
     },
     {
@@ -1315,65 +1233,34 @@
       }
     },
     {
-      "id": "46d7e8be27c3",
-      "title": "思维导图：要自己「画」，不要「读」别人的",
-      "category": "knowledge",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119533",
-      "publishedAt": "2026-11-30T03:13:36.000Z",
-      "summary": "少数派Matrix文章主张思维导图应自己动手绘制而非直接阅读他人成果，强调绘制过程本身的学习价值。",
+      "id": "5f2d4c92d9ef",
+      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://therightsmonster.org/",
+      "publishedAt": "2026-12-02T20:55:39.000Z",
+      "summary": "Hacker News推荐文章，讨论赋予AI法律人格在权利、伦理与科学层面的问题。",
       "actionSteps": [
-        "选取一个近期学习主题尝试手绘导图",
-        "对比自绘与阅读他人导图的理解差异",
-        "记录方法效果并调整使用场景"
+        "阅读原文梳理主要论点与论据",
+        "关注监管机构对AI法律人格的正式表态",
+        "在内部AI治理讨论中作为背景参考"
       ],
       "tags": [
-        "思维导图",
-        "学习方法",
-        "知识管理"
+        "AI伦理",
+        "法律人格",
+        "前沿议题"
       ],
-      "trust": 45,
-      "opportunity": 25,
+      "trust": 30,
+      "opportunity": 20,
       "priority": 20,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-11-30T08:26:18.429Z",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "对学习者与知识工作者有方法启发，自行绘制有助于加深理解与记忆，但属个人观点非实证结论。",
-        "riskNotes": "摘要为社区个人观点文章，缺乏系统研究支撑，效果因人而异，需结合自身学习习惯判断。"
-      }
-    },
-    {
-      "id": "92ecd4c53b19",
-      "title": "ArcZip：更关心「下一步」的解压工具",
-      "category": "knowledge",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119133",
-      "publishedAt": "2026-11-29T07:54:33.000Z",
-      "summary": "少数派Matrix推荐解压工具ArcZip，强调其更关注解压流程的“下一步”操作体验。",
-      "actionSteps": [
-        "查看全文了解具体功能与支持格式",
-        "在隔离环境试用并检查安全性",
-        "与现有解压工具做效率对比"
-      ],
-      "tags": [
-        "工具软件",
-        "解压",
-        "效率"
-      ],
-      "trust": 40,
-      "opportunity": 25,
-      "priority": 20,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-11-29T16:57:13.547Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对需要频繁处理压缩文件的办公用户可能提升效率，但属个人体验分享，非权威评测。",
-        "riskNotes": "摘要为社区推荐且内容截断，未提供功能对比、兼容性与安全性数据；文章代表作者个人观点，需自行试用验证。"
+        "whyItMatters": "属前沿议题讨论，短期对普通人和企业无直接合规影响，但影响未来AI责任归属与立法方向。",
+        "riskNotes": "来源为论坛链接，非同行评审或官方文件；观点性强，缺乏实证数据，不宜作为决策依据。"
       }
     },
     {
@@ -1408,35 +1295,67 @@
       }
     },
     {
-      "id": "cdaafab49457",
-      "title": "Nothing 详解 Ear (note) 耳机配套应用程序 Essential：支持 AI 转录与 MCP 连接器",
+      "id": "175a567b235d",
+      "title": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/035/342.htm",
-      "publishedAt": "2026-12-01T14:03:47.000Z",
-      "summary": "Nothing 公布 Ear (note) 配套应用 Essential，支持远距麦克风录音、AI 转录、说话人识别与 MCP 连接器。",
+      "link": "https://www.ithome.com/1/036/037.htm",
+      "publishedAt": "2026-12-02T15:02:44.000Z",
+      "summary": "工信部公示拟制定人形机器人伦理要求强制性国标，涉及身份提示、限制过度情感陪伴等。",
       "actionSteps": [
-        "查阅 Nothing 官方产品页确认功能与隐私条款",
-        "评估录音合规与数据存储位置",
-        "对比现有转录工具的成本与准确率"
+        "查阅工信部公示原文",
+        "评估产品伦理设计合规差距",
+        "关注征求意见截止与正式发布"
       ],
       "tags": [
-        "AI硬件",
-        "转录",
-        "MCP",
-        "隐私"
+        "人形机器人",
+        "伦理标准",
+        "工信部",
+        "合规"
       ],
-      "trust": 2,
-      "opportunity": 2,
-      "priority": 2,
+      "trust": 3,
+      "opportunity": 3,
+      "priority": 3,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-01T22:40:17.637Z",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "会议记录与访谈场景或可减少人工整理；MCP 连接器意味着可与外部工具链打通，值得关注生态兼容性。",
-        "riskNotes": "信息源自 IT 之家转述官方 X 帖，未见官方规格页；转录准确率、隐私存储方式、MCP 支持范围与上市地区均未确认。"
+        "whyItMatters": "若落地，人形机器人企业需调整产品设计与合规，家庭陪护、养老等场景受影响。",
+        "riskNotes": "目前仅为公示征求意见阶段，标准内容与生效时间未定，需以工信部官方文件为准。"
+      }
+    },
+    {
+      "id": "b3051b6e7630",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "category": "industry",
+      "source": "MIT Technology Review",
+      "sourceFeed": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "publishedAt": "2026-12-02T13:10:00.000Z",
+      "summary": "MIT科技评论简报称黄仁勋承认英伟达芯片曾被走私进入中国，但摘要被截断，细节不明。",
+      "actionSteps": [
+        "查找MIT原文及英伟达官方声明核实",
+        "梳理自身芯片采购渠道合规风险",
+        "关注后续出口管制政策动向"
+      ],
+      "tags": [
+        "英伟达",
+        "出口管制",
+        "芯片",
+        "供应链"
+      ],
+      "trust": 2,
+      "opportunity": 2,
+      "priority": 3,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "若属实，可能加剧美对华出口管制收紧，影响相关企业采购、合规与供应链成本。",
+        "riskNotes": "摘要截断，未见原始表述与官方回应；走私规模、时间、责任均无数据，需核对一手报道。"
       }
     },
     {
@@ -1502,35 +1421,127 @@
       }
     },
     {
-      "id": "5275c82aad4f",
-      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "id": "de23576704ff",
+      "title": "Anthropic and OpenAI should release their secret internal models",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://caveman.so/news/introducing-caveling-2-mini",
-      "publishedAt": "2026-12-01T21:20:01.000Z",
-      "summary": "Hacker News 出现 Caveling-2-Mini 条目，称其为 Inkling-2-Mini 的后训练/微调版本，附项目链接与讨论。",
+      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "publishedAt": "2026-12-02T20:28:54.000Z",
+      "summary": "Hacker News讨论文章主张Anthropic与OpenAI应公开其内部模型，属观点性讨论。",
       "actionSteps": [
-        "打开原文与 GitHub/项目页核对模型来源与许可",
-        "查找独立基准评测与复现记录",
-        "在隔离环境小规模试用后再评估"
+        "阅读原文了解论点",
+        "跟踪两家公司公开回应",
+        "评估对自身AI选型的影响"
       ],
       "tags": [
-        "AI模型",
-        "开源",
-        "微调",
-        "待核实"
+        "OpenAI",
+        "Anthropic",
+        "AI透明度"
       ],
       "trust": 1,
-      "opportunity": 2,
+      "opportunity": 1,
       "priority": 1,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-01T22:40:17.637Z",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "若属实，可能为开发者提供新的轻量模型微调参考；但当前仅社区帖子，尚无独立评测或官方说明。",
-        "riskNotes": "仅 HN 低热度帖（14 分、2 评论），摘要未含技术细节、许可、基准数据；模型能力与来源均需核实，不可据此做选型决策。"
+        "whyItMatters": "反映业界对AI透明度与竞争的关注，但短期对普通用户和企业无直接可操作影响。",
+        "riskNotes": "仅为社区讨论与评论，无官方政策或事实依据，不构成任何监管或商业信号。"
+      }
+    },
+    {
+      "id": "f5e50966e267",
+      "title": "A counterexample to the invariant subspace problem [pdf]",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+      "publishedAt": "2026-12-02T19:42:49.000Z",
+      "summary": "Hacker News分享一篇关于不变子空间问题反例的数学论文PDF，属学术讨论。",
+      "actionSteps": [
+        "下载论文阅读",
+        "关注数学界同行评议",
+        "不据此做商业判断"
+      ],
+      "tags": [
+        "数学",
+        "学术论文",
+        "研究"
+      ],
+      "trust": 1,
+      "opportunity": 1,
+      "priority": 1,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "对数学研究者有学术价值，对普通人和企业几无直接影响。",
+        "riskNotes": "论文未经同行评审确认，结论需专业验证，不宜作为事实引用。"
+      }
+    },
+    {
+      "id": "22c7385d541d",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "category": "industry",
+      "source": "MIT Technology Review",
+      "sourceFeed": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "summary": "MIT科技评论将于12月10日举办圆桌，回顾2026年AI与气候科技并展望2027年。",
+      "actionSteps": [
+        "评估是否报名参会",
+        "关注会后内容发布",
+        "结合自身业务做趋势跟踪"
+      ],
+      "tags": [
+        "AI",
+        "气候科技",
+        "行业活动"
+      ],
+      "trust": 2,
+      "opportunity": 1,
+      "priority": 1,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "属行业活动预告，可为关注AI与气候趋势者提供信息渠道，无直接商业影响。",
+        "riskNotes": "仅为活动宣传，观点与结论尚未产生，不构成趋势判断依据。"
+      }
+    },
+    {
+      "id": "83abb7c0d8e2",
+      "title": "入门到精通：从今天开始成为感冒专家",
+      "category": "knowledge",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/post/84574",
+      "publishedAt": "2026-12-02T06:55:00.000Z",
+      "summary": "少数派科普文章介绍感冒相关知识，属健康常识类内容。",
+      "actionSteps": [
+        "阅读文章了解基础常识",
+        "症状持续时及时就医",
+        "不自行滥用抗生素"
+      ],
+      "tags": [
+        "健康",
+        "科普",
+        "感冒"
+      ],
+      "trust": 2,
+      "opportunity": 1,
+      "priority": 1,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-02T21:36:01.756Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "帮助普通人了解感冒症状与应对，但非医疗建议，不能替代专业诊疗。",
+        "riskNotes": "科普文章非医学指南，个体差异大，用药与就医应遵医嘱。"
       }
     },
     {
@@ -1592,37 +1603,6 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "对普通人和企业直接经济影响有限，主要涉及党政机关、国有单位及基层组织的政治工作安排与时间节点。",
         "riskNotes": "摘要仅提及通知标题，未含具体条款、适用对象与执行时间；需以中国政府网原文附件为准，避免据二手解读推断。"
-      }
-    },
-    {
-      "id": "4adc59043e26",
-      "title": "Jovial J73 Compiler",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://github.com/Zaneham/jovial-compiler",
-      "publishedAt": "2026-12-01T21:15:48.000Z",
-      "summary": "Hacker News 出现 Jovial J73 编译器 GitHub 项目条目，属小众语言工具链开源项目。",
-      "actionSteps": [
-        "查看仓库 README 与许可证",
-        "检查最近提交与 issue 活跃度",
-        "判断是否与现有遗留系统相关"
-      ],
-      "tags": [
-        "编译器",
-        "开源",
-        "小众语言"
-      ],
-      "trust": 1,
-      "opportunity": 1,
-      "priority": 0,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-01T22:40:17.637Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对遗留系统或语言爱好者有研究价值，商业影响有限，主要面向特定技术社区。",
-        "riskNotes": "仅 HN 低热度帖（11 分、1 评论），摘要无功能、成熟度与许可信息；项目可用性需查看仓库提交记录。"
       }
     },
     {
