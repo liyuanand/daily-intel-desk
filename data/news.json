@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:11:03.741Z",
+  "generatedAt": "2026-12-07T08:16:26.465Z",
   "status": "ok",
   "failedSources": [],
   "ai": {
@@ -7,7 +7,7 @@
     "status": "ok",
     "model": "deepseek-chat",
     "analyzed": 12,
-    "reused": 25
+    "reused": 23
   },
   "categories": {
     "ai": "AI 实操",
@@ -194,14 +194,33 @@
       "priority": 89
     },
     {
-      "id": "f2d94beae2b6",
-      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "id": "34b6cb99c4dc",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "publishedAt": "2026-12-06T16:04:41.000Z",
-      "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 222 # Comments: 32",
+      "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "publishedAt": "2026-12-07T03:31:52.000Z",
+      "summary": "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3 Comments URL: https://news.ycombinator.com/item?id=50790663 Points: 85 # Comments: 38",
+      "actionSteps": [
+        "定义付费客户和高频痛点",
+        "在 48 小时内做一个可售卖的最小方案",
+        "先访谈 5 位潜在客户，再决定是否投入"
+      ],
+      "tags": [],
+      "trust": 58,
+      "opportunity": 92,
+      "priority": 79
+    },
+    {
+      "id": "d8fbf81ea0c1",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "publishedAt": "2026-12-07T03:19:31.000Z",
+      "summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 124 # Comments: 88",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -215,35 +234,35 @@
       "priority": 79
     },
     {
-      "id": "87d1cf356f2b",
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "id": "68ad145706fc",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "publishedAt": "2026-12-06T14:46:23.000Z",
-      "summary": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 127 # Comments: 53",
+      "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "publishedAt": "2026-12-07T03:10:45.000Z",
+      "summary": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents Comments URL: https://news.ycombinator.com/item?id=50790538 Points: 77 # Comments: 66",
       "actionSteps": [
         "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
+        "画出触发器、数据、决策和输出四段流程",
         "先访谈 5 位潜在客户，再决定是否投入"
       ],
       "tags": [
-        "AI"
+        "Agent"
       ],
       "trust": 58,
       "opportunity": 92,
       "priority": 79
     },
     {
-      "id": "889cf8bf0a04",
-      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "id": "0bd614c8650c",
+      "title": "The Proof in the Code",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "publishedAt": "2026-12-06T14:28:54.000Z",
-      "summary": "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 51 # Comments: 16",
+      "link": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+      "publishedAt": "2026-12-07T02:03:46.000Z",
+      "summary": "Article URL: https://www.quantabooks.org/books/the-proof-in-the-code/ Comments URL: https://news.ycombinator.com/item?id=50790124 Points: 22 # Comments: 1",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -255,14 +274,14 @@
       "priority": 79
     },
     {
-      "id": "4a21e27e3d0a",
-      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+      "id": "6eb8e0738965",
+      "title": "Anonymous Lean proof of resolution of singularities",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://rootbar.app/",
-      "publishedAt": "2026-12-06T14:23:59.000Z",
-      "summary": "Article URL: https://rootbar.app/ Comments URL: https://news.ycombinator.com/item?id=50784033 Points: 15 # Comments: 8",
+      "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "publishedAt": "2026-12-07T01:58:58.000Z",
+      "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 353 # Comments: 201",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -274,14 +293,14 @@
       "priority": 79
     },
     {
-      "id": "70da2683838b",
-      "title": "An Antikythera Field Trip",
+      "id": "72e53e31ce8d",
+      "title": "\"ARR\" Stands for \"Fraud\"",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://analogue.press/p/an-antikythera-field-trip",
-      "publishedAt": "2026-12-06T12:57:20.000Z",
-      "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 37 # Comments: 7",
+      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "publishedAt": "2026-12-06T23:45:32.000Z",
+      "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 157 # Comments: 81",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -293,41 +312,20 @@
       "priority": 79
     },
     {
-      "id": "59391ecc1c09",
-      "title": "Local models are good enough now",
+      "id": "e58620ca3504",
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "publishedAt": "2026-12-06T12:32:50.000Z",
-      "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 308 # Comments: 245",
+      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "publishedAt": "2026-12-06T22:59:51.000Z",
+      "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 64 # Comments: 14",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
         "先访谈 5 位潜在客户，再决定是否投入"
       ],
       "tags": [],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
-      "id": "98cd7671b794",
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "publishedAt": "2026-12-06T07:53:47.000Z",
-      "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 ",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [
-        "AI"
-      ],
       "trust": 58,
       "opportunity": 92,
       "priority": 79
@@ -364,14 +362,14 @@
       }
     },
     {
-      "id": "1514232e86e7",
-      "title": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为",
+      "id": "094c5b68d616",
+      "title": "vivo S70 系列手机三色官图公布：田曦薇代言，12 月 14 日发布",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/788.htm",
-      "publishedAt": "2026-12-06T14:58:14.000Z",
-      "summary": "IT之家 12 月 6 日消息，据彭博社报道，美国司法部长托德・布兰奇当地时间 12 月 6 日在 ABC 新闻《This Week》节目中表示，司法部没有证据表明英伟达或其 CEO 黄仁勋实施了任何犯罪行为。 ▲ 托德・布兰奇 布兰奇称，司法部正对“可能违反美国出口法律的各类公司”展开多项调查，英伟达一直在这些调查中协助司法部。被问及司法部是否掌握黄仁勋或英伟达犯罪的证据时，他表示，正如总统所说， 这个答案绝对是否定的。 IT之家注意",
+      "link": "https://www.ithome.com/1/038/048.htm",
+      "publishedAt": "2026-12-07T07:46:47.000Z",
+      "summary": "IT之家 12 月 7 日消息，vivo S70 系列手机将于 12 月 14 日 19:00 发布，官方现已公布新机三款配色：雪地精灵、晴空蓝、星空黑。 新机由田曦薇担任 S70 系列美学大使， 提供闪光人像专业套装（需单独购买） ，分为 vivo S70、S70 旗舰版两款机型，全系共用专业人像外设，旗舰版还有同档唯一 64MP 旗舰潜望。 vivo S70 旗舰版手机的主要参数此前已经曝光，IT之家整理如下： 6.59 英寸 1.",
       "actionSteps": [
         "找到两个独立数据源交叉验证",
         "拆分受益与受损环节",
@@ -383,14 +381,75 @@
       "priority": 70
     },
     {
-      "id": "f6b86d973948",
-      "title": "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心",
+      "id": "f7156d6fd580",
+      "title": "消息称明年某厂中高端线采用阔屏、2 亿大底长焦，预计华为 nova18 系列",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/038/030.htm",
+      "publishedAt": "2026-12-07T07:39:19.000Z",
+      "summary": "IT之家 12 月 7 日消息，博主 @数码闲聊站 今日发布超前瞻爆料，明年某厂的中高端线工程机提供 阔屏版本 ，后置 2 亿大底长焦，搭载 1:1 方形前摄。“如果都能顺利落地，那就是史诗级升级”。 结合该博主此前的爆料习惯，预计以上新机为华为旗下产品。考虑到目前华为“中高端线”产品主要为 nova 系列，评论区网友推测新机为 华为 nova18 系列 。 IT之家注意到，博主 @数码闲聊站 此前爆料，某厂明年规划的新机还是主打「阔」",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "fb6bd36041c2",
+      "title": "LG 新能源网安事件发酵：IT 服务企业 LG CNS 反馈关联公司云 PC 环境疑遭入侵",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/038/027.htm",
+      "publishedAt": "2026-12-07T07:38:09.000Z",
+      "summary": "IT之家 12 月 7 日消息，韩国企业 LG 新能源 (LG Energy Solution) 当地时间今日报告称已因昨日发生的一起网络攻击而在全球范围内停产。而最新情况显示，该网络安全事件似乎不仅影响了这一家电池制造商。 根据 LG 集团内部负责 IT 服务板块的企业 LG CNS 报告， 其向关联公司提供的虚拟桌面基础设施（VDI，云 PC）环境出现疑似网络入侵迹象 。为避免进一步损失的出现，LG CNS 立即封锁相关系统，暂时中",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [
+        "新能源"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "6cc60ee2b75f",
+      "title": "国内多所高校调整外语院系，转向“语言 + 复合”赛道",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/038/020.htm",
+      "publishedAt": "2026-12-07T07:35:15.000Z",
+      "summary": "IT之家 12 月 7 日消息，据极目新闻上周报道， 国内多地高校调整外语院系 。近年，不少高校对外语相关院系实施撤销、合并、更名，“外国语学院”的牌子在部分高校消失，外语学科迎来一轮集中优化。 比如，吉林大学原外国语学院与公共外语教育学院整合，成立外国语言文化学院；湖南工业大学原文学院与新闻传播学院、外国语学院合并组建语言文化与传媒学院。 还有的进行更名或划转， 绑定行业、教育、经贸等方向 。比如，武昌首义学院外国语学院更名为外国语与",
+      "actionSteps": [
+        "找到两个独立数据源交叉验证",
+        "拆分受益与受损环节",
+        "跟踪接下来 30 天的关键指标"
+      ],
+      "tags": [
+        "教育"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "58401e904a97",
+      "title": "张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/763.htm",
-      "publishedAt": "2026-12-06T11:58:26.000Z",
-      "summary": "IT之家 12 月 6 日消息，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。 据新浪科技报道，搜狐创始人、董事局主席兼首席执行官张朝阳谈及 AI 大模型时表示，从算法战胜国际象棋、围棋，到 2022 年后大模型能力的突破，AI 已在数学、物理等自然科学研究中展现出重要价值，让科研效率大幅度提升， 但大模型的算力投入、能耗和数据中心建设成本较高，商业回报仍需要时间证明 。 面对 AI 图片、AI 视频等生成式内容进入平",
+      "link": "https://www.ithome.com/1/037/996.htm",
+      "publishedAt": "2026-12-07T06:47:23.000Z",
+      "summary": "IT之家 12 月 7 日消息，据界面新闻今日报道，在 2026 搜狐视频关注流国风盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳接受采访时谈及了 AI 短剧对真人影视剧的冲击。 他表示，AI 短剧火爆和参与的人数有关系，AI 降低了制作门槛，平台可以从十几万人里面选出有创意、有故事的剧，几十万人里的聪明人肯定比几百人里的聪明人要多。 张朝阳表示，AI 短剧制作是更大范围的市场选择，特别能够抓住人的爽点。“ 就是多巴胺、电子榨菜，看多",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -405,14 +464,14 @@
       "priority": 70
     },
     {
-      "id": "e94e1a700840",
-      "title": "东风本田 2027 款英仕派上市，现时权益价 12.98 万元起",
+      "id": "89561064722e",
+      "title": "Anthropic CEO 阿莫迪：将积极推动建立严格的 AI 监管护栏",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/756.htm",
-      "publishedAt": "2026-12-06T11:17:53.000Z",
-      "summary": "IT之家 12 月 6 日消息，东风本田今日宣布 2027 款英仕派正式上市，新车提供三款车型选择，拥有个性化外观熏黑套件、8 个高灵敏度泊车雷达、360° 全景影像、13 寸 AI 智能屏， 现时权益价 12.98 万元起 。 IT之家附该车各版本定价如下： Plus 版：12.98 万元 Pro 版：13.68 万元 Max 版：15.48 万元 外观方面，2027 款英仕派采用直瀑式进气格栅，轴距 2830mm，搭配造型狭长的前大",
+      "link": "https://www.ithome.com/1/037/992.htm",
+      "publishedAt": "2026-12-07T06:45:15.000Z",
+      "summary": "IT之家 12 月 7 日消息，Anthropic 首席执行官达里奥 · 阿莫迪今天在 X 平台表示， 他个人将深度参与倡导建立强有力的人工智能护栏 ， 无论是在州层面还是联邦政府层面 。 IT之家注意到，这名 CEO 认为，在与美国国会沟通推进 AI 发展事宜时，采用相对非正式的监管框架或许效果更好。Anthropic 必将出台某种形式的框架，其中会包含他在《把控前沿节奏，第二部分》一文中提出的相关理念。",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -426,14 +485,14 @@
       "priority": 70
     },
     {
-      "id": "7fa96cc94188",
-      "title": "麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况",
+      "id": "d085bc916bc6",
+      "title": "阿里云灵骏真武 M890 超节点新增宁夏中卫可用区，单集群可达 10 万卡规模",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/753.htm",
-      "publishedAt": "2026-12-06T10:47:46.000Z",
-      "summary": "IT之家 12 月 6 日消息，据《商业内幕》今天报道，全球管理咨询公司麦肯锡（McKinsey）近日向 3.5 万名员工发送一份个性化报告，总结他们 2026 年的 AI 使用情况。这份报告看起来很像 Spotify 每年都有的年度报告， 涵盖员工过去一年如何使用 AI 、 借助 AI 完成了什么任务 。 IT之家从原报道获悉，这份报告将员工划分为 AI 初学者、进阶学习者、熟练用户和高级用户，展示他们使用频率最高的工具和应用场景、T",
+      "link": "https://www.ithome.com/1/037/966.htm",
+      "publishedAt": "2026-12-07T06:32:31.000Z",
+      "summary": "IT之家 12 月 7 日消息，阿里云今日宣布，阿里云灵骏真武 M890 超节点实例新增中卫（位于宁夏回族自治区）可用区，采用平头哥自研 GPU 真武 M890， 单集群可达 10 万卡规模 ，即日起企业可在云上直接调用。 IT之家获悉，这是该实例继今年 8 月在乌兰察布首发后，开服的第二个可用区，进一步扩大阿里云自研 AI 算力的服务规模。 官方表示，灵骏真武 M890 超节点实例 可支撑数万亿参数大模型的高效推理 ，目前全球仅少数公",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -447,36 +506,14 @@
       "priority": 70
     },
     {
-      "id": "3ceb97bf356f",
-      "title": "联想来酷科技品牌升级暨 AIoT 新品发布定档 12 月 8 日",
+      "id": "55d691bf364a",
+      "title": "数据中心融资与审批承压，研究称 AI 新云厂商资本开支预期下调四成",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/751.htm",
-      "publishedAt": "2026-12-06T10:23:24.000Z",
-      "summary": "IT之家 12 月 6 日消息，来酷科技官宣将于 12 月 8 日举办品牌升级暨 AIoT 新品发布会。 预热海报显示，来酷科技将发布耳挂式 AI 耳机 FlowOpen 、耳夹式 AI 耳机 FlowClip 等新品。 公开信息显示，来酷科技有限公司是由联想集团投资的，专注于 3C+ 品质潮品的智慧零售连锁企业，同时也是联想集团 3S 战略中智能硬件、智能行业解决方案、智慧服务的代表企业，主营七大场景类产品，包含个人办公、游戏电竞、时",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [
-        "AI",
-        "教育"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "a2f51f0b0a2d",
-      "title": "闫俊杰：MiniMax 发明了稀疏注意力机制 MSA",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/750.htm",
-      "publishedAt": "2026-12-06T10:16:56.000Z",
-      "summary": "IT之家 12 月 6 日消息，据《科创板日报》报道，MiniMax 伙伴日今天在沪举行，MiniMax 创始人闫俊杰表示，新发布的 M4 大模型应该是现在国内最好的模型。但公司内部的评分只做到了 50 分，还有提升空间。 闫俊杰认为，MiniMax 过去一年投入了大量精力，构建 AI 原生基建，包括集群、沙盒系统、存储系统等，以支撑大模型研发和业务应用，在国内有限的算力条件下，训练最大量级的模型。 他还透露，目前国内非常缺乏 HBM（",
+      "link": "https://www.ithome.com/1/037/958.htm",
+      "publishedAt": "2026-12-07T06:28:27.000Z",
+      "summary": "IT之家 12 月 7 日消息，彭博行业研究最新分析显示，为微软、Meta、Anthropic 等科技巨头提供人工智能算力的新兴云算力企业，到 2030 年的总支出预计将较此前预期缩减约四成，背后原因是数据中心在融资、审批和建设环节接连遭遇难题。 CoreWeave Inc.、Nebius Group NV、Nscale Plc、Iren Ltd.这类新兴云算力企业，2027 至 2030 年的资本支出总额预计为 7,548 亿美元 （",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -490,20 +527,64 @@
       "priority": 70
     },
     {
-      "id": "36a91648d12e",
-      "title": "摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练",
+      "id": "b7a9623236ef",
+      "title": "曜越推出处理器 AIO 液冷 WB360-S，冷头与风扇拥有木纹质感装饰",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/721.htm",
-      "publishedAt": "2026-12-06T09:48:22.000Z",
-      "summary": "IT之家 12 月 6 日消息，摩尔线程今日公告称，公司全功能 GPU 产品 MTT S5000 累计 20,000 卡 订单对应产品已全部完成交付，应用于终端客户主导建设的大型智算集群。 公告称，本次交付产品应用于终端客户主导建设的大型智算集群，公司为该项目的 GPU 产品供应方。终端客户通过 OEM 及经销渠道向公司下达订单，公司主要提供基于 MTTS5000 的全功能 GPU 产品。根据公司经营情况统计，公司就该项目累计订单对应的",
+      "link": "https://www.ithome.com/1/037/953.htm",
+      "publishedAt": "2026-12-07T06:21:13.000Z",
+      "summary": "IT之家 12 月 7 日消息，曜越 (Thermaltake, Tt) 近日在官网上线了处理器 AIO 液冷散热器 WB360-S。其 冷头与风扇采用木纹质感设计 ，为装机注入自然质感。 WB360-S 配备高纯度铜底板、800~2500 RPM 水泵、460mm 橡胶水管、铝制 27mm 厚度冷排、360×120×24 (mm) 一体式连框风扇， 具有 360W TDP 的解热能力 。此外，其 冷头集成段码数显 LCD 屏幕 ，可实",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
         "记录成本、耗时和可复用模板"
       ],
-      "tags": [],
+      "tags": [
+        "AI"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "7853e40ab5a1",
+      "title": "因担心 AI 破解风险，《富爸爸穷爸爸》作者清崎清仓全部加密货币",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/037/951.htm",
+      "publishedAt": "2026-12-07T06:11:01.000Z",
+      "summary": "IT之家 12 月 7 日消息，《富爸爸穷爸爸》的作者罗伯特 · 清崎（Robert Kiyosaki）表示，他已经卖掉了手里所有加密货币。就在 16 天前，他还告诉粉丝，自己正等着逢低加仓比特币（BTC）。他称，促使他做出这个决定的，是一则有关人工智能可能攻破加密货币的风险警示。 清崎当初喊出买入口号时，比特币价格略高于 6 万美元。BeInCrypto 的数据显示，如今比特币价格在 44300 美元附近。 IT之家注意到，当地时间 ",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "5ab3f270b916",
+      "title": "派早报：特斯拉 FSD 在中国落地",
+      "category": "ai",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/post/120108",
+      "publishedAt": "2026-12-06T23:28:19.000Z",
+      "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI"
+      ],
       "trust": 58,
       "opportunity": 67,
       "priority": 70
@@ -571,46 +652,35 @@
       }
     },
     {
-      "id": "8414524e90ad",
-      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
-      "category": "ai",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119956",
-      "publishedAt": "2026-12-04T03:06:19.000Z",
-      "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ... 查看全文",
+      "id": "1c0d7b29b62d",
+      "title": "韩国 NHN Cloud 光州数据中心遭入侵，涉英伟达 GPU 驱动程序漏洞",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/038/078.htm",
+      "publishedAt": "2026-12-07T07:57:17.000Z",
+      "summary": "韩国NHN Cloud光州数据中心遭未授权访问与恶意代码植入，攻击者疑利用英伟达GPU驱动程序漏洞入侵容器。",
       "actionSteps": [
-        "先确定一个真实业务场景",
-        "先做 15 秒分镜，分别验证画面、口播和字幕",
-        "记录成本、耗时和可复用模板"
+        "核查所用GPU驱动版本并关注英伟达安全公告",
+        "审查云上容器隔离与最小权限配置",
+        "制定云服务商安全事件应急与数据备份预案"
       ],
       "tags": [
-        "视频"
+        "云安全",
+        "GPU漏洞",
+        "数据中心"
       ],
-      "trust": 58,
-      "opportunity": 63,
-      "priority": 65
-    },
-    {
-      "id": "7c8800479220",
-      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
-      "category": "ai",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119998",
-      "publishedAt": "2026-12-04T00:30:36.000Z",
-      "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。 查看全文",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 63,
-      "priority": 65
+      "trust": 60,
+      "opportunity": 20,
+      "priority": 65,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "云服务安全事件直接影响托管客户数据与业务连续性；使用GPU云服务的企业需排查驱动版本与隔离配置。",
+        "riskNotes": "漏洞详情未公布，受影响客户范围与数据泄露程度不明；消息源自韩联社与厂商公告，需关注后续披露。"
+      }
     },
     {
       "id": "24114b9f9a7a",
@@ -642,6 +712,48 @@
         "whyItMatters": "中医药企业、诊所与传承人可能面临知识登记、使用授权等新合规要求，需提前梳理自有传统知识。",
         "riskNotes": "摘要未含条款细节，属官方一手来源但需下载原文核对适用范围与生效日期，不得据摘要推断具体义务。"
       }
+    },
+    {
+      "id": "8414524e90ad",
+      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+      "category": "ai",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/post/119956",
+      "publishedAt": "2026-12-04T03:06:19.000Z",
+      "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ... 查看全文",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "先做 15 秒分镜，分别验证画面、口播和字幕",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "视频"
+      ],
+      "trust": 58,
+      "opportunity": 61,
+      "priority": 62
+    },
+    {
+      "id": "7c8800479220",
+      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+      "category": "ai",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/post/119998",
+      "publishedAt": "2026-12-04T00:30:36.000Z",
+      "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。 查看全文",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 58,
+      "opportunity": 61,
+      "priority": 62
     },
     {
       "id": "54035b9e52fe",
@@ -738,6 +850,37 @@
       }
     },
     {
+      "id": "c6cdc71e33dc",
+      "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+      "publishedAt": "2026-12-07T03:57:18.000Z",
+      "summary": "机器人初创公司向CEO提供460万美元贷款，联合创始人质疑后被解雇并提起不当解雇诉讼。",
+      "actionSteps": [
+        "查阅Inc.原文与法院公开记录核实当事人和诉由",
+        "检查自身公司章程中关联交易审批与举报人保护条款",
+        "在投资或合伙协议中明确关联方借款的披露与回避规则"
+      ],
+      "tags": [
+        "公司治理",
+        "创业融资",
+        "法律诉讼"
+      ],
+      "trust": 45,
+      "opportunity": 30,
+      "priority": 55,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "提醒创业公司合伙人与投资人：关联方借款、董事会审批与举报人保护机制缺失，可能引发诉讼、治理危机与融资受阻。",
+        "riskNotes": "信息仅来自Hacker News转载的Inc.报道标题与摘要，未核实公司名称、贷款条款、诉讼进展及法院文件，细节需以一手报道为准。"
+      }
+    },
+    {
       "id": "726e27553953",
       "title": "基金会管理条例",
       "category": "policy",
@@ -801,34 +944,159 @@
       }
     },
     {
-      "id": "f203451fde76",
-      "title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放",
+      "id": "8d583a747322",
+      "title": "给“老头乐”用户正规选择：乘联分会崔东树建议推出 C7 驾照、制定经济型电动车统一标准",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/790.htm",
-      "publishedAt": "2026-12-06T15:20:27.000Z",
-      "summary": "纳斯达克与 NYSE Arca 启动每周 5 天、每天 23 小时交易模式，新增隔夜时段。",
+      "link": "https://www.ithome.com/1/038/065.htm",
+      "publishedAt": "2026-12-07T07:53:03.000Z",
+      "summary": "乘联分会崔东树建议推出C7驾照并制定经济型电动车统一标准，规范低速电动车与老年出行。",
       "actionSteps": [
-        "查阅纳斯达克与 NYSE 官方交易时段公告",
-        "评估隔夜时段点差与流动性风险",
-        "调整自动交易与止损策略的时段设置"
+        "跟踪工信部与公安部是否发布相关征求意见稿",
+        "低速电动车经销商评估现有库存合规风险",
+        "消费者暂缓依据建议性言论做购买决策"
       ],
       "tags": [
-        "美股",
-        "交易时段",
-        "交易所"
+        "低速电动车",
+        "驾照政策",
+        "行业建议"
       ],
-      "trust": 60,
+      "trust": 35,
       "opportunity": 40,
+      "priority": 50,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "若落地将影响低速电动车厂商合规成本、农村及乡镇老年用户购车与上路门槛，也可能带来换购需求。",
+        "riskNotes": "属行业协会人士个人建议，非官方政策文件；C7驾照、补贴与监管细则均无官方发布，不可视为既定政策。"
+      }
+    },
+    {
+      "id": "be8b99a07c56",
+      "title": "联发科申请跨平台先进封装专利，整合台积电 CoWoS-L 与英特尔 Co-EMIB",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/038/042.htm",
+      "publishedAt": "2026-12-07T07:44:23.000Z",
+      "summary": "联发科在美国公开专利申请显示，拟在有机载板内嵌EMIB硅桥并叠加CoWoS-L重布线层，整合台积电与英特尔两套先进封装技术。",
+      "actionSteps": [
+        "检索该美国专利申请原文，核对权利要求与附图",
+        "跟踪联发科、台积电、英特尔官方回应及后续量产计划",
+        "评估对先进封装设备与载板供应链的潜在影响"
+      ],
+      "tags": [
+        "先进封装",
+        "联发科",
+        "AI芯片",
+        "专利"
+      ],
+      "trust": 55,
+      "opportunity": 45,
+      "priority": 50,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "若落地，AI芯片封装选择更灵活，HBM布局空间增加，可能影响先进封装供应链格局与代工议价关系；对普通消费者短期无直接影响。",
+        "riskNotes": "仅为专利申请公开，非量产或授权协议，技术可行性与良率未知；消息源自台媒转述，需核对专利原文与联发科官方口径。"
+      }
+    },
+    {
+      "id": "b4e948f0ccb3",
+      "title": "OpenAI CEO 奥尔特曼：小团队搭配大量 AI 智能体，预示未来经济形态",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/037/997.htm",
+      "publishedAt": "2026-12-07T06:49:56.000Z",
+      "summary": "奥尔特曼在a16z播客称，小团队搭配大量AI智能体预示未来企业形态与经济模式。",
+      "actionSteps": [
+        "梳理内部可交由AI智能体处理的重复流程",
+        "小范围试点并记录人力与成本变化",
+        "评估合规、数据安全与人工复核机制"
+      ],
+      "tags": [
+        "AI智能体",
+        "组织形态",
+        "创业"
+      ],
+      "trust": 50,
+      "opportunity": 55,
+      "priority": 50,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "提示企业可用AI智能体压缩人力、提升人均产出；创业者和职场人需关注岗位结构与技能需求变化。",
+        "riskNotes": "为播客访谈中的观点性表述，无量化数据支撑；智能体可靠性与成本效益需企业自行验证，不构成收益承诺。"
+      }
+    },
+    {
+      "id": "51ff1bbbcfec",
+      "title": "李开复：中国 AI 将以压倒性低价普及",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/038/014.htm",
+      "publishedAt": "2026-12-07T07:24:02.000Z",
+      "summary": "李开复称美国AI如iPhone走高利润路线，中国AI如Android靠规模低价普及，应用将不断扩大。",
+      "actionSteps": [
+        "收集主要大模型API定价数据做横向对比",
+        "跟踪国产模型降价与调用量变化",
+        "评估自身业务接入低成本模型的可行性"
+      ],
+      "tags": [
+        "AI竞争",
+        "中美",
+        "成本"
+      ],
+      "trust": 40,
+      "opportunity": 50,
       "priority": 45,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-06T17:11:03.741Z",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "延长交易时段便利全球投资者，但也增加隔夜流动性不足与波动风险，普通投资者需调整下单习惯。",
-        "riskNotes": "来源为 IT 之家转述 CNBC，需以交易所官方公告核实生效范围、具体时段与适用证券；隔夜流动性数据尚缺。"
+        "whyItMatters": "若低价普及成立，中小企业和个人使用AI成本有望下降，应用生态可能更快扩张；但属观点判断而非事实。",
+        "riskNotes": "为企业家受访观点，非官方数据或政策；中美AI价格与利润对比缺乏具体数据支撑，需谨慎引用。"
+      }
+    },
+    {
+      "id": "a913554c446b",
+      "title": "小米 AI 眼镜 Pro 外观公布：经典 D 型方框、全新半圆小框可选",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/038/007.htm",
+      "publishedAt": "2026-12-07T07:11:22.000Z",
+      "summary": "小米公布AI眼镜Pro外观，提供半圆小框与D型方框及多配色，将于12月10日晚发布。",
+      "actionSteps": [
+        "关注12月10日发布会获取价格与参数",
+        "对比同类AI眼镜的拍摄与续航指标",
+        "评估佩戴舒适度与数据隐私条款后再购买"
+      ],
+      "tags": [
+        "智能眼镜",
+        "小米",
+        "消费电子"
+      ],
+      "trust": 60,
+      "opportunity": 45,
+      "priority": 45,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "智能眼镜品类竞争加剧，消费者可关注第一人称拍摄与AI功能；供应链与渠道商可留意备货节奏。",
+        "riskNotes": "信息来自IT之家转述官方海报，具体参数、售价、续航与隐私处理方式尚未公布，需以发布会为准。"
       }
     },
     {
@@ -894,37 +1162,6 @@
       }
     },
     {
-      "id": "ca9ad9506d5e",
-      "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/778.htm",
-      "publishedAt": "2026-12-06T13:57:51.000Z",
-      "summary": "韩国教育部称明年 3 月起推进大学生 AI 共同订阅项目，全年资助约 200 亿韩元。",
-      "actionSteps": [
-        "查证韩国教育部官方项目公告",
-        "关注参与高校与订阅服务商名单",
-        "评估对教育类 AI 产品的竞争影响"
-      ],
-      "tags": [
-        "韩国",
-        "教育",
-        "生成式AI"
-      ],
-      "trust": 55,
-      "opportunity": 45,
-      "priority": 40,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-06T17:11:03.741Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "若落地，韩国大学生可免费使用生成式 AI，利好教育场景；对 AI 订阅服务商是潜在政府采购机会。",
-        "riskNotes": "来源为韩联社转述韩国教育部表态，需以教育部官方文件核实预算、覆盖高校范围与订阅服务商名单；项目尚属计划阶段。"
-      }
-    },
-    {
       "id": "67e1399c1f67",
       "title": "Rethinking governance for AI at scale",
       "category": "industry",
@@ -984,6 +1221,37 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "主要影响地方党委运行机制与党内治理，对普通居民和企业日常经营直接影响有限，但地方决策流程变化可能间接影响政企沟通。",
         "riskNotes": "来源为中国政府网，属官方一手渠道，可信度较高；但摘要未含条款内容，适用对象、执行时间与具体规定均需核对原文附件。"
+      }
+    },
+    {
+      "id": "9b07a23697be",
+      "title": "向员工道歉后，腾讯被曝已正式取消对外部模型额度比例的限制",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/038/079.htm",
+      "publishedAt": "2026-12-07T07:57:40.000Z",
+      "summary": "有消息称腾讯在HR内部致歉后已取消员工使用外部模型额度比例限制，系统恢复无限制token积分，腾讯官方暂未回应。",
+      "actionSteps": [
+        "等待腾讯官方或权威媒体确认政策变化",
+        "核实限制措施的具体范围与时间线",
+        "关注企业对多模型接入的合规与成本管理趋势"
+      ],
+      "tags": [
+        "腾讯",
+        "大模型",
+        "企业政策"
+      ],
+      "trust": 40,
+      "opportunity": 30,
+      "priority": 35,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "反映大厂在自研模型与外部模型间的策略摇摆；若属实，员工工具选择自由度提升，也侧面说明外部模型在企业内部仍有需求。",
+        "riskNotes": "消息来自新浪科技转述员工反馈，腾讯官方未公开确认，限制政策细节与生效范围均需核实，不宜作为定论。"
       }
     },
     {
@@ -1050,6 +1318,37 @@
       }
     },
     {
+      "id": "a6231ca0de00",
+      "title": "LaunchOS：原生的启动台，给念旧的你",
+      "category": "knowledge",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/post/103701",
+      "publishedAt": "2026-12-07T02:32:45.000Z",
+      "summary": "少数派介绍LaunchOS，一款面向macOS 26及以上、复刻旧版原生启动台体验的替代工具。",
+      "actionSteps": [
+        "访问产品官网确认支持的系统版本与定价",
+        "在非主力设备上测试稳定性与权限请求",
+        "关注开发者更新频率再决定是否长期使用"
+      ],
+      "tags": [
+        "macOS",
+        "效率工具",
+        "软件"
+      ],
+      "trust": 50,
+      "opportunity": 25,
+      "priority": 30,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "对升级新系统后不适应界面变化的Mac用户提供过渡方案，属小众效率工具，商业影响有限。",
+        "riskNotes": "仅为媒体产品介绍，未验证兼容性、稳定性、隐私权限与收费模式；系统版本要求与功能描述需以官方页面为准。"
+      }
+    },
+    {
       "id": "2590cabb6c1d",
       "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
       "category": "knowledge",
@@ -1078,37 +1377,6 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "普通用户可低成本发现提升浏览效率的小工具，但需自行甄别权限与隐私风险。",
         "riskNotes": "媒体推荐合集，未提供安全审计或性能数据；扩展权限与数据收集情况需逐一核查。"
-      }
-    },
-    {
-      "id": "d7d18fb5e60b",
-      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
-      "category": "knowledge",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119984",
-      "publishedAt": "2026-12-03T14:05:35.000Z",
-      "summary": "2026年App Store Awards年度应用揭晓，中国大陆区编辑从19款入围作品中选出五款，覆盖iPhone、iPad、Mac等平台。",
-      "actionSteps": [
-        "查阅苹果官方新闻稿获取完整获奖名单",
-        "挑选与自身需求相关的获奖应用试用",
-        "开发者可分析获奖产品的共同设计特征"
-      ],
-      "tags": [
-        "App Store",
-        "年度应用",
-        "苹果"
-      ],
-      "trust": 60,
-      "opportunity": 35,
-      "priority": 30,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-04T01:06:46.234Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "获奖名单可作为普通用户发现优质应用的参考，也为开发者提供产品设计与体验的风向标。",
-        "riskNotes": "摘要信息不完整，未列出具体获奖应用名单；评选属编辑主观选择，不代表市场表现或商业价值。"
       }
     },
     {
@@ -1143,37 +1411,6 @@
       }
     },
     {
-      "id": "cfbdd9f87c81",
-      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://artie.com/careers",
-      "publishedAt": "2026-12-06T17:04:06.000Z",
-      "summary": "Y Combinator 2023 届公司 Artie 在 Hacker News 发布招聘，招高级/资深工程师及企业 AES 岗位。",
-      "actionSteps": [
-        "打开 artie.com/careers 核对岗位职责与要求",
-        "确认工作地点、远程政策与薪资区间",
-        "评估自身经验匹配度后再投递"
-      ],
-      "tags": [
-        "招聘",
-        "YC",
-        "工程师"
-      ],
-      "trust": 45,
-      "opportunity": 35,
-      "priority": 25,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-06T17:11:03.741Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对资深工程师是潜在求职线索，但仅一条招聘帖，无岗位细节、薪资与地点信息，实际价值有限。",
-        "riskNotes": "信息仅来自 HN 帖子标题与链接，未核实岗位是否仍开放、薪资范围及签证支持；HN 点数与评论均为 0，热度低。"
-      }
-    },
-    {
       "id": "1d0781313883",
       "title": "Air-breathing engines are in a race for the lowest Earth orbits",
       "category": "industry",
@@ -1205,22 +1442,23 @@
       }
     },
     {
-      "id": "a8219abdba65",
-      "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+      "id": "68da3bcc441d",
+      "title": "工作多年后，还有必要再读一个硕士吗？",
       "category": "knowledge",
       "source": "少数派",
       "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119988",
-      "publishedAt": "2026-12-03T12:14:00.000Z",
-      "summary": "少数派编辑部分享近期购买的新奇产品与使用体验，属消费类导购内容。",
+      "link": "https://sspai.com/post/120120",
+      "publishedAt": "2026-12-07T07:00:15.000Z",
+      "summary": "少数派文章讨论工作多年后是否值得再读硕士，聚焦学生身份想象背后的时间与经济代价。",
       "actionSteps": [
-        "阅读全文列出感兴趣产品",
-        "查阅多方评测与真实价格",
-        "按需购买避免冲动消费"
+        "梳理目标行业对学历的实际要求",
+        "测算学费与脱产机会成本",
+        "咨询在读或毕业者的真实体验"
       ],
       "tags": [
-        "消费电子",
-        "产品体验"
+        "职业发展",
+        "教育",
+        "个人决策"
       ],
       "trust": 45,
       "opportunity": 25,
@@ -1228,72 +1466,41 @@
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-04T01:06:46.234Z",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "可为消费者提供产品体验参考，但属编辑个人主观感受，非评测数据。",
-        "riskNotes": "摘要被截断，未含具体产品与价格；属软性推荐，需自行比价核实。"
+        "whyItMatters": "对考虑在职深造者提供成本视角参考，涉及机会成本、职业中断与回报不确定性，属个人决策话题。",
+        "riskNotes": "为个人观点类文章，无统计数据或政策依据；深造回报因行业与个人差异极大，需结合自身情况评估。"
       }
     },
     {
-      "id": "c323ba25325f",
-      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
-      "category": "knowledge",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/119957",
-      "publishedAt": "2026-12-03T04:01:31.000Z",
-      "summary": "少数派发布Oura Ring 5体验文，认为其无法替代智能手表，属个人使用感受。",
+      "id": "697d72a8b4d2",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://chetaslua.github.io/pelican-ride/",
+      "publishedAt": "2026-12-07T03:41:28.000Z",
+      "summary": "开发者用单文件渲染骑自行车的3D ASCII鹈鹕动画，在Hacker News获高热度讨论。",
       "actionSteps": [
-        "阅读全文了解优缺点",
-        "对比同类戒指与手表功能",
-        "结合自身健康监测需求决策"
+        "打开演示页面体验渲染效果",
+        "阅读源码学习单文件3D渲染技巧",
+        "评估是否可复用于教学或作品展示"
       ],
       "tags": [
-        "可穿戴",
-        "智能戒指",
-        "体验"
+        "创意编程",
+        "前端",
+        "开源"
       ],
-      "trust": 45,
-      "opportunity": 25,
-      "priority": 20,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-04T01:06:46.234Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "为考虑购买智能戒指的消费者提供体验参考，帮助判断需求匹配度。",
-        "riskNotes": "个人主观体验，非量化评测；摘要截断，缺具体续航与价格数据。"
-      }
-    },
-    {
-      "id": "180ad8235d83",
-      "title": "Axcel 推出 Daylight 傻瓜胶片相机：无闪光灯、固定快门",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/789.htm",
-      "publishedAt": "2026-12-06T15:06:40.000Z",
-      "summary": "Axcel 在日本推出 Daylight 傻瓜胶片相机，售价 3000 日元，28mm 镜头、固定光圈快门。",
-      "actionSteps": [
-        "查证产品规格与样片评价",
-        "确认是否支持海外购买及运费",
-        "对比同类入门胶片机价格"
-      ],
-      "tags": [
-        "胶片相机",
-        "消费电子",
-        "日本"
-      ],
-      "trust": 50,
+      "trust": 55,
       "opportunity": 20,
-      "priority": 15,
+      "priority": 20,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-06T17:11:03.741Z",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "低价胶片相机面向入门与怀旧消费，对胶片爱好者是低成本尝鲜选择，但市场小众。",
-        "riskNotes": "来源为 IT 之家，未核实实际成像质量、胶片兼容性与日本以外销售渠道；价格换算随汇率变动。"
+        "whyItMatters": "展示纯前端图形与创意编程的可行性，对开发者有学习与作品集参考价值，无直接商业影响。",
+        "riskNotes": "仅为技术演示项目，未验证代码质量、性能与授权许可；热度不代表产品化前景。"
       }
     },
     {
@@ -1327,34 +1534,33 @@
       }
     },
     {
-      "id": "f5f0aa38339f",
-      "title": "中国选手张云翼夺得 2026 微软 Excel 世界锦标赛冠军，斩获 2 万美元奖金",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/787.htm",
-      "publishedAt": "2026-12-06T14:55:47.000Z",
-      "summary": "中国选手张云翼在 2026 微软 Excel 世界锦标赛夺冠，获 2 万美元奖金及冠军腰带。",
+      "id": "b915d8a91c3a",
+      "title": "The Nvidia Trainwreck",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
+      "publishedAt": "2026-12-07T07:28:53.000Z",
+      "summary": "Hacker News上出现题为《The Nvidia Trainwreck》的视频链接，仅8点、0评论，无实质摘要内容。",
       "actionSteps": [
-        "如需引用，查证微软官方赛事页面",
-        "关注赛事规则以了解技能考察方向",
-        "勿将赛事成绩等同于职场能力证明"
+        "打开原视频核实核心论点与证据",
+        "交叉比对英伟达官方财报与公告",
+        "在证据充分前不采信单一观点"
       ],
       "tags": [
-        "Excel",
-        "赛事",
-        "技能"
+        "英伟达",
+        "信息待核实"
       ],
-      "trust": 55,
-      "opportunity": 10,
+      "trust": 15,
+      "opportunity": 15,
       "priority": 10,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-06T17:11:03.741Z",
+        "analyzedAt": "2026-12-07T08:16:26.464Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "属趣味性赛事新闻，对普通人无直接经济影响，但可反映办公软件技能竞技化趋势。",
-        "riskNotes": "来源为 IT 之家转述，未核对微软官方赛事公告；奖金换算汇率随行情变动。"
+        "whyItMatters": "信息量极低，无法判断其关于英伟达的具体论点，对普通人和企业暂无可用影响。",
+        "riskNotes": "仅有标题与链接，无正文摘要，观点来源与论据均未知，存在标题党可能，不应据此做任何判断。"
       }
     },
     {
@@ -1389,100 +1595,6 @@
       }
     },
     {
-      "id": "6fab362a94cc",
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "publishedAt": "2026-12-06T16:20:37.000Z",
-      "summary": "博客文章讲述破解苏黎世一家律所窗户上的密码谜题，HN 获 41 点。",
-      "actionSteps": [
-        "阅读原文了解解谜思路",
-        "如感兴趣可关注密码学入门资料",
-        "无需据此做商业决策"
-      ],
-      "tags": [
-        "解谜",
-        "密码学",
-        "趣闻"
-      ],
-      "trust": 50,
-      "opportunity": 5,
-      "priority": 5,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-06T17:11:03.741Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "属趣味解谜内容，对普通人或企业无实际商业影响，仅适合兴趣阅读。",
-        "riskNotes": "单一博客来源，未独立核实谜题与解法；HN 评论数为 0，讨论有限。"
-      }
-    },
-    {
-      "id": "8cf4639962c1",
-      "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/793.htm",
-      "publishedAt": "2026-12-06T15:44:17.000Z",
-      "summary": "古尔曼称苹果内部讨论为AI助手建应用商店，设想下载App时自动安装相关智能助手，类似iMessage扩展。",
-      "actionSteps": [
-        "关注苹果官方开发者文档与WWDC动态",
-        "评估现有App是否适合做AI助手扩展",
-        "跟踪同类平台AI应用商店政策变化"
-      ],
-      "tags": [
-        "苹果",
-        "AI助手",
-        "应用商店",
-        "爆料"
-      ],
-      "trust": 2,
-      "opportunity": 3,
-      "priority": 2,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-06T17:11:03.741Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "若成真，App分发与AI助手生态可能重构，开发者需考虑助手扩展形态，用户或获更自动化的AI入口。",
-        "riskNotes": "仅为彭博社记者爆料，非苹果官方确认，细节与时间表均未证实，需等待官方信息。"
-      }
-    },
-    {
-      "id": "ee15c5b8f713",
-      "title": "LLM UI Smells and How to Avoid Them",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "publishedAt": "2026-12-06T13:36:11.000Z",
-      "summary": "Hacker News热帖讨论大语言模型产品界面常见设计问题及规避方法，获248点、115条评论。",
-      "actionSteps": [
-        "阅读原文与评论区归纳问题清单",
-        "对照自家AI界面做可用性审查",
-        "小范围测试后迭代交互设计"
-      ],
-      "tags": [
-        "LLM",
-        "UI设计",
-        "产品体验"
-      ],
-      "trust": 2,
-      "opportunity": 3,
-      "priority": 2,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-06T17:11:03.741Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对做AI产品的团队有参考价值，可减少交互设计误区，提升用户信任与可用性。",
-        "riskNotes": "为社区文章与讨论，观点主观，未提供系统实证，需结合自身产品验证。"
-      }
-    },
-    {
       "id": "9dec851c1a50",
       "title": "国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复",
       "category": "policy",
@@ -1511,69 +1623,6 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "影响相关区域内旅游开发、基建、矿业与农林经营主体的合规边界，地方企业需关注分区调整带来的准入变化。",
         "riskNotes": "来源为中国政府网，属官方一手来源，可信度较高；但摘要未含具体省份名单、分区调整内容与执行时间，须核对批复原文及附件。"
-      }
-    },
-    {
-      "id": "409af35b34f1",
-      "title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/792.htm",
-      "publishedAt": "2026-12-06T15:39:20.000Z",
-      "summary": "古尔曼称苹果2027年初优先更新平价产品线，包括iPhone 18、iPhone 18e、iPad、MacBook Air与MacBook Neo。",
-      "actionSteps": [
-        "标记2027年初为观察窗口",
-        "对比现款与爆料配置再决定换机",
-        "关注官方发布会核实信息"
-      ],
-      "tags": [
-        "苹果",
-        "平价产品",
-        "爆料"
-      ],
-      "trust": 2,
-      "opportunity": 2,
-      "priority": 1,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-06T17:11:03.741Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "若属实，平价产品更新可能影响换机节奏与配件、渠道备货，消费者可关注性价比机型。",
-        "riskNotes": "为记者爆料，非官方发布，产品名称与时间均可能变化，不应据此做采购承诺。"
-      }
-    },
-    {
-      "id": "18d4ddc07766",
-      "title": "古尔曼：苹果用蘑菇纤维开发新材料，计划取代 TechWoven 科技织物",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/791.htm",
-      "publishedAt": "2026-12-06T15:28:46.000Z",
-      "summary": "古尔曼称苹果在博尔德研发蘑菇纤维材料，计划取代市场反响不佳的科技织物，用于iPhone配件。",
-      "actionSteps": [
-        "跟踪苹果配件材质官方信息",
-        "关注环保材料供应链动态",
-        "评估替代材料对配件成本影响"
-      ],
-      "tags": [
-        "苹果",
-        "新材料",
-        "配件",
-        "爆料"
-      ],
-      "trust": 2,
-      "opportunity": 2,
-      "priority": 1,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-06T17:11:03.741Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "若落地，配件材质与供应链可能变化，关注环保材料的厂商或获新机会，消费者选择或改变。",
-        "riskNotes": "仅为爆料，材料性能、量产时间与是否商用均未证实，需官方与供应链信息交叉验证。"
       }
     },
     {
@@ -1635,37 +1684,6 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "对普通人和企业直接经济影响有限，主要涉及党政机关、国有单位及基层组织的政治工作安排与时间节点。",
         "riskNotes": "摘要仅提及通知标题，未含具体条款、适用对象与执行时间；需以中国政府网原文附件为准，避免据二手解读推断。"
-      }
-    },
-    {
-      "id": "b668201cf46b",
-      "title": "今日大雪：雪纷飞，仲冬始",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/037/794.htm",
-      "publishedAt": "2026-12-06T16:02:04.000Z",
-      "summary": "今日大雪节气，标志仲冬开始，气温更低、白昼更短、降雪概率增大。",
-      "actionSteps": [
-        "关注本地气象预警",
-        "检查取暖与防滑措施",
-        "调整冬季出行与物流安排"
-      ],
-      "tags": [
-        "节气",
-        "天气",
-        "生活提示"
-      ],
-      "trust": 3,
-      "opportunity": 0,
-      "priority": 0,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-06T17:11:03.741Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对普通人主要是天气与生活提示，对农业、物流、零售等有季节性影响，需注意防寒与出行。",
-        "riskNotes": "属节气科普内容，无商业或政策信息，不构成任何决策依据。"
       }
     }
   ]
