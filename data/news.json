@@ -1,13 +1,18 @@
 {
-  "generatedAt": "2026-12-09T11:26:40.623Z",
-  "status": "ok",
-  "failedSources": [],
+  "generatedAt": "2026-12-10T03:04:38.254Z",
+  "status": "partial",
+  "failedSources": [
+    {
+      "name": "Hacker News",
+      "error": "fetch failed"
+    }
+  ],
   "ai": {
     "enabled": true,
     "status": "ok",
     "model": "deepseek-chat",
     "analyzed": 12,
-    "reused": 22
+    "reused": 23
   },
   "categories": {
     "ai": "AI 实操",
@@ -194,145 +199,6 @@
       "priority": 89
     },
     {
-      "id": "d33281248edf",
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://daemonless.io/",
-      "publishedAt": "2026-12-09T04:05:02.000Z",
-      "summary": "Article URL: https://daemonless.io/ Comments URL: https://news.ycombinator.com/item?id=50818260 Points: 61 # Comments: 5",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
-      "id": "5da8d85e7e61",
-      "title": "Building a networking switch ASIC chip",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://essenceia.github.io/projects/expresso/",
-      "publishedAt": "2026-12-09T03:59:54.000Z",
-      "summary": "Article URL: https://essenceia.github.io/projects/expresso/ Comments URL: https://news.ycombinator.com/item?id=50818230 Points: 71 # Comments: 5",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
-      "id": "c6fc9559d330",
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://github.com/google/anneal",
-      "publishedAt": "2026-12-09T03:30:24.000Z",
-      "summary": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 367 # Comments: 114",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
-      "id": "93dba85b8cfa",
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "publishedAt": "2026-12-08T20:39:37.000Z",
-      "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 195 # Comments: 56",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
-      "id": "c4d12c020c93",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "publishedAt": "2026-12-08T19:57:30.000Z",
-      "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 360 # Comments: 144",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
-      "id": "35c58d1d62c1",
-      "title": "Vega",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://www.nianticspatial.com/blog/vega",
-      "publishedAt": "2026-12-08T19:19:10.000Z",
-      "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 424 # Comments: 97",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
-      "id": "6130e30c0c4d",
-      "title": "I am curious about the anti-AI motivations",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "publishedAt": "2026-12-08T18:25:27.000Z",
-      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 180 # Comments: 386",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
       "id": "3c8779b58226",
       "title": "国务院关于修改和废止部分行政法规的决定",
       "category": "policy",
@@ -364,35 +230,14 @@
       }
     },
     {
-      "id": "faa7c5e665b2",
-      "title": "Rogbid 推出 Model V 智能手表，搭载弹出式 500 万像素镜头",
+      "id": "4d952bf3ba9b",
+      "title": "一加 Turbo 7 Pro 官宣全新「风神战甲散热系统」，明日举行技术分享会",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/469.htm",
-      "publishedAt": "2026-12-09T11:05:56.000Z",
-      "summary": "IT之家 12 月 9 日消息，制造商 Rogbid 现已推出 Model V 智能手表。该产品采用联发科 MT 6769 芯片，配备 4GB 内存，可独立连接 4G 网络， 起售价 159.99 美元 （IT之家注：现汇率约合 1,070 元人民币） 。 据介绍，这款手表采用八核心处理器，拥有 4GB 内存，运行完整的 Android 15 操作系统，用户可以自由安装第三方应用程序。 同时，这款手表内置 SIM 卡槽，可独立连接 4G",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [
-        "视频"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "f291dbab7c2e",
-      "title": "《流浪地球 3》地心发动机刷屏出圈：中国能建称科幻中向地层要能量的宏大想象正照进现实",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/460.htm",
-      "publishedAt": "2026-12-09T11:02:53.000Z",
-      "summary": "IT之家 12 月 9 日消息，国产科幻大片《流浪地球》官方微博今日发布了《流浪地球 3》首支片段 ——「蚂蚁」，时长约 5 分 55 秒，为第三部的故事带来更多关键线索。预告里，直插地心的发动机也成功刷屏出圈。 IT之家注意到，中国能建官方微博今日发文，参与了“挖穿地球项目可行性研究”话题的讨论。中国能建表示， 科幻中向地层要能量的宏大想象，正在中国基建的手中照进现实 。不必凿穿地心，同样能在大地深处建起巨型「能量仓库」。 国内首台人",
+      "link": "https://www.ithome.com/1/039/645.htm",
+      "publishedAt": "2026-12-10T02:15:22.000Z",
+      "summary": "IT之家 12 月 10 日消息，一加 Turbo 7 Pro 今日官宣全新「风神战甲散热系统」，明天 10:00 举行一加 Turbo7 Pro 游戏散热技术分享会。 据介绍，“风神战甲散热系统”散热能力领先内置风冷，便携体验领先散热背夹，Turbo 档游戏体验比肩当代电竞旗舰。其采用未来战甲设计，配备背盖导流风道及半透明结构；一体联动设计，合体携带便携。 一加手机 12 月 1 日宣布，一加 Turbo 7 系列将于本月登场，官方宣",
       "actionSteps": [
         "找到两个独立数据源交叉验证",
         "拆分受益与受损环节",
@@ -404,78 +249,14 @@
       "priority": 70
     },
     {
-      "id": "2772294f1a63",
-      "title": "银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/459.htm",
-      "publishedAt": "2026-12-09T11:02:42.000Z",
-      "summary": "IT之家 12 月 9 日消息，银河通用机器人生态大会今日在北京举办。据新浪科技报道，银河通用创始人兼首席技术官王鹤表示，人形机器人的产业链条会像手机之于“果链”一样， 形成一条“银河通用链” ，向上汇集传感器、电机等上游供应商，向下连接各类应用场景方和二次开发者。 与数字智能最大的不同在于落地方式。王鹤指出，数字智能下载一个 App、打开一个对话窗口就能用；人形机器人的能力却必须依附物理身体，“肉身地进入到场景里头”，应对真实物理环境",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [
-        "Agent",
-        "机器人"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "d90ce1a8327d",
-      "title": "大众汽车推“冲刺奖金”：2027 年 2 月底前自愿离职的员工最多可额外获 5 万欧元补偿",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/454.htm",
-      "publishedAt": "2026-12-09T10:39:37.000Z",
-      "summary": "IT之家 12 月 9 日消息，大众汽车集团于当地时间 12 月 9 日宣布，将在现有自愿离职补偿方案的基础上，向符合条件并提前签署离职协议的员工提供额外奖金，最高可达 5 万欧元 （现汇率约合 36.3 万元人民币） 。 大众汽车将此次新增的奖金称为“冲刺奖金”（Sprint Bonus），适用于管理人员以及受集体劳动协议约束的员工，主要面向生产部门以外的间接业务岗位。该计划是大众汽车持续推进人员结构调整的一部分，旨在加快落实此前达成",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [
-        "政策"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "4c4badb5db56",
-      "title": "软硬自研 + 公里级精度：华为联合云南省气象局发布面向南亚东南亚区域数值预报系统",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/453.htm",
-      "publishedAt": "2026-12-09T10:31:30.000Z",
-      "summary": "IT之家 12 月 9 日消息，据华为数字中国分享，2026 年腾冲科学家论坛期间，云南省气象局联合华为、广东省气象局、云南大学、中国移动云南公司共同发布“云睿”—— 云南省面向南亚东南亚区域数值预报系统 。 据介绍，云南兼具复杂地形和面向南亚东南亚辐射中心的地理位置，既是气象防灾的前沿阵地，也是跨境气象服务的战略支点。近年来，云南气象信息化建设成效显著，但面对频发的暴雨、干旱、山洪等多重灾害，复杂地形下的精准数值预报、多灾种早期预警及",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "4df4aaf71407",
-      "title": "AMD 人事变动：首席技术官 Mark Papermaster 升任总裁，王启尚明年退休",
+      "id": "c9af5a673f33",
+      "title": "OPPO 刘作虎：是的，我们的新相机在路上了",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/322.htm",
-      "publishedAt": "2026-12-09T08:57:07.000Z",
-      "summary": "IT之家 12 月 9 日消息，AMD 美国当地时间昨日宣布一系列高管任命和组织架构调整，旨在加速其下一阶段的增长。 AMD 首席技术官 Mark Papermaster 晋升总裁 ；人工智能事业部负责人 Vamsi Boppana、计算与图形部门总经理 Jack Huynh、自适应与嵌入式计算事业部总经理 Salil Raje 晋升执行副总裁。 来自 World Labs 的 李飞飞将领导 AMD Research ，担任 AMD 执",
+      "link": "https://www.ithome.com/1/039/616.htm",
+      "publishedAt": "2026-12-10T01:30:19.000Z",
+      "summary": "IT之家 12 月 10 日消息，OPPO 首席产品官、一加创始人刘作虎今日发布新品预告：“是的，我们的新相机在路上了”。 目前尚不清楚新品的具体型号。博主 @数码闲聊站 11 月曾爆料，该品牌的 Pocket 云台相机预计年底前后登场 ；阔折也已经蓄势待发，搭载 2nm 骁龙 AI 旗舰芯，采用宽屏无感折痕设计，后置 2 亿云台影像；阔直板手机加速推进中，搭载天玑 9 旗舰芯，配备 16:9 窄边框定制屏，后置 2 亿大底影像。 IT",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -489,33 +270,14 @@
       "priority": 70
     },
     {
-      "id": "930be270d3c9",
-      "title": "我国将建立全国统一的数字人身份标识体系，元宇宙领域首个强制性国标正式立项",
+      "id": "aef5dd19fed9",
+      "title": "惠普官宣 2 款搭载第 4 代英特尔酷睿 Ultra 处理器 \"Nova Lake\" 的笔电",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/233.htm",
-      "publishedAt": "2026-12-09T07:59:47.000Z",
-      "summary": "IT之家 12 月 9 日消息，据央视新闻从中国电子技术标准化研究院了解到，我国元宇宙领域首个强制性国家标准 ——《 元宇宙 分类与标识 数字人身份标识要求 》正式立项，这意味着我国将建立全国统一的数字人身份标识体系。 据了解， 数字人是用户在元宇宙中的交互入口与身份载体 ，是元宇宙的重要组成部分；元宇宙为数字人提供存在空间、规则、社交环境和经济体系。 专家指出，人工智能生成、虚拟仿真、三维重建等技术在推动元宇宙产业发展的同时，也带来了",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "84fd1f913bdd",
-      "title": "华为回应余承东不再直接负责 AI 大模型业务传闻：相关说法不实",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/232.htm",
-      "publishedAt": "2026-12-09T07:57:55.000Z",
-      "summary": "IT之家 12 月 9 日消息，今日早些时候，有消息称华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东的管理职责出现调整，其将不再直接负责华为 AI 大模型业务，盘古大模型重新划归华为 2012 实验室。对此，华为方面回应《每日经济新闻》称：“相关说法不实。” 相关传闻最早由自媒体“创智记”传出，称调整发生在 2026 年 10 月左右。传闻同时提到，余承东下半年精力主要被终端与汽车业务占用，而大模型训练与开源生态运营需要",
+      "link": "https://www.ithome.com/1/039/608.htm",
+      "publishedAt": "2026-12-10T01:11:55.000Z",
+      "summary": "IT之家 12 月 10 日消息，HP（惠普）当地时间昨日在 Amplify 大会上确认，其新一代笔记本电脑 EliteBook X G3i 和 EliteBook X Flip G3i 将搭载第 4 代英特尔酷睿 Ultra 处理器 (\"Nova Lake\") 。 ▲ EliteBook X G3i 作为惠普商用笔电产品中的旗舰型号，两者 拥有高达 70 TOPS 的 NPU 算力 ，支持本地 AI 智能体，配备 14 英寸 3K O",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -529,14 +291,14 @@
       "priority": 70
     },
     {
-      "id": "5b3d00541e42",
-      "title": "中国 AI 模型加速抢占编程市场：OpenRouter 开源模型份额反超闭源模型，OpenAI、Anthropic 降价应对竞争",
+      "id": "fe03ab292d31",
+      "title": "全球首个榨菜国际标准发布，汉语拼音“Zhacai”确立为世界通用名称",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/226.htm",
-      "publishedAt": "2026-12-09T07:54:54.000Z",
-      "summary": "12 月 9 日，据《华尔街日报》报道，随着企业和开发者增加对中国开放模型的使用，OpenAI 和 Anthropic 正面临用户需求被分流的压力。尽管两家公司的业务仍在增长，但其模型在 OpenRouter 平台上的 Token 使用份额已经下降。 OpenRouter 是一个聚合多家厂商模型的服务平台，目前为全球超过 1500 万名开发者和企业用户提供模型调用服务。用户可以在同一平台上比较并切换不同公司的模型，因此其数据被视为观察开",
+      "link": "https://www.ithome.com/1/039/605.htm",
+      "publishedAt": "2026-12-10T01:03:49.000Z",
+      "summary": "IT之家 12 月 10 日消息，据新华社报道，12 月 9 日第九届重庆 · 涪陵榨菜产业国际博览会发布会现场传来消息：全球首个榨菜领域的国际标准正式发布，汉语拼音“Zhacai”被确立为榨菜的世界通用名称。 国际标准化组织（ISO）在本次发布会上推出了《Zhacai (pickled and squeezed vegetables) — Specification and test methods》（ISO 25166:2026），",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -550,14 +312,35 @@
       "priority": 70
     },
     {
-      "id": "2384ed46b3be",
-      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+      "id": "e536a0c95d32",
+      "title": "OpenAI 联合马自达：多 AI 智能体仿真优化，将 CX-5 风阻降低 9.3%",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/039/603.htm",
+      "publishedAt": "2026-12-10T00:54:01.000Z",
+      "summary": "IT之家 12 月 10 日消息，OpenAI 表示，其 AI 智能体团队在计算机仿真中重塑了一辆 2017 款马自达 CX-5，使其风阻预计降低了 9.3%。 IT之家注意到，该公司于当地时间周三公布了这一成果，这是其 11 月宣布的与马自达研究合作的首批成果。不过，OpenAI 并未说明这些设计是否会应用到真实车辆上。 这项工作也暴露了“每次只改进一个部件”的局限性。OpenAI 的 Astra 模型重塑了进气格栅与引擎盖之间的面板",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "d636556cd399",
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
       "category": "ai",
       "source": "少数派",
       "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/120249",
-      "publishedAt": "2026-12-09T00:30:59.000Z",
-      "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。 查看全文",
+      "link": "https://sspai.com/post/120288",
+      "publishedAt": "2026-12-10T00:15:46.000Z",
+      "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。 查看全文",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -633,6 +416,27 @@
       }
     },
     {
+      "id": "2384ed46b3be",
+      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+      "category": "ai",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/post/120249",
+      "publishedAt": "2026-12-09T00:30:59.000Z",
+      "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。 查看全文",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 58,
+      "opportunity": 65,
+      "priority": 67
+    },
+    {
       "id": "24114b9f9a7a",
       "title": "中医药传统知识保护条例",
       "category": "policy",
@@ -661,6 +465,38 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "中医药企业、诊所与传承人可能面临知识登记、使用授权等新合规要求，需提前梳理自有传统知识。",
         "riskNotes": "摘要未含条款细节，属官方一手来源但需下载原文核对适用范围与生效日期，不得据摘要推断具体义务。"
+      }
+    },
+    {
+      "id": "c90dc3e44fa1",
+      "title": "一键二创：Anthropic 推出 Explore 页面，别人做好的 AI 工具直接拿来改",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/039/621.htm",
+      "publishedAt": "2026-12-10T01:45:41.000Z",
+      "summary": "Anthropic推出Explore页面，用户可发现他人用Claude创作的工具并一键生成私有副本二创，主打“Make your own”体验。",
+      "actionSteps": [
+        "访问Anthropic官方渠道核实Explore页面上线状态与使用条款",
+        "梳理团队现有重复性工具需求，评估能否用共享模板改造",
+        "关注二创作品的授权与数据隐私条款后再投入生产使用"
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI工具",
+        "二创"
+      ],
+      "trust": 60,
+      "opportunity": 65,
+      "priority": 60,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "降低AI工具开发门槛，个人和团队可复用他人作品再定制，减少重复开发；对开发者意味着模板化竞争加剧。",
+        "riskNotes": "信息来自IT之家转述官方宣传，未见Anthropic一手公告；二创的版权归属、共享范围、是否收费及可用地区均未明确，需核实。"
       }
     },
     {
@@ -758,6 +594,69 @@
       }
     },
     {
+      "id": "a0d49dc34ea2",
+      "title": "网络攻击致美国 17 州失业救济系统瘫痪，引发死者申领救济金乱象",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/039/659.htm",
+      "publishedAt": "2026-12-10T02:30:01.000Z",
+      "summary": "网络攻击致美国至少17州失业救济系统瘫痪，7州门户下线，并出现死者申领救济金乱象。",
+      "actionSteps": [
+        "关注所在州失业救济门户的官方恢复通知",
+        "核查自身社保与救济账户异常登录",
+        "企业评估对政府系统接口的灾备依赖"
+      ],
+      "tags": [
+        "网络安全",
+        "公共服务",
+        "美国"
+      ],
+      "trust": 55,
+      "opportunity": 20,
+      "priority": 55,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "对依赖政府在线服务的个人与企业，提示关键公共服务系统脆弱性及身份核验风险上升。",
+        "riskNotes": "消息源自美联社转述及不具名官员，受影响州完整名单与攻击性质未确认，需以州政府公告为准。"
+      }
+    },
+    {
+      "id": "a65e9283f24c",
+      "title": "OpenAI 公开 AI 文本水印 textGrain 研究：改动 20% 单词，识别率降至 47.26%",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/039/655.htm",
+      "publishedAt": "2026-12-10T02:27:13.000Z",
+      "summary": "OpenAI发布textGrain文本水印论文，称改动20%单词后识别率降至47.26%；欧盟已对部分ChatGPT与Codex输出应用，API可自愿开启。",
+      "actionSteps": [
+        "查阅OpenAI官方论文核实水印识别率与鲁棒性实验条件",
+        "评估自身内容审核流程是否需要引入AI文本检测",
+        "对API输出开启水印前测试对下游业务的影响"
+      ],
+      "tags": [
+        "OpenAI",
+        "文本水印",
+        "AI检测",
+        "合规"
+      ],
+      "trust": 60,
+      "opportunity": 50,
+      "priority": 55,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "内容平台与教育机构可借此识别AI文本，但水印易被改写削弱，企业需评估检测可靠性而非全依赖。",
+        "riskNotes": "数据来自IT之家转述论文，具体实验条件与基线未核实；欧盟适用范围与API自愿开启细节需查OpenAI一手文档。"
+      }
+    },
+    {
       "id": "726e27553953",
       "title": "基金会管理条例",
       "category": "policy",
@@ -821,6 +720,101 @@
       }
     },
     {
+      "id": "b6722b6f9f96",
+      "title": "小米 AI 眼镜 Pro 搭载先进眼动追踪系统：1 米视距识别误差小于 1.5°，今晚发布",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/039/652.htm",
+      "publishedAt": "2026-12-10T02:21:20.000Z",
+      "summary": "小米AI眼镜Pro今晚发布，搭载眼动追踪系统，1米视距识别误差小于1.5度，并具备持续环境感知与免唤醒对话能力。",
+      "actionSteps": [
+        "发布会后核对眼动追踪精度与续航的实测评测",
+        "评估持续环境感知的隐私设置与数据存储方式",
+        "对比同类AI眼镜再决定购买或采购"
+      ],
+      "tags": [
+        "小米",
+        "AI眼镜",
+        "眼动追踪",
+        "可穿戴"
+      ],
+      "trust": 55,
+      "opportunity": 55,
+      "priority": 50,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "眼动追踪与持续感知提升可穿戴交互体验，消费者可关注实际续航与隐私表现；供应链与竞品或受带动。",
+        "riskNotes": "信息来自官方预告转述，参数为厂商宣称，未经第三方实测；价格、续航、隐私处理与“不留痕”具体机制待发布后核实。"
+      }
+    },
+    {
+      "id": "cad245f1f5e0",
+      "title": "95 岁台积电创始人张忠谋受访：AI 不是泡沫，美国造芯成本是中国台湾的两倍",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/039/651.htm",
+      "publishedAt": "2026-12-10T02:20:16.000Z",
+      "summary": "张忠谋受访称AI非泡沫，并指美国造芯成本约为中国台湾两倍，反映台积电海外扩张的成本现实。",
+      "actionSteps": [
+        "查阅HBR IdeaCast原采访核实成本表述",
+        "评估自身芯片采购对美产产能的依赖度",
+        "跟踪台积电海外厂资本开支与定价指引"
+      ],
+      "tags": [
+        "台积电",
+        "AI",
+        "半导体",
+        "成本"
+      ],
+      "trust": 60,
+      "opportunity": 45,
+      "priority": 50,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "对半导体供应链与关注AI投资的企业，提示美国本土制造溢价可能推高芯片价格与产能布局成本。",
+        "riskNotes": "信息源自IT之家转述播客，非台积电官方一手声明；成本倍数未给出测算口径，需核对原采访。"
+      }
+    },
+    {
+      "id": "93245b628ef2",
+      "title": "微软 CEO 纳德拉：盲目追求最强 AI，就像修了铁路却没有目的地",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/039/627.htm",
+      "publishedAt": "2026-12-10T02:06:15.000Z",
+      "summary": "纳德拉撰文提出企业投入AI前应先回答任务值得多少智能，反对盲目追求最强模型。",
+      "actionSteps": [
+        "阅读《智能的两大前沿》原文",
+        "梳理内部AI用例并按任务价值分级",
+        "为高价值场景设定投入上限与评估指标"
+      ],
+      "tags": [
+        "微软",
+        "AI战略",
+        "企业应用"
+      ],
+      "trust": 60,
+      "opportunity": 50,
+      "priority": 50,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "对企业决策者，提示AI投入应匹配任务价值，避免为算力与模型能力过度付费。",
+        "riskNotes": "为微软CEO个人博客观点，非政策或行业标准；具体方法论需读原文，媒体转述可能简化。"
+      }
+    },
+    {
       "id": "89243f570776",
       "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
       "category": "knowledge",
@@ -853,96 +847,128 @@
       }
     },
     {
-      "id": "7c6e87c8ffeb",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "category": "industry",
-      "source": "MIT Technology Review",
-      "sourceFeed": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "publishedAt": "2026-12-07T18:28:21.000Z",
-      "summary": "MIT科技评论指出，AI对密码学的冲击暴露出一个短期难以解决的沟通问题，涉及敏感数据加密安全。",
-      "actionSteps": [
-        "获取原文，梳理文中提到的具体密码学风险场景",
-        "核查所在企业加密方案是否依赖受关注算法",
-        "跟踪NIST等标准机构的后量子加密迁移指引"
-      ],
-      "tags": [
-        "AI安全",
-        "密码学",
-        "数据安全"
-      ],
-      "trust": 55,
-      "opportunity": 35,
-      "priority": 45,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-08T02:01:50.234Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "银行信息、国家机密等依赖密码学保护；AI能力提升可能改变攻防格局，企业与个人需关注加密标准演进。",
-        "riskNotes": "仅有标题与摘要片段，正文核心论点、具体技术结论与时间表未获取，不能据此判断具体加密算法风险。"
-      }
-    },
-    {
-      "id": "c9bec826510e",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "category": "industry",
-      "source": "MIT Technology Review",
-      "sourceFeed": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "publishedAt": "2026-12-07T13:10:00.000Z",
-      "summary": "MIT科技评论下载栏目报道，OpenAI首席科学家提出需要为AI发展设立“停止点”的放缓计划。",
-      "actionSteps": [
-        "获取原文，厘清“停止点”的具体触发条件",
-        "跟踪OpenAI官方发布的安全相关声明",
-        "评估自身AI应用对模型能力迭代节奏的依赖"
-      ],
-      "tags": [
-        "OpenAI",
-        "AI安全",
-        "行业动向"
-      ],
-      "trust": 50,
-      "opportunity": 35,
-      "priority": 45,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-08T02:01:50.234Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "头部AI实验室讨论发展节奏与安全边界，可能影响未来AI产品能力释放与监管走向，企业需关注合规预期。",
-        "riskNotes": "仅有栏目导语与标题，具体主张、条件与是否形成公司政策均不明确，不能视为已定政策。"
-      }
-    },
-    {
-      "id": "045c401bd040",
-      "title": "汽车行业再遇“芯片寒冬”：有分析称 2027 年新车均价将因此上升 300 美元",
+      "id": "97450a3aece0",
+      "title": "民调显示：46% 受访美国人对黄仁勋持负面看法",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/332.htm",
-      "publishedAt": "2026-12-09T09:27:57.000Z",
-      "summary": "华尔街日报报道AI行业大量采购芯片挤压车用供应，机构预计2027年新车均价上涨约300美元。",
+      "link": "https://www.ithome.com/1/039/623.htm",
+      "publishedAt": "2026-12-10T01:55:36.000Z",
+      "summary": "路透/益普索民调显示46%美国受访者对黄仁勋持负面看法，仅16%正面，其将接受众议院质询。",
       "actionSteps": [
-        "购车者关注目标车型的排产与终端优惠变化",
-        "企业采购部门评估关键芯片库存与替代方案",
-        "跟踪车企财报中芯片成本相关表述"
+        "查阅路透/益普索民调原始方法与样本",
+        "跟踪众议院情报委员会质询议题",
+        "评估AI舆论变化对合规与公关的影响"
       ],
       "tags": [
-        "汽车芯片",
-        "供应链",
-        "价格预测"
+        "英伟达",
+        "民调",
+        "AI监管"
       ],
-      "trust": 45,
+      "trust": 55,
+      "opportunity": 25,
+      "priority": 40,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "反映美国公众对AI巨头情绪转负，可能影响AI监管舆论与相关企业政策环境。",
+        "riskNotes": "民调为单一机构抽样，未给出样本量与误差；负面看法成因未细分，不能直接推断政策走向。"
+      }
+    },
+    {
+      "id": "b098f669c844",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "category": "industry",
+      "source": "MIT Technology Review",
+      "sourceFeed": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "publishedAt": "2026-12-09T14:54:05.000Z",
+      "summary": "MIT科技评论核查AI Futures Project于2025年4月发布的“AI 2027”末日预测报告，评估其预测是否按时间线兑现。",
+      "actionSteps": [
+        "阅读MIT科技评论原文获取核查结论与对照指标",
+        "将报告预测与当前公开模型能力数据交叉比对",
+        "在内部风险讨论中标注预测假设而非当作事实"
+      ],
+      "tags": [
+        "AI预测",
+        "风险核查",
+        "MIT科技评论"
+      ],
+      "trust": 55,
       "opportunity": 30,
       "priority": 40,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-09T11:26:40.622Z",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "计划购车的消费者可能面临更高车价；车企与零部件供应商需提前锁定芯片供应、评估成本转嫁。",
-        "riskNotes": "涨价预测来自单一机构Mobility Global，经IT之家转述，非官方数据；实际涨幅受供需、车型结构影响，需查原报道与多方机构交叉验证。"
+        "whyItMatters": "为关注AI风险的企业与个人提供预测校准参考，避免被极端时间线误导投资或恐慌决策。",
+        "riskNotes": "摘要截断，未给出核查结论与具体指标；预测类报告本身不确定性高，不能作为政策或投资依据。"
+      }
+    },
+    {
+      "id": "967ee173229c",
+      "title": "Fraud prevention as a catalyst for growth",
+      "category": "industry",
+      "source": "MIT Technology Review",
+      "sourceFeed": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "publishedAt": "2026-12-09T14:22:13.000Z",
+      "summary": "MIT科技评论报道金融平台Fundwell在放贷之外构建数字金融工具套件，以反欺诈能力推动业务增长。",
+      "actionSteps": [
+        "阅读原文提取反欺诈与增长挂钩的具体做法",
+        "对照自身风控流程识别可复用环节",
+        "在小范围业务中试点并设定可量化指标"
+      ],
+      "tags": [
+        "反欺诈",
+        "金融科技",
+        "增长"
+      ],
+      "trust": 50,
+      "opportunity": 45,
+      "priority": 40,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "展示反欺诈从成本中心转为增长引擎的思路，对金融科技与中小企业风控建设有参考价值。",
+        "riskNotes": "属案例报道，摘要截断，缺乏具体数据与可复制方法；Fundwell规模与地区背景不明，结论不宜直接套用。"
+      }
+    },
+    {
+      "id": "9be78f15c55b",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "category": "industry",
+      "source": "MIT Technology Review",
+      "sourceFeed": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "publishedAt": "2026-12-09T13:10:00.000Z",
+      "summary": "MIT科技评论The Download简报：Pokémon Go开发商Niantic构建镜像真实世界的AI模型，另涉及逆向博弈论话题。",
+      "actionSteps": [
+        "阅读The Download原文获取模型能力与发布计划",
+        "评估该空间模型与自身AR或机器人业务的关联",
+        "跟踪Niantic官方是否开放API或数据集"
+      ],
+      "tags": [
+        "Niantic",
+        "空间智能",
+        "AI模型",
+        "AR"
+      ],
+      "trust": 50,
+      "opportunity": 50,
+      "priority": 40,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "空间智能模型可能推动AR、机器人与地理数据应用，相关企业与开发者可关注其开放程度。",
+        "riskNotes": "仅为新闻简报摘要，模型细节、数据来源与商用计划均未披露，需查一手报道。"
       }
     },
     {
@@ -977,23 +1003,23 @@
       }
     },
     {
-      "id": "48769d986134",
-      "title": "华为披露 U6GHz FWA 进展：单小区峰值容量可达 100Gbps，VitaAAU 使覆盖提升约 30%",
+      "id": "347141ce40e0",
+      "title": "金丽科：64bit x86 处理器预计 2027Q1 流片，支持 Windows 7 等操作系统",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/482.htm",
-      "publishedAt": "2026-12-09T11:12:28.000Z",
-      "summary": "华为披露U6GHz FWA进展，称单小区峰值容量达100Gbps，VitaAAU使覆盖提升约30%。",
+      "link": "https://www.ithome.com/1/039/654.htm",
+      "publishedAt": "2026-12-10T02:26:55.000Z",
+      "summary": "金丽科称首款64bit x86处理器R819300预计2027Q1流片，22nm双核，面向嵌入式对标赛扬J1900。",
       "actionSteps": [
-        "查阅华为原文确认测试频段与场景条件",
-        "关注运营商后续商用部署与实测速率",
-        "评估本地是否有FWA替代宽带的可行性"
+        "跟踪金丽科官方流片与回片公告",
+        "评估R819300对现有J1900方案的替代可行性",
+        "关注其操作系统与驱动生态支持情况"
       ],
       "tags": [
-        "FWA",
-        "5G频谱",
-        "宽带接入"
+        "x86",
+        "嵌入式",
+        "芯片"
       ],
       "trust": 50,
       "opportunity": 40,
@@ -1001,10 +1027,42 @@
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-09T11:26:40.622Z",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "若属实，固定无线接入可成为光纤之外的宽带补充，利好偏远地区或布线困难场景的网络接入选择。",
-        "riskNotes": "数据来自华为官方发文，属厂商自述，缺乏第三方实测；覆盖提升30%的测试条件与对比基线未说明，需独立验证。"
+        "whyItMatters": "对嵌入式与工控设备厂商，提供潜在x86替代选项，但量产与生态支持仍待验证。",
+        "riskNotes": "信息源自法人说明会经台媒转述，流片与回片时间为公司预期，存在延期风险；性能与兼容性未实测。"
+      }
+    },
+    {
+      "id": "dc005a8be402",
+      "title": "右舵版理想 MEGA 登陆中国香港，售 104.88 万港元",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/039/653.htm",
+      "publishedAt": "2026-12-10T02:26:23.000Z",
+      "summary": "理想汽车在香港发布右舵版MEGA，售价104.88万港元，首家门店于九龙湾开业。",
+      "actionSteps": [
+        "核实理想香港官网定价与交付时间",
+        "对比香港MPV竞品价格与配置",
+        "跟踪右舵版后续销量与出口计划"
+      ],
+      "tags": [
+        "理想汽车",
+        "香港",
+        "右舵",
+        "MPV"
+      ],
+      "trust": 60,
+      "opportunity": 40,
+      "priority": 35,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-10T03:04:38.254Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "对关注中国车企出海者，香港右舵市场是MPV竞争试验场，可观察其定价与渠道策略。",
+        "riskNotes": "售价与门店信息源自企业发布会经媒体转述，销量与交付数据尚未披露，汇率换算仅供参考。"
       }
     },
     {
@@ -1101,68 +1159,6 @@
       }
     },
     {
-      "id": "fdeace86b777",
-      "title": "Why nostalgia and retro tech went mainstream this year",
-      "category": "industry",
-      "source": "MIT Technology Review",
-      "sourceFeed": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "publishedAt": "2026-12-08T09:40:15.000Z",
-      "summary": "MIT科技评论报道复古科技今年走向主流，以年轻YouTuber热衷Commodore Amiga等老设备为例说明怀旧消费兴起。",
-      "actionSteps": [
-        "收集复古硬件二手交易与内容流量数据",
-        "评估怀旧主题内容或产品的可行性",
-        "小规模测试复古营销活动效果"
-      ],
-      "tags": [
-        "复古科技",
-        "消费趋势",
-        "内容创作"
-      ],
-      "trust": 55,
-      "opportunity": 35,
-      "priority": 30,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-08T15:31:20.561Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "显示怀旧电子产品存在内容与二手交易需求，对内容创作者、复古硬件商家和品牌营销有启发。",
-        "riskNotes": "为媒体特写，个案代表性有限，市场规模与持续性缺乏数据，需补充行业销售数据验证。"
-      }
-    },
-    {
-      "id": "33c4ae8283d6",
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "publishedAt": "2026-12-09T05:08:06.000Z",
-      "summary": "柯达宣布重启缩微胶片业务，面向长期档案记录保存需求，引发技术社区讨论。",
-      "actionSteps": [
-        "查阅柯达新闻稿确认产品规格与上市时间",
-        "评估现有数字存档的介质寿命与合规要求",
-        "对比胶片、磁带、云存储的长期成本"
-      ],
-      "tags": [
-        "数据归档",
-        "存储介质",
-        "档案合规"
-      ],
-      "trust": 60,
-      "opportunity": 30,
-      "priority": 25,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-09T11:26:40.622Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对需数十年合规存档的机构（档案、法律、医疗）提供低成本离线备份选项；对普通用户意义有限。",
-        "riskNotes": "来源为柯达新闻稿，产品规格、价格与可用时间未在摘要中体现；缩微胶片长期可读性依赖设备与标准，需核实。"
-      }
-    },
-    {
       "id": "8e9d6cd61140",
       "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
       "category": "knowledge",
@@ -1225,68 +1221,6 @@
       }
     },
     {
-      "id": "68da3bcc441d",
-      "title": "工作多年后，还有必要再读一个硕士吗？",
-      "category": "knowledge",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/120120",
-      "publishedAt": "2026-12-07T07:00:15.000Z",
-      "summary": "少数派文章讨论工作多年后是否值得再读硕士，聚焦学生身份想象背后的时间与经济代价。",
-      "actionSteps": [
-        "梳理目标行业对学历的实际要求",
-        "测算学费与脱产机会成本",
-        "咨询在读或毕业者的真实体验"
-      ],
-      "tags": [
-        "职业发展",
-        "教育",
-        "个人决策"
-      ],
-      "trust": 45,
-      "opportunity": 25,
-      "priority": 20,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-07T08:16:26.464Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对考虑在职深造者提供成本视角参考，涉及机会成本、职业中断与回报不确定性，属个人决策话题。",
-        "riskNotes": "为个人观点类文章，无统计数据或政策依据；深造回报因行业与个人差异极大，需结合自身情况评估。"
-      }
-    },
-    {
-      "id": "b0c5abc71e6a",
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "publishedAt": "2026-12-09T06:28:47.000Z",
-      "summary": "技术博客解析Intel 8087协处理器对数算法的微码实现，属计算机体系结构科普内容。",
-      "actionSteps": [
-        "阅读原文并对照8087官方手册核实算法描述",
-        "若用于教学或研究，标注来源并补充权威引用",
-        "关注评论区技术讨论中的纠错信息"
-      ],
-      "tags": [
-        "芯片架构",
-        "浮点运算",
-        "技术科普"
-      ],
-      "trust": 60,
-      "opportunity": 20,
-      "priority": 15,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-09T11:26:40.622Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对普通消费者无直接影响；对嵌入式、芯片设计或计算机历史爱好者有学习价值，可了解早期浮点运算的工程取舍。",
-        "riskNotes": "来源为个人技术博客，非Intel官方文档；算法细节需与8087原始手册或专利交叉核对，摘要未提供具体结论。"
-      }
-    },
-    {
       "id": "b15230bb30d1",
       "title": "我的 2026 年度好物",
       "category": "knowledge",
@@ -1315,70 +1249,6 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "为消费者提供选购参考，对企业无直接商业影响，可作消费趋势观察素材。",
         "riskNotes": "个人主观体验，无系统评测数据；推荐商品价格与可得性需自行核实。"
-      }
-    },
-    {
-      "id": "cba5bb6f1054",
-      "title": "中国信通院 12 月“方升”大模型评测结果揭晓：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/458.htm",
-      "publishedAt": "2026-12-09T10:58:57.000Z",
-      "summary": "中国信通院公布12月“方升”大模型评测，Claude Fable 5.2居首，MiniMax M4列第十为唯一上榜国产模型，综合61.5分。",
-      "actionSteps": [
-        "访问中国信通院官网核对原始评测报告与完整榜单",
-        "按自身业务场景对候选模型做小样本实测",
-        "关注评测维度权重是否匹配采购需求"
-      ],
-      "tags": [
-        "大模型评测",
-        "信通院",
-        "国产模型",
-        "选型"
-      ],
-      "trust": 2,
-      "opportunity": 2,
-      "priority": 2,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-09T11:26:40.622Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "企业选型可参考第三方评测，但榜单仅反映特定维度；国产模型与国际头部仍有差距，采购需结合自身场景实测。",
-        "riskNotes": "来源为IT之家转述，非信通院官方一手发布；标题年份与摘要“2026年12月”存在不一致，具体评测维度、样本与分数需以官方报告复核。"
-      }
-    },
-    {
-      "id": "0450fd2af7c3",
-      "title": "微软 AI 负责人苏莱曼：AI 无法真正感受到痛苦",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/039/455.htm",
-      "publishedAt": "2026-12-09T10:45:01.000Z",
-      "summary": "微软AI负责人苏莱曼称AI无法真正感受痛苦，其情感表达本质是训练数据生成，反对聊天机器人有意识说法。",
-      "actionSteps": [
-        "查阅苏莱曼原始访谈确认表述",
-        "在产品文案中避免暗示AI有情感",
-        "关注AI意识相关监管讨论"
-      ],
-      "tags": [
-        "AI意识",
-        "微软",
-        "伦理",
-        "监管"
-      ],
-      "trust": 2,
-      "opportunity": 1,
-      "priority": 2,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-09T11:26:40.622Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "影响公众对AI拟人化的认知与监管讨论方向，企业设计AI产品时应避免误导用户以为其有情感。",
-        "riskNotes": "为高管观点转述，非学术结论；意识问题学界仍有争议，报道经TechRadar与IT之家两层转述。"
       }
     },
     {
@@ -1442,37 +1312,6 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "影响相关区域内旅游开发、基建、矿业与农林经营主体的合规边界，地方企业需关注分区调整带来的准入变化。",
         "riskNotes": "来源为中国政府网，属官方一手来源，可信度较高；但摘要未含具体省份名单、分区调整内容与执行时间，须核对批复原文及附件。"
-      }
-    },
-    {
-      "id": "7e84fb87e1de",
-      "title": "We Are All Playable Characters",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
-      "publishedAt": "2026-12-09T08:25:08.000Z",
-      "summary": "Hacker News讨论Asterisk杂志文章《我们都是可玩角色》，探讨游戏化与身份叙事，信息量有限。",
-      "actionSteps": [
-        "打开原文确认核心论点",
-        "判断是否与自身业务相关",
-        "如相关再评估引用价值"
-      ],
-      "tags": [
-        "观点",
-        "游戏化",
-        "文化"
-      ],
-      "trust": 1,
-      "opportunity": 1,
-      "priority": 1,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-09T11:26:40.622Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "属观点类内容，对普通人和企业无直接可操作影响，仅可作文化观察参考。",
-        "riskNotes": "仅有标题与链接，无实质摘要，无法判断论点与证据质量，不宜据此决策。"
       }
     },
     {
