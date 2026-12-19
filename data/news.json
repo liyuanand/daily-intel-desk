@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:01:26.804Z",
+  "generatedAt": "2026-12-19T05:15:45.872Z",
   "status": "ok",
   "failedSources": [],
   "ai": {
@@ -7,7 +7,7 @@
     "status": "ok",
     "model": "deepseek-chat",
     "analyzed": 12,
-    "reused": 20
+    "reused": 26
   },
   "categories": {
     "ai": "AI 实操",
@@ -194,14 +194,14 @@
       "priority": 89
     },
     {
-      "id": "ebecb25a5259",
-      "title": "The irony behind Anna's Archive shutdown",
+      "id": "3cb3ef82214d",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://carette.xyz/posts/money_vs_justice/",
-      "publishedAt": "2026-12-18T12:27:33.000Z",
-      "summary": "Article URL: https://carette.xyz/posts/money_vs_justice/ Comments URL: https://news.ycombinator.com/item?id=50950493 Points: 84 # Comments: 16",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "publishedAt": "2026-12-18T23:17:24.000Z",
+      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 382 # Comments: 91",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -213,35 +213,14 @@
       "priority": 79
     },
     {
-      "id": "6f878a2664d1",
-      "title": "Ask HN: Should HN have its own /meet page?",
+      "id": "3089d0aea305",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://news.ycombinator.com/item?id=50950472",
-      "publishedAt": "2026-12-18T12:25:18.000Z",
-      "summary": "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he w",
-      "actionSteps": [
-        "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
-        "先访谈 5 位潜在客户，再决定是否投入"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 92,
-      "priority": 79
-    },
-    {
-      "id": "973ef3aef236",
-      "title": "Show HN: Everything Is Shit Now",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://enshittification.peng.ly/",
-      "publishedAt": "2026-12-18T12:24:05.000Z",
-      "summary": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 606 # Comments: 309",
+      "link": "https://arxiv.org/abs/2612.28930",
+      "publishedAt": "2026-12-18T22:32:29.000Z",
+      "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 66 # Comments: 2",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -253,14 +232,14 @@
       "priority": 79
     },
     {
-      "id": "f1dfe0b3f939",
-      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "id": "0f49f6b62704",
+      "title": "Immich v4.0",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-      "publishedAt": "2026-12-18T12:01:11.000Z",
-      "summary": "Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0",
+      "link": "https://immich.app/blog/v4.0.0-release",
+      "publishedAt": "2026-12-18T21:51:46.000Z",
+      "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 223 # Comments: 89",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -272,14 +251,14 @@
       "priority": 79
     },
     {
-      "id": "80f0109b675d",
-      "title": "IP address retention by ISPs approved in Germany",
+      "id": "6add1454250a",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "publishedAt": "2026-12-18T11:30:32.000Z",
-      "summary": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 286 # Comments: 205",
+      "link": "https://portwatch-vi.xyz/",
+      "publishedAt": "2026-12-18T21:47:17.000Z",
+      "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 305 # Comments: 283",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -291,14 +270,14 @@
       "priority": 79
     },
     {
-      "id": "9d9a1cfcdf89",
-      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "id": "c0c7f0abf1ca",
+      "title": "Muse Glimmer 1.5",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://www.fredrin.com",
-      "publishedAt": "2026-12-18T08:48:20.000Z",
-      "summary": "Article URL: https://www.fredrin.com Comments URL: https://news.ycombinator.com/item?id=50948678 Points: 36 # Comments: 29",
+      "link": "https://dev.meta.ai/models/muse-glimmer",
+      "publishedAt": "2026-12-18T21:24:54.000Z",
+      "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 417 # Comments: 130",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -310,22 +289,20 @@
       "priority": 79
     },
     {
-      "id": "d7ed07e784d4",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "id": "c226ed6d151d",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "publishedAt": "2026-12-18T08:44:07.000Z",
-      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 247 # Comments: 93",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "publishedAt": "2026-12-18T20:56:56.000Z",
+      "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 218 # Comments: 85",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
         "先访谈 5 位潜在客户，再决定是否投入"
       ],
-      "tags": [
-        "AI"
-      ],
+      "tags": [],
       "trust": 58,
       "opportunity": 92,
       "priority": 79
@@ -362,132 +339,36 @@
       }
     },
     {
-      "id": "7c78df112222",
-      "title": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元",
+      "id": "9077a86f8040",
+      "title": "跨越 70 年、约 50 TB 档案失而复得：美国电视台 Nine PBS 两度起诉云存储商后成功取回",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/332.htm",
-      "publishedAt": "2026-12-18T14:35:47.000Z",
-      "summary": "IT之家 12 月 18 日消息，智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励计划授予涉及合共 840,964 股 H 股的奖励，该次授予需待激励对象接受后方可生效。 激励对象的类别为 员工参与者 ，奖励的购买价为 每股 H 股人民币 0.1 元 。上述奖励授予完成后，截至本公告发布之日，计划授权限额内尚有共计 42,536,834 股 H 股可供后续授予，其中",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "58e2fc4ed63b",
-      "title": "宁德时代起诉美国国防部：称业务仅涉及民用领域，要求撤销“中国军事企业”认定",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/331.htm",
-      "publishedAt": "2026-12-18T14:26:19.000Z",
-      "summary": "IT之家 12 月 18 日消息，路透社今日报道称，宁德时代于当地时间 12 月 17 日在美国华盛顿特区联邦地区法院对美国国防部（又称战争部）提起诉讼，挑战美国政府将其列入“中国军事企业”名单（即 1260H 清单）的决定。 宁德时代于 2025 年 1 月被美国国防部列入上述名单。公司表示，这一认定已经对其声誉造成严重损害，并导致商业机会流失。宁德时代称，已有多家美国大型汽车和能源企业因此终止合作安排，或拒绝进一步的合作机会。 公开",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "f8dd63d46efc",
-      "title": "中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/330.htm",
-      "publishedAt": "2026-12-18T14:14:47.000Z",
-      "summary": "IT之家 12 月 18 日消息，中汽摩联今日发布“关于 China GT 上海站 9·5 事故的情况说明”。2026 年 9 月 5 日，中国超级跑车锦标赛 (China GT) 上海站 GT3 组别第一回合决赛中，发生一起赛车碰撞起火事故，造成 2 名车手受伤。 中汽摩联在说明中承认，事故暴露出行业监管、赛事组织、现场应急体系上的短板：对承办单位及服务机构的安全监督未落到实处；核心专业救援岗位应急响应失效，现场应急协同精细化程度不足",
+      "link": "https://www.ithome.com/1/044/414.htm",
+      "publishedAt": "2026-12-19T03:43:12.000Z",
+      "summary": "IT之家 12 月 19 日消息，据外媒 Ars Technica 当地时间 12 月 18 日报道，美国圣路易斯公共电视台 Nine PBS 已找回一批一度无法访问的节目和历史影像，其中包括该台对 1993 年美国中西部大洪水等事件的报道。 这批资料 最早的已有 70 年历史，可追溯至创台之初 。为取回这约有 50 TB 的档案，这家电视台先后起诉了云存储服务商和存放服务器的数据中心运营商。 Nine PBS 与云存储服务商 Open",
       "actionSteps": [
         "找到两个独立数据源交叉验证",
         "拆分受益与受损环节",
         "跟踪接下来 30 天的关键指标"
       ],
       "tags": [
-        "视频"
+        "AI",
+        "教育"
       ],
       "trust": 58,
       "opportunity": 67,
       "priority": 70
     },
     {
-      "id": "79830f8f86ba",
-      "title": "中核三门核电 3 号机组开始首次装料，规划建设 6 台百万千瓦级核电机组",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/328.htm",
-      "publishedAt": "2026-12-18T13:58:44.000Z",
-      "summary": "IT之家 12 月 18 日消息，12 月 18 日 15 时 10 分，中核集团旗下中国核电投资控股的三门核电 3 号机组首次核燃料装载工作正式开始，三门核电二期工程向建成投产发电的目标迈出关键一步。 据介绍，首次装料是核电工程建设的关键里程碑。现场将严格执行装料程序，确保 157 组燃料组件全部安全、精准装入反应堆堆芯预定位置。装料完成后，机组将依序开展临界前试验、首次临界、首次并网、功率提升试验及各功率平台试验，为投入商业运行奠定",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "542c1209ca1d",
-      "title": "Linux Mint 27 “Adrien”正式发布：提供三种桌面版本，将支持更新至 2031 年",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/327.htm",
-      "publishedAt": "2026-12-18T13:53:42.000Z",
-      "summary": "IT之家 12 月 18 日消息，Linux Mint 团队今日正式宣布，Linux Mint 27 “Adrien”稳定版正式发布。该版本属于长期支持（LTS）版本，官方承诺提供安全更新至 2031 年。 Linux Mint 27 基于 Ubuntu 26.04，采用 Linux Kernel 7.0 内核，提供 Cinnamon、MATE 和 Xfce 三种桌面版本。此次更新还带来了多款新应用、桌面环境改进以及安装程序升级。 在桌",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "d91d73bc7e1a",
-      "title": "张雪：明年欧洲多个赛车强国的优秀车队，都选择张雪机车作为赛车",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/321.htm",
-      "publishedAt": "2026-12-18T13:28:26.000Z",
-      "summary": "IT之家 12 月 18 日消息，张雪机车创始人张雪 12 月 17 日晚更新社媒，他透露欧洲好几个赛车强国的优秀车队都选择了张雪机车作为明年的赛车。 张雪在视频中表示，现在欧洲好几个赛车强国的优秀车队， 都选择张雪机车作为明年的赛车 ，曼岛 TT 赛事也有车队选用张雪机车。我们赢了以后，欧美人原本确实很高傲，现在他们也会服。张雪还强调，只要证明了自己的实力，欧美也会认可我们、选择我们。 IT之家注意到，2026 世界超级摩托车锦标赛（",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [
-        "视频"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "d718f1f208d7",
-      "title": "RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s",
+      "id": "a6f282f26a04",
+      "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/304.htm",
-      "publishedAt": "2026-12-18T12:07:54.000Z",
-      "summary": "IT之家 12 月 18 日消息，据 Wccftech 今日报道，加州大学伯克利分校（UC Berkeley）研究团队推出了一种开源 AI 推理系统 FreeToken。 该系统能够在单张工作站 GPU 上运行拥有 7530 亿参数的 MoE 大模型 GLM-5.2，同时还能让仅配备 8GB 显存的 RTX 4060 运行 350 亿参数的 MoE 模型，生成速度达 39.3 Token/s。 FreeToken 的核心思路，是将 GP",
+      "link": "https://www.ithome.com/1/044/408.htm",
+      "publishedAt": "2026-12-19T03:20:13.000Z",
+      "summary": "IT之家 12 月 19 日消息，Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制： 从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。 Anthropic 联合创始人萨姆 · 麦坎德利什（Sam McCandlish）宣布从下一代 Opus 模型起，Claude 将屏蔽 LLM 预训练数据、分词器、模型架构、优化器及扩展规律等方向的工作，覆盖所有模型规模。 同时，",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -501,14 +382,14 @@
       "priority": 70
     },
     {
-      "id": "d988c0b62999",
-      "title": "清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注",
+      "id": "d0fb2ca8941a",
+      "title": "内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/301.htm",
-      "publishedAt": "2026-12-18T11:56:00.000Z",
-      "summary": "IT之家 12 月 18 日消息，清华大学博士后张凯羿于 12 月 16 日公开了一份 37 页预印本，称其在 OpenAI GPT-6.3 Astra 的辅助下，找到了一种求解椭圆曲线离散对数问题（ECDLP）的经典算法，整个过程没有依赖量子计算机。 这篇论文最受关注的并非公式本身，而是作者署名上方的一行标注：主要由 AI 生成。人类理解程度：无。 张凯羿表示，在该版本发布时，研究还没有任何一部分同时经过人类检查并被人类理解；但其中一",
+      "link": "https://www.ithome.com/1/044/405.htm",
+      "publishedAt": "2026-12-19T03:07:34.000Z",
+      "summary": "IT之家 12 月 19 日消息，Notebookcheck 昨日（12 月 18 日）发布博文，介绍了名为 Dive Makeup 的开源项目，成为 OpenAI 全新电脑交互功能 Skydive 的开源平替。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，每分钟点击超过 300 次。 IT之家发稿前访问 GitHub 页面，",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -522,14 +403,14 @@
       "priority": 70
     },
     {
-      "id": "d9e2a54e120c",
-      "title": "“香港高考”DSE 新规：考生不得佩戴智能眼镜进入考场",
+      "id": "a3824633ab6a",
+      "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/256.htm",
-      "publishedAt": "2026-12-18T10:47:35.000Z",
-      "summary": "IT之家 12 月 18 日消息，香港考评局今日（18 日）出版 2027 年文凭试《考生手册》，同时公布推行一系列强化防作弊措施。 IT之家注：香港中学文凭考试（简称 DSE 或“文凭试”）是香港考试及评核局主办的公开考试，俗称“香港高考”，成绩受香港、内地及海外高校广泛认可。 其中， 考生不得在考场范围内佩戴智能眼镜 ，包括配备人工智能（AI）或增强现实（AR）等功能的眼镜，或其他智能穿戴式设备。 此外，考生也不得将设备放在桌上、抽",
+      "link": "https://www.ithome.com/1/044/403.htm",
+      "publishedAt": "2026-12-19T02:51:04.000Z",
+      "summary": "IT之家 12 月 19 日消息，Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。 他坦言自己的行为“有些反常”， 并称此事一半是自己的错，一半是 Claude 的错。 IT之家附上相关截图如下： 阿尔珀格 11 月宣布破解黎曼猜想。他表示，自己使用的是内部模型，但 Claude 反复设置“捏造的规则”，阻止其整理证明",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -543,14 +424,36 @@
       "priority": 70
     },
     {
-      "id": "038febd5efc7",
-      "title": "微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中",
+      "id": "c8c110bf596f",
+      "title": "2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/254.htm",
-      "publishedAt": "2026-12-18T10:42:18.000Z",
-      "summary": "IT之家 12 月 18 日消息，据 Neowin 今日报道，微软正将旗下 Sysinternals 工具套件中的关键代码迁移至 Rust 语言，系统监控工具 Sysmon 成为首个完成迁移的组件。 微软 Azure CTO、副首席信息安全官及技术研究员 Mark Russinovich 在领英发文确认，该项目大量使用了智能体 AI 辅助开发，Sysmon 15.3 已采用 Rust 重新实现。IT之家注意到，微软于 12 月 15 日",
+      "link": "https://www.ithome.com/1/044/402.htm",
+      "publishedAt": "2026-12-19T02:48:12.000Z",
+      "summary": "IT之家 12 月 19 日消息，据央视新闻报道，2027 年全国硕士研究生招生考试今天开考。考试报名人数为 347 万，共设考点 2400 多个，考场 12 万个。初试分两天进行， 成绩预计明年 1 月底前公布 ，考生可以提前了解相关安排，留出充足时间备战复试。 2027 年全国硕士研究生招生考试分为初试和复试两个阶段。初试为期两天，均为笔试，其中，12 月 19 日考两门，上午是思想政治理论或管理类综合能力，下午是外国语；12 月 ",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI",
+        "教育"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "9a3a6ce74a7a",
+      "title": "11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/044/400.htm",
+      "publishedAt": "2026-12-19T02:35:12.000Z",
+      "summary": "IT之家 12 月 19 日消息，科技媒体 Windows Latest 今天（12 月 19 日）发布博文， 报道称针对微软 CEO 萨蒂亚 · 纳德拉（Satya Nadella）所宣传的“11 人团队打造热门 Copilot Cowork”，遭到多名前微软员工反驳和吐槽。 在 12 月 8 日召开的股东大会上，微软 CEO 纳德拉再次把 Copilot Cowork 的 11 人团队当作公司所有团队的样板，称这支团队“效率极高、自",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -564,56 +467,14 @@
       "priority": 70
     },
     {
-      "id": "28e2bbf50559",
-      "title": "铭瑄推出 Arc Pro B65 Super 32G Turbo 专业显卡，算力 226 TOPS",
+      "id": "c195d88ea387",
+      "title": "非营利组织呼吁谷歌开放关闭 AI 搜索功能权限，并推出插件帮你屏蔽 AI 概览",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/253.htm",
-      "publishedAt": "2026-12-18T10:39:30.000Z",
-      "summary": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 今日宣布推出 Intel Arc Pro B65 Super 32G Turbo 专业显卡。其 GPU 核心频率为 2.68GHz ， 提供 226 TOPS 的 INT8 AI 算力 ，功耗设定为 260W。 这款显卡 三维 267×111×38.15 (mm) ，搭载单涡轮风扇散热，配备防护背板；需求 1 组 12V-2×6 供电；显示输出接口方面则是 3 个 Display",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "5d65b8bd9b53",
-      "title": "三星面向移动设备的 LPDDR6 内存预计于 2027 年底推出",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/218.htm",
-      "publishedAt": "2026-12-18T09:49:56.000Z",
-      "summary": "IT之家 12 月 18 日消息，据韩媒 The Elec 报道，三星电子设备解决方案（DS）部门存储事业部商品企划团队负责人崔长锡于当地时间 16 日在首尔举行的人工智能半导体未来技术会议上表示：“从明年开始，多家 GPU 和 CPU 企业将采用基于 LPDDR6 的服务器用内存模组 SOCAMM。” IT之家注意到，在演讲结束后的媒体交流环节，崔长锡在回应关于移动市场 LPDDR6 普及进度的问题时表示：“ 受成本因素影响 ，移动领",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "65996f4b236a",
-      "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/217.htm",
-      "publishedAt": "2026-12-18T09:46:58.000Z",
-      "summary": "IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示， 计划此后每年发布该报告 ，公开其向使命推进的进展，包括仍需改进之处。 用户规模方面，OpenAI 称截至 2026 年 10 月，其产品周活跃用户超过 12 亿 ，覆盖 180 个国家和地",
+      "link": "https://www.ithome.com/1/044/396.htm",
+      "publishedAt": "2026-12-19T02:21:19.000Z",
+      "summary": "IT之家 12 月 19 日消息，谷歌本周与美国联邦贸易委员会（FTC）达成一项金额为 10 亿美元 （现汇率约合 67.1 亿元人民币） 的和解协议，承诺允许学校关闭 AI 功能，同时保留谷歌搜索的使用权限。 据外媒 TechCrunch 报道，数字权益保护非营利组织电子前沿基金会（EFF）呼吁谷歌 把同样的选择权交给所有用户 。在谷歌开放这一选项之前，EFF 先推出了一款能 屏蔽谷歌搜索 AI 概览 的浏览器扩展程序。 当地时间 1",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -758,8 +619,8 @@
         "AI"
       ],
       "trust": 58,
-      "opportunity": 65,
-      "priority": 67
+      "opportunity": 63,
+      "priority": 65
     },
     {
       "id": "24114b9f9a7a",
@@ -790,37 +651,6 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "中医药企业、诊所与传承人可能面临知识登记、使用授权等新合规要求，需提前梳理自有传统知识。",
         "riskNotes": "摘要未含条款细节，属官方一手来源但需下载原文核对适用范围与生效日期，不得据摘要推断具体义务。"
-      }
-    },
-    {
-      "id": "f51189499a1d",
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://chalmovsky.com/posts/contabo",
-      "publishedAt": "2026-12-18T14:10:45.000Z",
-      "summary": "Hacker News转载文章称Contabo遭入侵，标题质疑影响程度，作者表示连公司自己也想弄清情况。",
-      "actionSteps": [
-        "查看Contabo官方状态页与安全公告",
-        "检查自身账户登录记录与数据备份",
-        "评估关键业务是否需临时迁移或加固"
-      ],
-      "tags": [
-        "云服务",
-        "安全事件",
-        "VPS"
-      ],
-      "trust": 30,
-      "opportunity": 25,
-      "priority": 60,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-18T15:01:26.803Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "若属实，使用Contabo云主机或VPS的企业需排查数据泄露与账户安全风险，可能涉及迁移或加固。",
-        "riskNotes": "来源为个人博客与HN链接，评论数为0，无官方公告或第三方证实；入侵范围、时间与影响均未确认，需以Contabo官方声明为准。"
       }
     },
     {
@@ -918,35 +748,66 @@
       }
     },
     {
-      "id": "39536ca85f02",
-      "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
+      "id": "e6d7e3dd58df",
+      "title": "107 万篇新闻洞察：AI 让出稿提速 7.6%、信源减少 6%、评论区冷清 23%",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/322.htm",
-      "publishedAt": "2026-12-18T13:36:55.000Z",
-      "summary": "TCL在TIC2026披露2026年Token消耗超14万亿，上线超1万个AI Agent，全流程AI渗透率超30%，并发布AI设计的首款显示器面板。",
+      "link": "https://www.ithome.com/1/044/412.htm",
+      "publishedAt": "2026-12-19T03:35:26.000Z",
+      "summary": "研究称记者用大模型辅助写稿可提速约 7.6%，但信源减少 6%、评论互动下降 23%。",
       "actionSteps": [
-        "查阅TCL官方发布材料核实数据口径",
-        "梳理自身业务流程中可Agent化的环节",
-        "评估AI设计在研发中的试点可行性"
+        "查找原论文核对样本、指标定义与显著性",
+        "在自有编辑部做小规模对照测试",
+        "建立 AI 辅助稿件的信源核查与互动监测机制"
       ],
       "tags": [
-        "AI应用",
-        "制造业",
-        "Agent",
-        "面板"
+        "AI写作",
+        "媒体研究",
+        "内容质量"
       ],
-      "trust": 60,
-      "opportunity": 60,
+      "trust": 65,
+      "opportunity": 45,
       "priority": 55,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-18T15:01:26.803Z",
+        "analyzedAt": "2026-12-19T05:15:45.871Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "显示制造业AI应用规模扩大，企业可参考其Agent部署与流程渗透路径，评估自身AI落地场景与人才投入。",
-        "riskNotes": "数据来自TCL单方披露，非第三方审计；25亿元综合效益与20亿元预测口径未说明，AI设计面板的实际性能与量产情况需核实。"
+        "whyItMatters": "对媒体机构与内容团队有直接参考：AI 提效可能以信息多样性和读者互动为代价。",
+        "riskNotes": "数据来自 IT 之家转述的学术研究，样本为韩国 16 家媒体 43 名记者，外推至其他市场需谨慎；具体指标定义与统计显著性未在摘要中说明。"
+      }
+    },
+    {
+      "id": "1e81f7a864f1",
+      "title": "Expanding our safeguards on AI research",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "summary": "Anthropic 发布文章称扩大 AI 研究方面的安全防护措施，Hacker News 讨论热度较高。",
+      "actionSteps": [
+        "访问 Anthropic 官方公告阅读完整条款",
+        "评估自身研究是否落入受限范围",
+        "关注社区讨论中提到的替代模型或合规路径"
+      ],
+      "tags": [
+        "AI安全",
+        "政策",
+        "Anthropic",
+        "研究"
+      ],
+      "trust": 60,
+      "opportunity": 35,
+      "priority": 55,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-19T05:15:45.872Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "若属实，可能影响外部研究者使用 Anthropic 模型开展预训练等研究，对开源与学术研究路径有实际约束。",
+        "riskNotes": "材料仅给出链接与标题，未包含政策正文；具体限制范围、适用对象和生效时间均需查阅 Anthropic 官方原文确认。"
       }
     },
     {
@@ -1013,67 +874,128 @@
       }
     },
     {
-      "id": "442ae49c86c3",
-      "title": "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量",
+      "id": "eec0549dc313",
+      "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/333.htm",
-      "publishedAt": "2026-12-18T14:39:29.000Z",
-      "summary": "超微推出4U全闪存服务器，最多160块U.2 NVMe加4个E1.S插槽，配122TB盘时原始容量最高20PB，面向AI数据中心。",
+      "link": "https://www.ithome.com/1/044/423.htm",
+      "publishedAt": "2026-12-19T04:06:28.000Z",
+      "summary": "腾讯 WorkBuddy 宣布接入阿里 Qwen4-Max，称其 2.4 万亿参数、原生视觉、百万 token 上下文，当前订阅用户优先调用。",
       "actionSteps": [
-        "查阅超微官方产品页核实规格与可用容量",
-        "对比现有存储方案的每TB成本与功耗",
-        "评估机房供电散热与网络带宽是否匹配"
+        "在 WorkBuddy 官方渠道确认接入状态与订阅要求",
+        "用实际业务场景测试长上下文与视觉能力",
+        "关注官方公告了解全面开放时间"
       ],
       "tags": [
-        "AI存储",
-        "全闪存",
-        "服务器",
-        "数据中心"
+        "大模型",
+        "腾讯",
+        "阿里",
+        "多模态"
       ],
-      "trust": 70,
+      "trust": 55,
       "opportunity": 55,
       "priority": 50,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-18T15:01:26.803Z",
+        "analyzedAt": "2026-12-19T05:15:45.871Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "AI训练与推理对高密度存储需求上升，企业可关注单机柜存储密度提升带来的机房空间与能耗优化，但采购成本与配套网络仍需评估。",
-        "riskNotes": "信息来自IT之家转述超微官方发布，非一手公告原文；20PB为原始容量，实际可用容量受RAID与冗余影响，价格、功耗、散热及供货情况未披露。"
+        "whyItMatters": "企业用户可在 WorkBuddy 内使用更强多模态长上下文模型，但当前仅订阅用户优先，普通用户开放时间未定。",
+        "riskNotes": "信息来自 IT 之家转述腾讯 WorkBuddy 公告，非阿里或腾讯官方一手页面；参数与能力描述需以官方模型卡核实，开放节奏存在不确定性。"
       }
     },
     {
-      "id": "abd5bdfb8b20",
-      "title": "巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应称客户可自由切换模型、坚持开放合作",
-      "category": "ai",
+      "id": "bf272be3453e",
+      "title": "夸克 SVIP 年末 8.5 元 / 月低过 11.11，支持每月 100 次离线下载",
+      "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/311.htm",
-      "publishedAt": "2026-12-18T12:47:06.000Z",
-      "summary": "巨日禄创始人称将脱离字节Seedance视频模型，火山引擎回应客户可自由切换模型。",
+      "link": "https://www.ithome.com/1/044/467.htm",
+      "publishedAt": "2026-12-19T04:56:44.000Z",
+      "summary": "夸克 SVIP 双年卡加赠 15 天卡折后 208 元，折合约 8.5 元/月，支持每月 100 次离线下载。",
       "actionSteps": [
-        "查找双方原始声明全文",
-        "评估所用视频模型的可替代方案",
-        "梳理平台内容分发规则变化"
+        "到夸克官方或天猫旗舰店核对当前价格与权益",
+        "确认每月 100 次离线下载的具体限制",
+        "检查是否自动续费及退款规则后再下单"
       ],
       "tags": [
-        "AI短剧",
-        "视频模型",
-        "平台生态",
-        "火山引擎"
+        "网盘",
+        "促销",
+        "消费"
       ],
-      "trust": 50,
-      "opportunity": 45,
-      "priority": 50,
+      "trust": 55,
+      "opportunity": 50,
+      "priority": 45,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-18T15:01:26.803Z",
+        "analyzedAt": "2026-12-19T05:15:45.871Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "AI短剧工具商与内容平台关系紧张，创作者需关注模型供应稳定性与平台规则。",
-        "riskNotes": "双方说法均来自媒体转述，创始人朋友圈长文与火山引擎回应未见官方公告原文，需核实。"
+        "whyItMatters": "对网盘重度用户是阶段性低价，可降低两年存储与离线下载成本；但属于促销信息，需自行核对权益与续费规则。",
+        "riskNotes": "信息来自 IT 之家转述的天猫促销，非夸克官方公告；价格、赠期和权益可能随时变动，摘要未说明离线下载次数限制细节及自动续费条款。"
+      }
+    },
+    {
+      "id": "ecf408a77084",
+      "title": "天空之舞与微软 XBOX 扩大合作：《光环》将拍电影，《魔兽》将改编电视剧",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/044/447.htm",
+      "publishedAt": "2026-12-19T04:31:50.000Z",
+      "summary": "天空之舞影业与 Xbox 扩大合作，宣布《光环》拍电影、《魔兽》改编电视剧。",
+      "actionSteps": [
+        "查阅 SkyDance 与 Xbox 官方公告核实合作范围",
+        "跟踪项目立项、选角与档期进展",
+        "评估相关 IP 周边与授权机会时保持谨慎"
+      ],
+      "tags": [
+        "游戏改编",
+        "影视IP",
+        "Xbox"
+      ],
+      "trust": 60,
+      "opportunity": 50,
+      "priority": 45,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-19T05:15:45.871Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "对游戏与影视从业者、IP 衍生品及周边商家是潜在关注信号，但项目尚处早期。",
+        "riskNotes": "仅 IT 之家转述，未见双方官方新闻稿；无上映时间、投资规模、发行渠道等细节，改编成败不确定。"
+      }
+    },
+    {
+      "id": "0767f447e2de",
+      "title": "Muse Video 2",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://dev.meta.ai/models/muse-video",
+      "publishedAt": "2026-12-19T01:23:13.000Z",
+      "summary": "Hacker News 出现 Meta 的 Muse Video 2 模型页面链接，社区讨论热度较高。",
+      "actionSteps": [
+        "访问 Meta 官方模型页面核实功能与开放范围",
+        "查看 HN 讨论中的实测反馈与限制",
+        "在合规前提下小范围试用并评估成本"
+      ],
+      "tags": [
+        "视频生成",
+        "Meta",
+        "AI模型"
+      ],
+      "trust": 50,
+      "opportunity": 55,
+      "priority": 45,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-19T05:15:45.872Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "对视频生成工具使用者与内容创作者是值得关注的新模型信号，可能影响创作工作流。",
+        "riskNotes": "仅有链接与 HN 讨论，摘要未提供能力、价格、可用地区或授权条款；需以 Meta 官方页面为准，避免据传闻决策。"
       }
     },
     {
@@ -1140,35 +1062,34 @@
       }
     },
     {
-      "id": "e0581570da59",
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "publishedAt": "2026-12-18T13:52:56.000Z",
-      "summary": "Wolfram社区文章介绍在Wolfram Language会话中调用苹果基础模型，HN讨论热度较低。",
+      "id": "11e7db890034",
+      "title": "Steam 喜加一：《模拟火车经典版》DLC《The Holiday Express》免费领，无需购买游戏本体也能游玩",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/044/413.htm",
+      "publishedAt": "2026-12-19T03:42:57.000Z",
+      "summary": "Steam 限时免费领取《模拟火车经典版》DLC《The Holiday Express》，官方称无需本体即可独立游玩。",
       "actionSteps": [
-        "打开原文核实调用方式与前置条件",
-        "在目标设备上做最小可行性测试",
-        "评估隐私、成本与云端方案对比"
+        "打开 Steam 商店页核对免费截止时间与领取条件",
+        "查看 Dovetail Games 官方公告确认是否需本体",
+        "领取后尽快试玩验证能否独立运行"
       ],
       "tags": [
-        "苹果",
-        "端侧AI",
-        "Wolfram",
-        "开发工具"
+        "Steam",
+        "限时免费",
+        "游戏DLC"
       ],
-      "trust": 45,
+      "trust": 70,
       "opportunity": 55,
       "priority": 40,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-18T15:01:26.803Z",
+        "analyzedAt": "2026-12-19T05:15:45.871Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "若可行，开发者可在本地用苹果端侧模型做文本处理，降低对云端API的依赖。",
-        "riskNotes": "仅见标题与链接，未核实具体实现、系统版本要求及苹果模型可用范围；HN仅19分2评论，样本小。"
+        "whyItMatters": "普通玩家可零成本领取并体验，但需注意领取窗口与商店页面标注的“需拥有本体”存在矛盾。",
+        "riskNotes": "信息来自 IT 之家转述，未附官方公告原文；免费期限、是否需本体及后续是否收费均需以 Steam 商店页和 Dovetail 官方说明为准。"
       }
     },
     {
@@ -1203,34 +1124,65 @@
       }
     },
     {
-      "id": "85f4bae9d77c",
-      "title": "Long Live Anna's Archive",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://murugappan.com/long-live-annas-archive/",
-      "publishedAt": "2026-12-18T13:33:32.000Z",
-      "summary": "HN热帖讨论Anna's Archive的存续，165分49评论，关注度较高。",
+      "id": "d96d2dabbe9b",
+      "title": "启程挺进海拔 4087 米昆仑站，我国自研第三代“雪豹”轮式车首次登陆南极",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/044/434.htm",
+      "publishedAt": "2026-12-19T04:18:39.000Z",
+      "summary": "新华社报道，国产第三代“雪豹”6x6 轮式载具首次登陆南极，已抵达中山站并随队挺进昆仑站。",
       "actionSteps": [
-        "阅读原文了解核心论点",
-        "核查相关版权诉讼进展",
-        "评估合规获取文献的替代渠道"
+        "查阅新华社原文与官方发布获取装备细节",
+        "跟踪昆仑站任务中的运行与故障反馈",
+        "关注极地装备相关企业与技术路线动态"
       ],
       "tags": [
-        "数字图书馆",
-        "版权",
-        "HN热帖"
+        "极地装备",
+        "国产自研",
+        "南极科考"
       ],
-      "trust": 40,
-      "opportunity": 35,
+      "trust": 75,
+      "opportunity": 40,
       "priority": 35,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-18T15:01:26.803Z",
+        "analyzedAt": "2026-12-19T05:15:45.871Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "涉及数字图书馆与版权争议，研究者与读者需关注其可访问性与法律风险。",
-        "riskNotes": "仅见标题与链接，未核实文章论点及Archive当前法律状态，需读原文。"
+        "whyItMatters": "体现国产极地装备自主研发进展，对极地科考、特种车辆与相关供应链有长期参考意义。",
+        "riskNotes": "信息来自新华社转述，未披露车辆性能参数、可靠性数据与后续任务结果；实际极端环境表现仍需后续报道验证。"
+      }
+    },
+    {
+      "id": "550f5b152a1e",
+      "title": "Ask HN: How can one help improve open models?",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://news.ycombinator.com/item?id=50960937",
+      "publishedAt": "2026-12-19T03:07:18.000Z",
+      "summary": "Hacker News 讨论在 Anthropic 收紧预训练研究限制后，个人如何帮助改进开源模型。",
+      "actionSteps": [
+        "阅读原帖及 31 条评论梳理具体建议",
+        "核对 Anthropic 官方研究限制公告原文",
+        "评估自身可贡献的数据、评测或工程资源"
+      ],
+      "tags": [
+        "开源模型",
+        "社区",
+        "AI研究"
+      ],
+      "trust": 35,
+      "opportunity": 40,
+      "priority": 35,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-19T05:15:45.872Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "对开源 AI 开发者和研究者，这是了解社区参与路径的线索，可能涉及数据、评测、算力贡献等方向，但需自行验证可行性。",
+        "riskNotes": "仅为论坛提问帖，评论内容未提供；所谓 Anthropic 限制的具体范围未在材料中证实，不能据此判断政策细节。"
       }
     },
     {
@@ -1296,6 +1248,69 @@
       }
     },
     {
+      "id": "521a6abc2e8f",
+      "title": "人均年薪 120 万英镑：Anthropic 英国 2025 年 103 个人干出 1.2 亿英镑薪酬，同比增 114.29%",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/044/448.htm",
+      "publishedAt": "2026-12-19T04:40:10.000Z",
+      "summary": "卫报援引英国公司注册处文件称，Anthropic 英国 2025 年 103 名员工薪酬合计 1.2 亿英镑，人均约 120 万英镑。",
+      "actionSteps": [
+        "到英国公司注册处查阅 Anthropic 英国实体原始财报",
+        "核对 2024 与 2025 年薪酬口径是否一致",
+        "将数据与同行业公司披露对比后再作判断"
+      ],
+      "tags": [
+        "AI",
+        "薪酬",
+        "Anthropic",
+        "英国"
+      ],
+      "trust": 50,
+      "opportunity": 30,
+      "priority": 30,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-19T05:15:45.871Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "反映头部 AI 公司英国团队的高薪酬水平，对求职者和行业薪酬预期有参考意义，但样本仅 103 人，不代表全球水平。",
+        "riskNotes": "数据源自媒体转述的注册处文件，非 Anthropic 官方披露；摘要中 2024 年数据疑似笔误（56 英镑），同比增幅需以原始文件复核。"
+      }
+    },
+    {
+      "id": "4cb2c144b712",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "publishedAt": "2026-12-19T01:31:44.000Z",
+      "summary": "Hacker News 热帖称 Cyberpunk 2077 在 M5 Max MacBook 的 Linux 环境下可达 70fps。",
+      "actionSteps": [
+        "阅读原文确认分辨率、画质与帧率测量方式",
+        "在自有设备上复现测试并记录配置",
+        "关注后续社区验证与驱动更新"
+      ],
+      "tags": [
+        "Mac游戏",
+        "Linux",
+        "性能测试"
+      ],
+      "trust": 45,
+      "opportunity": 40,
+      "priority": 30,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-19T05:15:45.872Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "对 Mac 游戏玩家和 Linux 兼容性开发者有参考价值，或影响 Mac 游戏生态讨论。",
+        "riskNotes": "单一博客测试，未说明画质设置、分辨率、帧生成或测试方法；M5 Max 与 Linux 支持情况需自行复核，不代表普遍性能。"
+      }
+    },
+    {
       "id": "927f00e688e8",
       "title": "The Download: Changing Hollywood’s longevity narrative",
       "category": "industry",
@@ -1328,7 +1343,7 @@
     },
     {
       "id": "3d5dbc7f49e8",
-      "title": "Why people aren’t always onboard with longevity research",
+      "title": "Why people aren’t always on board with longevity research",
       "category": "industry",
       "source": "MIT Technology Review",
       "sourceFeed": "MIT Technology Review",
@@ -1481,6 +1496,37 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "小屏手机爱好者可关注替代机型与外设生态，但属消费资讯。",
         "riskNotes": "会员文章，摘要不完整，未披露具体产品、价格与上市时间，需读全文核实。"
+      }
+    },
+    {
+      "id": "19eb8f32e322",
+      "title": "早上喂鸡、跟马聊大事：Anthropic CEO 阿莫迪称 Claude AI 像金毛犬",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/044/437.htm",
+      "publishedAt": "2026-12-19T04:24:31.000Z",
+      "summary": "Anthropic CEO 阿莫迪在采访中称，他潜意识里把 Claude 想象成金毛寻回犬，并谈及 AI 是否具有感知等话题。",
+      "actionSteps": [
+        "查找 The HUGE* Conversation 原始采访全文核对表述",
+        "区分高管个人比喻与公司正式产品定位",
+        "关注 Anthropic 官方渠道是否发布相关说明"
+      ],
+      "tags": [
+        "AI",
+        "Anthropic",
+        "高管观点"
+      ],
+      "trust": 45,
+      "opportunity": 15,
+      "priority": 20,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-19T05:15:45.871Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "这反映头部 AI 公司高管对模型定位与安全边界的公开表述，可能影响用户对 AI 拟人化程度的预期，但本身不构成产品功能或政策变化。",
+        "riskNotes": "内容来自媒体转述的采访，非 Anthropic 官方一手文件；摘要被截断，关于 AI 感知的完整观点无法核实，不宜据此推断公司政策。"
       }
     },
     {
