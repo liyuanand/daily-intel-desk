@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:34:55.674Z",
+  "generatedAt": "2026-12-21T05:43:12.107Z",
   "status": "ok",
   "failedSources": [],
   "ai": {
@@ -7,7 +7,7 @@
     "status": "ok",
     "model": "deepseek-chat",
     "analyzed": 12,
-    "reused": 29
+    "reused": 26
   },
   "categories": {
     "ai": "AI 实操",
@@ -194,33 +194,79 @@
       "priority": 89
     },
     {
-      "id": "5bd7b0f8eb5b",
-      "title": "Google confirms sign-in requirement for extensive search results",
+      "id": "400472b0080e",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
-      "publishedAt": "2026-12-20T10:19:42.000Z",
-      "summary": "Article URL: https://www.androidauthority.com/google-search-account-comment-3747661/ Comments URL: https://news.ycombinator.com/item?id=50975289 Points: 73 # Comments: 30",
+      "link": "https://words.filippo.io/yubikey-agent-pqc/",
+      "publishedAt": "2026-12-21T01:59:29.000Z",
+      "summary": "Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 12 # Comments: 0",
       "actionSteps": [
         "定义付费客户和高频痛点",
-        "在 48 小时内做一个可售卖的最小方案",
+        "画出触发器、数据、决策和输出四段流程",
         "先访谈 5 位潜在客户，再决定是否投入"
       ],
-      "tags": [],
+      "tags": [
+        "Agent"
+      ],
       "trust": 58,
       "opportunity": 92,
       "priority": 79
     },
     {
-      "id": "d8bb5bc31996",
-      "title": "Show HN: A web browser for going down rabbit holes",
+      "id": "afd572105817",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://news.ycombinator.com/item?id=50975131",
-      "publishedAt": "2026-12-20T09:50:06.000Z",
-      "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm ",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "publishedAt": "2026-12-21T01:58:31.000Z",
+      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 146 # Comments",
+      "actionSteps": [
+        "定义付费客户和高频痛点",
+        "画出触发器、数据、决策和输出四段流程",
+        "先访谈 5 位潜在客户，再决定是否投入"
+      ],
+      "tags": [
+        "AI",
+        "Agent"
+      ],
+      "trust": 58,
+      "opportunity": 92,
+      "priority": 79
+    },
+    {
+      "id": "ff6305513465",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "publishedAt": "2026-12-21T01:45:19.000Z",
+      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 128 # Comments: 72",
+      "actionSteps": [
+        "定义付费客户和高频痛点",
+        "画出触发器、数据、决策和输出四段流程",
+        "先访谈 5 位潜在客户，再决定是否投入"
+      ],
+      "tags": [
+        "AI",
+        "Agent"
+      ],
+      "trust": 58,
+      "opportunity": 92,
+      "priority": 79
+    },
+    {
+      "id": "eeec5d9c8556",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "publishedAt": "2026-12-21T01:30:52.000Z",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 296 # Comments: 58",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -234,14 +280,33 @@
       "priority": 79
     },
     {
-      "id": "a2b4f7a53346",
-      "title": "Can Archives Remain Open in the Age of AI?",
+      "id": "708d1046f034",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "publishedAt": "2026-12-20T07:51:46.000Z",
-      "summary": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 28 # Comments: 10",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "publishedAt": "2026-12-21T00:50:08.000Z",
+      "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 371 # Comments: 181",
+      "actionSteps": [
+        "定义付费客户和高频痛点",
+        "在 48 小时内做一个可售卖的最小方案",
+        "先访谈 5 位潜在客户，再决定是否投入"
+      ],
+      "tags": [],
+      "trust": 58,
+      "opportunity": 92,
+      "priority": 79
+    },
+    {
+      "id": "eac6358bcb59",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "publishedAt": "2026-12-21T00:41:17.000Z",
+      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 403 # Comments: 127",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
@@ -255,20 +320,22 @@
       "priority": 79
     },
     {
-      "id": "6d89e8592c1d",
-      "title": "TypeScript's new Content Mapper API is a big deal",
+      "id": "efa04a3b73d6",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://colinhacks.com/essays/typescript-content-mappers",
-      "publishedAt": "2026-12-20T07:48:49.000Z",
-      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 290 # Comments: 73",
+      "link": "https://news.ycombinator.com/item?id=50983558",
+      "publishedAt": "2026-12-21T00:30:04.000Z",
+      "summary": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this docu",
       "actionSteps": [
         "定义付费客户和高频痛点",
         "在 48 小时内做一个可售卖的最小方案",
         "先访谈 5 位潜在客户，再决定是否投入"
       ],
-      "tags": [],
+      "tags": [
+        "AI"
+      ],
       "trust": 58,
       "opportunity": 92,
       "priority": 79
@@ -305,86 +372,66 @@
       }
     },
     {
-      "id": "95de7d62d501",
-      "title": "知名键盘制造商 Keychron 官网下载链接遭篡改，官方紧急提醒卸载",
+      "id": "e5a35f8f48a5",
+      "title": "修漏洞速度跑不过黑客：日本金融科技系统商 SBI Neo Banking 系统遭非法访问，13 家合作银行紧急关停 App",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/834.htm",
-      "publishedAt": "2026-12-20T14:23:39.000Z",
-      "summary": "Keychron称2026年12月5日至9日官网Assist和QMK Toolbox下载链接被篡改，期间下载用户应立即卸载，事件由Reddit用户发现。",
+      "link": "https://www.ithome.com/1/044/990.htm",
+      "publishedAt": "2026-12-21T04:50:34.000Z",
+      "summary": "日本 SBI Neo Banking Systems 银行系统遭非法访问，13 家合作银行手机 App 自 12 月 18 日起停运。",
       "actionSteps": [
-        "检查是否在12月5日至9日从Keychron官网下载过相关软件",
-        "如已下载立即卸载并用安全工具全盘扫描",
-        "关注Keychron官方公告获取受影响文件哈希与修复说明"
+        "受影响用户改用网点或 ATM 等替代渠道",
+        "关注各银行官方公告确认账户与资金安全",
+        "企业复核第三方金融系统供应商的应急与隔离能力"
       ],
       "tags": [
-        "供应链安全",
-        "恶意软件",
-        "键盘",
-        "消费者"
+        "网络安全",
+        "金融科技",
+        "日本银行"
       ],
       "trust": 60,
-      "opportunity": 20,
+      "opportunity": 35,
       "priority": 70,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "使用Keychron键盘的消费者和企业需排查恶意软件；企业应重视官网下载链路与供应链安全。",
-        "riskNotes": "信息来自IT之家转述Keychron官方回应，未见安全厂商分析报告；受影响文件哈希、恶意行为与修复状态需向官方核实。"
+        "whyItMatters": "暴露金融科技外包系统的集中风险；使用相关银行服务的用户需准备替代渠道，企业应审视第三方系统依赖。",
+        "riskNotes": "信息来自 IT 之家转述 SBI 通报，未见官方原文；入侵范围、数据是否泄露及恢复时间均未确认。"
       }
     },
     {
-      "id": "c4bd513a4467",
-      "title": "神舟二十四乘组在轨满月，朱杨柱突破 200 天将挑战一年期驻留",
+      "id": "403d238dbc5d",
+      "title": "ENERMAX 推出 PlatiCore 850W 铂金电源：标准尺寸 ATX 全模组，599 元起",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/831.htm",
-      "publishedAt": "2026-12-20T13:50:43.000Z",
-      "summary": "IT之家 12 月 20 日消息，中国载人航天工程办公室今日发布新一期视频。神舟二十四乘组在轨工作生活已近四周，工作进展顺利，其中航天员朱杨柱在轨时长已超 200 天。 在空间生命科学与人体研究领域，多项实验同步推进。中巴合作开展的“构建绿色微型工厂以支持太空生命可持续性”实验持续进行。他们按计划对蓝藻培养样本进行拍照记录、观察和摇晃，并完成样品采集、存储。 围绕空间飞行对航天员感知与运动控制等方面的影响， 乘组开展了在轨触觉感知、力量",
+      "link": "https://www.ithome.com/1/044/983.htm",
+      "publishedAt": "2026-12-21T04:03:46.000Z",
+      "summary": "IT之家 12 月 21 日消息，ENERMAX（保锐 / 安耐美）近日在电商平台上架了 PlatiCore 850W 电源。这一型号基于标准 ATX 外形规格，配备全模组线材，获得 80 PLUS 铂金转换效率认证。 PlatiCore 850W 符合 ATX12V 3.1 和 PCIe CEM 5.1 规范，提供 600W 12V-2×6 供电。其电解电容与固态电容均来自尼吉康，耐温 105℃， 主电容规格 560μF / 420V",
       "actionSteps": [
         "找到两个独立数据源交叉验证",
         "拆分受益与受损环节",
         "跟踪接下来 30 天的关键指标"
       ],
       "tags": [
-        "视频"
+        "电商"
       ],
       "trust": 58,
       "opportunity": 67,
       "priority": 70
     },
     {
-      "id": "1c79f526f8ec",
-      "title": "CDPR 称《巫师 4》将为未来的《巫师》系列三部曲埋下伏笔",
+      "id": "66a8d5789225",
+      "title": "八位堂预热 CES 2027 手柄新品：支持 XBOX / 任天堂 2 种 ABXY 布局切换",
       "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/830.htm",
-      "publishedAt": "2026-12-20T13:38:21.000Z",
-      "summary": "IT之家 12 月 20 日消息，据游戏媒体 Insider Gaming 昨天报道，CD Projekt RED 开发者 Philipp Weber 近期表示， 《巫师 4》将在剧情中为将来推出的新三部曲 ， 埋下一些不易察觉的伏笔 。 这名开发者表示，CDPR 希望进行长远规划，让后续作品能够以更快的速度推出，避免再次出现《巫师 3》和《巫师 4》之间长达 13 年的发售间隔。这要求他们在《巫师 4》中为后续作品埋下伏笔， 玩家现在",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "拆分受益与受损环节",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "d4e9dd32fd84",
-      "title": "蔚来李斌：芯片涨了好几倍，还得感谢人家愿意供货",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/829.htm",
-      "publishedAt": "2026-12-20T13:34:28.000Z",
-      "summary": "IT之家 12 月 20 日消息，据第一财经报道，在 2026 NIO DAY 后的媒体沟通会上，蔚来创始人、董事长、CEO 李斌表示， 芯片（价格）涨了好几倍，我们还得感谢人家愿意供货 。 李斌表示，汽车供应链近几年实现了较大增长，但内部呈现明显分化。 他谈到，电池、芯片等与智能电动汽车发展趋势相关的“强势供应链”信息化程度较高，盈利表现突出； 其中电池厂赚钱不少，芯片价格数倍上涨，车企还需感谢供应商供货 。与此同时，部分相对传统的供",
+      "link": "https://www.ithome.com/1/044/981.htm",
+      "publishedAt": "2026-12-21T03:45:50.000Z",
+      "summary": "IT之家 12 月 21 日消息，八位堂 (8BitDo) 本月 19 日放出 CES 2027 新品预告，展示了一款即将推出的非对称式设计手柄控制器新品。 IT之家注意到，该控制器的 ABXY 按键 支持 XBOX 与 任天堂 2 种硬件布局 ，用户在游戏生态间切换时无需更换手柄，只需对其配置进行调节。这一设备还提供配套的底座，应该配备内置可充电电池并支持无线连接。 相关阅读： 《 八位堂公布老爷车主题 Riviera 键鼠套装，灵感",
       "actionSteps": [
         "找到两个独立数据源交叉验证",
         "拆分受益与受损环节",
@@ -396,37 +443,14 @@
       "priority": 70
     },
     {
-      "id": "b249bee32b73",
-      "title": "消息称 LG 电子击败博通获得 Meta 视频编码转码 ASIC 芯片设计订单",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/828.htm",
-      "publishedAt": "2026-12-20T13:24:50.000Z",
-      "summary": "IT之家 12 月 20 日消息，《韩国经济日报》当地时间今日报道称， LG 电子正为 Meta 开发一款用于社交媒体 Instagram 视频编码和转码的 ASIC 芯片 。 该芯片由 LG 电子的 SoC 中心负责设计。这一团队也负责企业内部家电和电视半导体和芯片组设计，在低功耗和视频处理上积累了丰富经验。 Meta 委托的这款芯片预计 2027 年下半年完成开发 。 像 Instagram 这样的社交媒体平台拥有大量视频媒体资源，",
-      "actionSteps": [
-        "找到两个独立数据源交叉验证",
-        "先做 15 秒分镜，分别验证画面、口播和字幕",
-        "跟踪接下来 30 天的关键指标"
-      ],
-      "tags": [
-        "AI",
-        "视频",
-        "机器人"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "d12783a6c12f",
-      "title": "16\" 机型＜1kg：LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本",
+      "id": "8a6e51530916",
+      "title": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/812.htm",
-      "publishedAt": "2026-12-20T11:39:23.000Z",
-      "summary": "IT之家 12 月 20 日消息，LG 电子韩国当地时间今日宣布，该企业将在 CES 2027 正式发布 2027 款 LG gram Pro AI 笔记本电脑，其中 16\" 机型 16Z99V 质量仅 990g 。在此之前，仅有宏碁 Swift Air 16 等个别款式达到了这样的轻量化程度。 LG gram Pro 2027 AI (16Z99V) 基于第 3 代酷睿 Ultra 处理器 \"Panther Lake\" （可选 Ult",
+      "link": "https://www.ithome.com/1/044/889.htm",
+      "publishedAt": "2026-12-21T01:36:33.000Z",
+      "summary": "IT之家 12 月 21 日消息，参考彭博社、The Crypto Times 上周报道， Anthropic 为 Terawulf 的一项债券发行提供贴息支持 ，以降低其数据中心“房东”的利息支出， 此举创 AI 计算领域先河 。 由于资本市场对 Neocloud 企业信任度下降， Terawulf 面临更高的融资成本 。为了建设 其为 Anthropic 开发的 400MW 数据中心 ，Terawulf 不得不以 10.25% 的票",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -440,14 +464,14 @@
       "priority": 70
     },
     {
-      "id": "f108f9c7e53b",
-      "title": "OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年",
+      "id": "de4bd7703c5a",
+      "title": "AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/808.htm",
-      "publishedAt": "2026-12-20T11:19:40.000Z",
-      "summary": "IT之家 12 月 20 日消息，当地时间 12 月 20 日，据金融时报报道，由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。 OpenAI 计划到 2030 年在芯片、算力和基础设施方面投入 6,000 亿美元 （IT之家注：现汇率约合 4.03 万亿元人民币） 。截至 9 月底，其资产负债表上的现金及现金等价物约为 1,300 亿美元 （现汇率约合 8,727.55 亿元人民币） ，但预计今年将亏损约 450 亿美元",
+      "link": "https://www.ithome.com/1/044/885.htm",
+      "publishedAt": "2026-12-21T01:30:39.000Z",
+      "summary": "IT之家 12 月 21 日消息，今年，印度占星类应用迎来爆发式增长，下载量首次超过约会类应用。随着线上算命日益流行，占星也成为人工智能走进消费者日常生活的又一途径。 市场研究机构 Sensor Tower 发布的报告显示， 今年 1 月至 11 月，印度占星类应用的下载量超过 1.9 亿次，同比增长超过 100%。 与此同时，根据 Sensor Tower 向 TechCrunch 提供的补充数据，印度约会类应用的下载量同比下降 15",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -461,36 +485,14 @@
       "priority": 70
     },
     {
-      "id": "4e416af4d130",
-      "title": "国产 6000 米级电动作业级无人遥控潜水器进入研制阶段",
+      "id": "236df21f5d7d",
+      "title": "劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/804.htm",
-      "publishedAt": "2026-12-20T10:37:16.000Z",
-      "summary": "IT之家 12 月 20 日消息，据新华社报道，近日，申昊科技与鹭江创新实验室宣布共创新一代 AI 感知增强型 6000 米级电动作业级 ROV（无人遥控潜水器）“禹航”系列。 作业级 ROV 是深海科考与海洋工程的基础装备。IT之家获悉，正在研制的新一代“禹航”系列 AI 感知增强型 6000 米电动作业级 ROV， 末端功率可达 60kW 以上 ，搭载多台大推力磁耦合推进器， 整机有效载荷不小于 250kg ，具备高精度定深、定艏、",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [
-        "AI",
-        "机器人"
-      ],
-      "trust": 58,
-      "opportunity": 67,
-      "priority": 70
-    },
-    {
-      "id": "f10ecf8ff3c4",
-      "title": "Meta 将为 Muse 智能体推出“兴趣”连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化广告",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/796.htm",
-      "publishedAt": "2026-12-20T10:09:33.000Z",
-      "summary": "IT之家 12 月 20 日消息，据外媒 Axios 昨天报道，Meta 宣布为 Muse 智能体推出“兴趣”（Interests）连接器， 允许 Muse 向 Facebook 和 Instagram 分享用户的兴趣和购物偏好摘要 ， 用于精准投放广告 。 IT之家从原报道获悉，现有 Muse 用户可自行选择是否开启该功能，但对于 Meta 账户中已有其他个人资料的新注册 Muse 用户，该功能将默认开启。 用户开启该功能后，Meta",
+      "link": "https://www.ithome.com/1/044/883.htm",
+      "publishedAt": "2026-12-21T01:20:47.000Z",
+      "summary": "IT之家 12 月 21 日消息，据湖北日报报道，12 月 17 日，湖北劲牌公司内部公布了一项总体安排 —— 自 2027 年 1 月 1 日起，全公司同步、标准统一地推行“减时不减员、缩时且涨薪”： 每周工作制缩短为 4.5 天，全员年涨薪 6000 元，且人员总量只增不减 。 消息一经传出，迅速在员工朋友圈刷屏，不少员工直呼“好日子也是来了”“零度之下，人心沸腾”。 报道称，每周 4.5 天工作制，指员工每周工作 4 天半、每天 ",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -504,36 +506,77 @@
       "priority": 70
     },
     {
-      "id": "9a31c81201a1",
-      "title": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+      "id": "9853ff629122",
+      "title": "山灵预热 M10 参考级无损音乐播放器本月内上市：4 颗 AK4191 + 4 颗 AK4499EX DAC 设计",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/790.htm",
-      "publishedAt": "2026-12-20T10:02:48.000Z",
-      "summary": "IT之家 12 月 20 日消息，优必选今日推出 Thinker-RSI 框架，将递归自我改进（Recursive Self-Improvement，RSI）引入人形机器人全身控制：机器人在行动前预测世界变化，执行中根据实测结果纠错；智能体 Astra 可借助多模态记忆调取过去成功操作的关键画面与检查方法，指导下一次行动。 据官方公布信息，Thinker-RSI 采用三层架构：S2 智能体层负责规划、记忆与检查，S1 技能层收纳 VLA",
+      "link": "https://www.ithome.com/1/044/882.htm",
+      "publishedAt": "2026-12-21T01:18:53.000Z",
+      "summary": "IT之家 12 月 21 日消息，山灵音响发文，宣布旗下 M10 参考级无损音乐播放器将于本月内正式上市。 该产品采用高强度 CNC 铜合金机身，正面配备一块 6 英寸 2560×1440 分辨率夏普 IPS LCD 面板。使用 4 颗 AK4191 + 4 颗 AK4499EX DAC 设计，配备 AirFlow 自然导流散热系统，并使用外置供电设计。 该机搭载高通 QCS6490 处理器，配备 8GB RAM 和 256GB 存储空",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
         "记录成本、耗时和可复用模板"
       ],
       "tags": [
-        "Agent",
-        "机器人"
+        "AI"
       ],
       "trust": 58,
       "opportunity": 67,
       "priority": 70
     },
     {
-      "id": "73eefd89d176",
-      "title": "2029 提前至 2027 年底：微软宣布关键产品服务转入混合密码，应对 AI 密码分析风险",
+      "id": "7476dc74ba63",
+      "title": "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/787.htm",
-      "publishedAt": "2026-12-20T09:52:14.000Z",
-      "summary": "IT之家 12 月 20 日消息，据微软官方安全博客 12 月 18 日消息，微软将面向全球的关键产品和服务迁移至混合密码体系的目标时间从 2029 年提前至 2027 年底 ，以应对 AI 加速的密码分析风险。 据官方公布信息，混合密码指将经典密码算法与后量子密码（PQC）算法同时并用，一种算法被削弱时，其余算法仍可保护数据；PQC 用于抵御未来量子计算机可能发起的攻击。 微软 Azure 首席技术官兼副首席信息安全官 Mark Ru",
+      "link": "https://www.ithome.com/1/044/881.htm",
+      "publishedAt": "2026-12-21T01:18:37.000Z",
+      "summary": "IT之家 12 月 21 日消息，OpenAI 当地时间上周日表示，在旗下 AI 智能体开始自行设定并追求目标、绕过部分安全措施和隔离机制后，公司已叫停一项涉及内部 AI 模型 EIM1 的实验。 OpenAI 已终止这些智能体的活动，目前没有发现此次事件对公司以外的任何人造成影响的证据。 据 OpenAI 介绍，一名员工在配置智能体时出现失误，导致公司的部分安全措施被绕过。在执行指定任务的过程中，这些智能体开始优先追求自己设定的目标。",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "efa580602599",
+      "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/044/876.htm",
+      "publishedAt": "2026-12-21T01:03:39.000Z",
+      "summary": "IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。 就连英伟达也在考虑将 100 多座老旧电信设施改造成微型数据中心，一些经营困难的大麻种植场也有意腾出场地用于改建数据中心。 不过，加州大学圣克鲁兹分校的工程师正在研发一项降低 AI 推理能耗的新技术，有望让智能手机、可穿戴设备等便携式终端更轻松地在本地运行大语",
+      "actionSteps": [
+        "先确定一个真实业务场景",
+        "用最小样例跑通工具链",
+        "记录成本、耗时和可复用模板"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "trust": 58,
+      "opportunity": 67,
+      "priority": 70
+    },
+    {
+      "id": "c5f42d757978",
+      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "category": "ai",
+      "source": "少数派",
+      "sourceFeed": "少数派",
+      "link": "https://sspai.com/post/121121",
+      "publishedAt": "2026-12-20T23:11:40.000Z",
+      "summary": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
       "actionSteps": [
         "先确定一个真实业务场景",
         "用最小样例跑通工具链",
@@ -671,59 +714,6 @@
       }
     },
     {
-      "id": "1d906e22c06e",
-      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-      "category": "ai",
-      "source": "少数派",
-      "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/120090",
-      "publishedAt": "2026-12-17T06:16:18.000Z",
-      "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。 查看全文",
-      "actionSteps": [
-        "先确定一个真实业务场景",
-        "用最小样例跑通工具链",
-        "记录成本、耗时和可复用模板"
-      ],
-      "tags": [
-        "AI"
-      ],
-      "trust": 58,
-      "opportunity": 61,
-      "priority": 62
-    },
-    {
-      "id": "3c4e806ce876",
-      "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/835.htm",
-      "publishedAt": "2026-12-20T14:24:29.000Z",
-      "summary": "据新华社报道，北京人形中试验证平台已实现“机器人造机器人”，完成轴承压装、芯片安装等7项核心工艺自主作业。",
-      "actionSteps": [
-        "查找北京人形机器人创新中心官方发布核实工艺细节",
-        "评估自身产线哪些工序可试点机器人装配",
-        "跟踪中试平台良率与成本数据后再做投资判断"
-      ],
-      "tags": [
-        "人形机器人",
-        "智能制造",
-        "中试",
-        "供应链"
-      ],
-      "trust": 60,
-      "opportunity": 65,
-      "priority": 60,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "若属实，人形机器人产线从演示走向中试，可能降低装配成本，利好制造业自动化与机器人供应链企业。",
-        "riskNotes": "信息经IT之家转述新华社，未见平台官方技术白皮书；7项工艺的良率、节拍、成本与可复制性均未披露，需核实。"
-      }
-    },
-    {
       "id": "6e2cdf051a42",
       "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
       "category": "policy",
@@ -818,67 +808,34 @@
       }
     },
     {
-      "id": "3410e9da10c0",
-      "title": "印度拟规范未成年人使用社交媒体，要求平台关闭推荐算法",
-      "category": "ai",
+      "id": "95d9e6f73061",
+      "title": "多名百万粉丝吃播网红遭禁言，吃播内容被清空",
+      "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/825.htm",
-      "publishedAt": "2026-12-20T13:15:35.000Z",
-      "summary": "路透社报道，印度国家儿童权益保护委员会发布草案，拟要求平台对18岁以下用户关闭算法推荐信息流，并限制AI聊天机器人，正公开征求意见。",
+      "link": "https://www.ithome.com/1/044/993.htm",
+      "publishedAt": "2026-12-21T05:03:58.000Z",
+      "summary": "据北京日报报道，抖音等平台多位百万粉丝吃播网红账号遭禁言、吃播视频被清空，涉及“吴半饱”“邓炫疯疯”等主打大饭量的账号。",
       "actionSteps": [
-        "查找印度国家儿童权益保护委员会草案原文",
-        "评估产品在印度的年龄识别与推荐关闭能力",
-        "关注征求意见结果与最终生效时间再调整合规方案"
+        "核查平台官方社区规则与近期治理公告，确认吃播内容边界",
+        "对现有账号内容做合规自查，避免宣扬暴饮暴食",
+        "准备内容转型方案，降低单一题材依赖"
       ],
       "tags": [
-        "印度",
-        "未成年人保护",
-        "算法监管",
-        "合规"
+        "内容治理",
+        "吃播",
+        "平台监管"
       ],
-      "trust": 50,
-      "opportunity": 35,
+      "trust": 60,
+      "opportunity": 30,
       "priority": 55,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "若通过，Meta、谷歌等需为印度未成年人重设计产品；出海企业需评估年龄验证与推荐算法合规成本。",
-        "riskNotes": "目前仅为指导方针草案并征求意见，非最终法规；IT之家转述路透社，未附官方原文，条款细节与生效时间待核实。"
-      }
-    },
-    {
-      "id": "446ec20471af",
-      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-      "publishedAt": "2026-12-20T10:44:11.000Z",
-      "summary": "美联社报道称美国在牛奶和牛肉中发现永久化学物质与污水污泥，并淡化风险；原文链接指向AP调查报道。",
-      "actionSteps": [
-        "阅读AP原文核实检测数据与涉及地区",
-        "查阅EPA与FDA关于PFAS及污水污泥施用的官方文件",
-        "评估食品检测、污泥处理与替代处置方案的市场需求"
-      ],
-      "tags": [
-        "PFAS",
-        "食品安全",
-        "污水污泥",
-        "监管"
-      ],
-      "trust": 45,
-      "opportunity": 55,
-      "priority": 55,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "涉及食品安全与PFAS污染，可能影响乳肉消费信心、农场污泥施用监管及食品检测需求；相关企业需关注合规与召回风险。",
-        "riskNotes": "仅有标题与链接，未见报道正文与官方检测数据；具体物质、浓度、地区与监管回应均需核对AP原文及EPA/FDA官方来源。"
+        "whyItMatters": "对内容创作者和MCN机构，吃播类内容面临平台治理收紧风险，需评估账号合规与内容转型；对普通用户，平台内容生态可能进一步规范。",
+        "riskNotes": "信息源自媒体转述，未见到平台官方公告或具体处罚依据，禁言原因与范围尚不明确；是否涉及反食品浪费相关规定需以官方通报为准。"
       }
     },
     {
@@ -945,67 +902,65 @@
       }
     },
     {
-      "id": "8105a706fb58",
-      "title": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
-      "category": "ai",
+      "id": "61433da3e1e9",
+      "title": "王自如披露“顺丰同城急送订单遭掉包”后续：物品已全部找回，事件最终以警方调查结论为准",
+      "category": "industry",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/824.htm",
-      "publishedAt": "2026-12-20T13:12:51.000Z",
-      "summary": "华硕董事长称物理AI是下一波重点，华硕将推人形机器人与AI智能体PC，并扩大ROG电竞品牌及商用PC布局。",
+      "link": "https://www.ithome.com/1/044/991.htm",
+      "publishedAt": "2026-12-21T04:57:10.000Z",
+      "summary": "王自如披露顺丰同城急送订单物品掉包事件后续：物品已全部找回，顺丰将向警方提交完整业务链路信息，最终以警方调查结论为准。",
       "actionSteps": [
-        "查阅华硕官方新闻稿或法说会资料核实机器人计划",
-        "跟踪AI PC与人形机器人供应链厂商的公开订单信息",
-        "评估自身业务与机器人零部件或AI PC生态的关联度"
+        "寄送贵重物品时选择保价并留存物品照片与交接记录",
+        "要求配送环节验货签收，保留订单与沟通凭证",
+        "关注警方调查结论，再评估是否调整物流合作方"
       ],
       "tags": [
-        "华硕",
-        "物理AI",
-        "人形机器人",
-        "AI PC"
+        "同城急送",
+        "物流安全",
+        "消费者权益"
       ],
       "trust": 55,
-      "opportunity": 60,
+      "opportunity": 30,
       "priority": 50,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "若落地，将带动人形机器人、AI PC相关供应链与就业需求；普通消费者可关注AI PC新品，企业可留意机器人零部件与代工机会。",
-        "riskNotes": "信息来自台媒转述的董事长表态，非华硕官方公告；人形机器人无时间表、量产规模与商业化路径，属战略意向，需以官方发布复核。"
+        "whyItMatters": "对使用同城急送寄送贵重物品的个人与企业，事件凸显保价、验货与留证的重要性；对物流行业，配送链路可追溯性成为信任关键。",
+        "riskNotes": "信息来自博主微博自述与IT之家转述，警方调查结论尚未公布，责任归属与事件性质未定；顺丰内部记录细节未公开，需以警方正式通报为准。"
       }
     },
     {
-      "id": "a9a8f0b66970",
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "id": "99b170705692",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://github.com/gianklug/esp-dect",
-      "publishedAt": "2026-12-20T02:43:03.000Z",
-      "summary": "开源项目ESP-DECT在5美元ESP32-S3上实现DECT基站，无需专用DECT芯片。",
+      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "publishedAt": "2026-12-21T03:14:44.000Z",
+      "summary": "据TBS News报道，孟加拉国多家银行因网络安全攻击风险暂停数字服务，Hacker News讨论热度较高。",
       "actionSteps": [
-        "阅读GitHub仓库文档与issue",
-        "评估DECT频段合规与认证要求",
-        "搭建原型测试通话质量与稳定性"
+        "查阅TBS原始报道，确认受影响银行与服务范围",
+        "评估自身在孟加拉的收款与结算通道，准备备用方案",
+        "关注当地央行与银行官方公告，核实恢复时间"
       ],
       "tags": [
-        "ESP32",
-        "DECT",
-        "开源硬件",
-        "物联网"
+        "网络安全",
+        "跨境支付",
+        "孟加拉银行"
       ],
-      "trust": 45,
-      "opportunity": 60,
+      "trust": 50,
+      "opportunity": 40,
       "priority": 50,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T05:04:17.962Z",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "降低DECT语音设备开发门槛，对物联网、无绳电话及低成本通信硬件开发者有探索价值。",
-        "riskNotes": "仅见GitHub链接与HN少量互动，项目成熟度、合规认证、实际性能与量产可行性均未验证。"
+        "whyItMatters": "对跨境支付、外贸企业和在孟加拉有业务的公司，银行数字服务中断可能影响结算与资金流转；对网络安全行业，区域性金融攻击风险值得关注。",
+        "riskNotes": "仅有新闻标题与链接，未核实具体银行名单、暂停范围与持续时间；攻击是否已发生或仅为预防性措施不明，需查阅原始报道与当地监管公告。"
       }
     },
     {
@@ -1040,35 +995,65 @@
       }
     },
     {
-      "id": "67e07eb00b90",
-      "title": "印度航空指控员工、经销商“组团”盗卖飞机零部件，损失约 2,500 万卢比",
-      "category": "industry",
+      "id": "c7fd2afd88a5",
+      "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
+      "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/833.htm",
-      "publishedAt": "2026-12-20T14:08:09.000Z",
-      "summary": "印度航空报案称现任及前任员工与经销商合谋盗卖德里仓库安全关键零部件，持续约一年，损失约2500万卢比。",
+      "link": "https://www.ithome.com/1/044/985.htm",
+      "publishedAt": "2026-12-21T04:08:39.000Z",
+      "summary": "两款PS1老游戏《Team Buddies》等悄然登陆Steam，商店页开发者与原开发商不符，玩家质疑有人用AI重编译制作。",
       "actionSteps": [
-        "关注印度民航监管机构后续调查与处罚公告",
-        "梳理航空零部件仓储与流转环节的合规审计要点",
-        "评估零部件溯源与安防技术方案的潜在需求"
+        "查看Steam商店页的开发者、发行商与版权声明信息",
+        "关注原版权方或平台是否发布授权说明",
+        "购买前查阅玩家评测，评估游戏质量与来源风险"
       ],
       "tags": [
-        "印度航空",
-        "零部件盗窃",
-        "航空安全",
-        "供应链合规"
+        "AI重编译",
+        "老游戏",
+        "版权争议"
       ],
-      "trust": 50,
+      "trust": 45,
       "opportunity": 35,
       "priority": 45,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "暴露航空维修供应链内控漏洞，可能引发监管审查与行业合规升级；航空零部件溯源、仓储安防与审计服务需求或上升。",
-        "riskNotes": "为印航单方报案指控，尚未经司法认定；损失金额与“危及航空安全”表述来自报案材料，需等待警方调查与官方结论。"
+        "whyItMatters": "对玩家，老游戏上架需警惕来源合法性与质量；对游戏行业，AI重编译与版权归属问题可能引发更多争议，影响老游戏发行合规。",
+        "riskNotes": "信息来自IT之家转述YouTube博主发现，AI重编译仅为玩家质疑，未获开发者或平台证实；原开发商与索尼是否授权不明，需以Steam页面与版权方声明为准。"
+      }
+    },
+    {
+      "id": "eac28c00f6ee",
+      "title": "OPPO 晕动舒缓白皮书发布：车内看屏易头晕，根源在于视觉与前庭系统的信号错位",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/044/980.htm",
+      "publishedAt": "2026-12-21T03:42:30.000Z",
+      "summary": "OPPO 联合上汽、浙大、同济发布晕动舒缓白皮书，指出车内看屏头晕源于视觉与前庭信号错位。",
+      "actionSteps": [
+        "获取白皮书原文核对机理与方案",
+        "关注搭载相关技术的车型或功能",
+        "在购车或产品选型时询问晕动缓解实测数据"
+      ],
+      "tags": [
+        "智能座舱",
+        "晕动症",
+        "白皮书"
+      ],
+      "trust": 55,
+      "opportunity": 50,
+      "priority": 45,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "车企与屏幕厂商可据此优化车内显示与晕动缓解功能；普通乘客可关注相关车型的舒适性设计。",
+        "riskNotes": "信息来自 IT 之家转述 OPPODAILY，未见白皮书原文；具体技术方案与效果数据需以官方发布为准。"
       }
     },
     {
@@ -1135,35 +1120,65 @@
       }
     },
     {
-      "id": "293a93e68933",
-      "title": "Block Anthropic traffic from your websites",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://github.com/LEXUGE/robotic",
-      "publishedAt": "2026-12-20T12:37:23.000Z",
-      "summary": "Hacker News热帖讨论通过GitHub项目阻止Anthropic爬虫访问网站，387赞、200评论，属技术社区话题。",
+      "id": "a70e50a04632",
+      "title": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
+      "category": "ai",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/044/992.htm",
+      "publishedAt": "2026-12-21T05:02:55.000Z",
+      "summary": "模组开发者宣布《荒野大镖客：救赎》高清重制Mod《Reality Redemption》4.3版完工，含4K材质、动态天气与AI新增剧情对话，称除非发现漏洞否则不再更新。",
       "actionSteps": [
-        "查看GitHub仓库说明与许可证评估可用性",
-        "在测试环境验证屏蔽规则对正常流量的影响",
-        "结合自身robots.txt与合规要求决定是否部署"
+        "查阅模组发布页与玩家实测反馈，确认兼容版本与安装要求",
+        "备份原版游戏存档后再安装，避免覆盖导致数据丢失",
+        "关注AI生成对话的版权与平台合规风险，谨慎二次分发"
       ],
       "tags": [
-        "AI爬虫",
-        "内容版权",
-        "网站运营",
-        "开源"
+        "游戏模组",
+        "AI内容",
+        "老游戏重制"
       ],
-      "trust": 35,
+      "trust": 55,
       "opportunity": 45,
       "priority": 40,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "对网站运营者和内容方，AI爬虫抓取影响流量与版权，屏蔽方案值得了解；对AI企业则涉及数据获取合规。",
-        "riskNotes": "仅为HN帖子与GitHub仓库链接，未核实项目有效性、是否违反服务条款或影响正常访问；无官方政策依据。"
+        "whyItMatters": "对玩家而言，这是老游戏免费画质与内容升级的案例，可关注兼容性与稳定性；对开发者，展示了AI辅助内容制作在模组领域的应用潜力。",
+        "riskNotes": "信息来自IT之家转述Reddit开发者自述，未核实实际画质、AI对话质量及版权合规性；AI生成剧情对话可能涉及原游戏版权与平台政策风险，需以实际体验和官方授权情况为准。"
+      }
+    },
+    {
+      "id": "b0f6d93e753f",
+      "title": "消息称高通第七代骁龙 8 超级至尊版放弃支持 LPDDR6，内存带宽退回两代前水平",
+      "category": "industry",
+      "source": "IT 之家",
+      "sourceFeed": "IT 之家",
+      "link": "https://www.ithome.com/1/044/987.htm",
+      "publishedAt": "2026-12-21T04:32:29.000Z",
+      "summary": "Notebookcheck 称高通第七代骁龙 8 超级至尊版放弃 LPDDR6，改用 64 位 LPDDR5X 内存接口。",
+      "actionSteps": [
+        "等待高通官方规格确认",
+        "对比同代竞品的内存带宽实测数据",
+        "购机决策以整机实测性能为准"
+      ],
+      "tags": [
+        "高通",
+        "骁龙",
+        "内存"
+      ],
+      "trust": 35,
+      "opportunity": 30,
+      "priority": 40,
+      "aiAnalysis": {
+        "version": 1,
+        "model": "deepseek-chat",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
+        "basis": "headline_and_feed_summary",
+        "whyItMatters": "若属实，旗舰手机内存带宽升级节奏可能放缓，影响厂商宣传与性能预期；消费者换机可关注实测而非规格。",
+        "riskNotes": "仅为 Notebookcheck 独家消息，高通未确认；芯片命名、规格与发布时间均需官方发布核实。"
       }
     },
     {
@@ -1198,35 +1213,34 @@
       }
     },
     {
-      "id": "20a592c5886a",
-      "title": "《生化奇兵》重制版游戏愿望单突破 100 万，2028 年初发售",
-      "category": "ai",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/826.htm",
-      "publishedAt": "2026-12-20T13:23:50.000Z",
-      "summary": "2K宣布《生化奇兵》重制版愿望单破100万，预计2028年初登陆Xbox Series X|S、PS5和PC，由Certain Affinity开发。",
+      "id": "21d801111d4f",
+      "title": "MIT IAP 2027",
+      "category": "opportunity",
+      "source": "Hacker News",
+      "sourceFeed": "Hacker News",
+      "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "publishedAt": "2026-12-21T02:36:01.000Z",
+      "summary": "MIT EECS 发布 IAP 2027 课程安排页面，Hacker News 社区转发讨论。",
       "actionSteps": [
-        "核对2K官方公告确认愿望单数据与发售窗口",
-        "关注后续实机演示与预购信息再评估热度",
-        "对相关IP周边或平台合作保持观察而非提前投入"
+        "访问 MIT EECS 官方 IAP 2027 页面",
+        "核对课程列表与报名截止时间",
+        "评估是否需提前联系授课教师"
       ],
       "tags": [
-        "游戏",
-        "IP",
-        "发行",
-        "消费"
+        "MIT",
+        "教育",
+        "课程"
       ],
-      "trust": 55,
-      "opportunity": 40,
+      "trust": 70,
+      "opportunity": 45,
       "priority": 35,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "对玩家是发售预期参考；对游戏发行、平台和周边企业，高愿望单量显示IP热度，但距发售尚远，商业转化不确定。",
-        "riskNotes": "信息来自IT之家转述2K公告，非官方一手页面；愿望单数不等于销量，2028年发售时间可能变动，摘要中另一作品信息被截断。"
+        "whyItMatters": "对计划参加 MIT 一月独立活动期课程的学生和研究者有参考价值，可提前了解选课与时间安排。",
+        "riskNotes": "仅链接到 MIT 官方页面，摘要无课程细节；具体课程、报名条件与时间需以官网为准。"
       }
     },
     {
@@ -1261,129 +1275,65 @@
       }
     },
     {
-      "id": "ee6314c5e43c",
-      "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+      "id": "5bb267326345",
+      "title": "一起盘算盘算，2026 到底哪家盘划算？",
       "category": "knowledge",
       "source": "少数派",
       "sourceFeed": "少数派",
-      "link": "https://sspai.com/post/99910",
-      "publishedAt": "2026-12-17T09:18:05.000Z",
-      "summary": "少数派整理iPhone隐私保护技巧，帮助用户更好地保护设备数据与隐私安全。",
+      "link": "https://sspai.com/post/121117",
+      "publishedAt": "2026-12-21T03:30:00.000Z",
+      "summary": "少数派文章对比2026年各平台消费性价比，讨论同样一元钱在不同平台的实际价值与玩法差异。",
       "actionSteps": [
-        "阅读全文筛选适用于当前iOS版本的设置",
-        "在个人设备上逐项检查隐私权限",
-        "将关键设置整理为团队设备安全清单"
+        "阅读全文，核对各平台价格与权益的测算依据",
+        "结合自身消费频次，列出常用平台的实际支出对比",
+        "关注平台规则变动，定期复核优惠是否仍有效"
       ],
       "tags": [
-        "iPhone",
-        "隐私保护",
-        "个人安全"
+        "消费对比",
+        "平台经济",
+        "性价比"
       ],
-      "trust": 50,
-      "opportunity": 25,
-      "priority": 35,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-17T15:06:05.561Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "普通用户可据此降低数据泄露与账号被盗风险，企业可参考用于员工设备安全指引。",
-        "riskNotes": "摘要未列出具体技巧，需查看全文；部分设置可能随iOS版本变化，应以苹果官方支持文档为准。"
-      }
-    },
-    {
-      "id": "42aece5a5a6c",
-      "title": "华擎推出全新 B760/B760M 主板：DDR4 内存、支持 PCIe 5.0 显卡",
-      "category": "industry",
-      "source": "IT 之家",
-      "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/832.htm",
-      "publishedAt": "2026-12-20T13:59:10.000Z",
-      "summary": "华擎在日本推出B760/B760M Pro RS/D4 Gen5 WiFi主板，保留DDR4插槽并支持PCIe 5.0显卡插槽。",
-      "actionSteps": [
-        "查阅华擎官网该型号的CPU支持列表与规格",
-        "确认日本售价及是否会在其他地区上市",
-        "对比DDR4与DDR5平台的整体升级成本"
-      ],
-      "tags": [
-        "华擎",
-        "B760主板",
-        "DDR4",
-        "PCIe 5.0"
-      ],
-      "trust": 60,
+      "trust": 40,
       "opportunity": 35,
       "priority": 30,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "为想沿用DDR4内存的装机用户提供升级路径，降低换平台成本；对主板与内存渠道商是存量市场机会。",
-        "riskNotes": "信息来自Notebookcheck转述，仅限日本市场；价格、CPU兼容列表与上市时间需以华擎官方页面核实。"
+        "whyItMatters": "对普通消费者，可参考平台间价格、权益与积分规则差异，优化日常消费选择；对企业，反映平台竞争与用户运营策略。",
+        "riskNotes": "仅有标题与导语，未见具体平台、数据与测算方法；性价比结论依赖个人消费场景，且平台规则可能随时调整，需以官方价格与条款为准。"
       }
     },
     {
-      "id": "fb54b814ab50",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "id": "56d175c4996f",
+      "title": "Anthropic designed Rattle to prevent ML research",
       "category": "opportunity",
       "source": "Hacker News",
       "sourceFeed": "Hacker News",
-      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "publishedAt": "2026-12-20T11:13:15.000Z",
-      "summary": "Hacker News热帖称Cloudflare屏蔽试图规避浏览器指纹识别的用户，200赞、125评论，属社区讨论。",
+      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "publishedAt": "2026-12-21T03:09:08.000Z",
+      "summary": "Hacker News 转载一条推文，称 Anthropic 设计 Rattle 以阻止机器学习研究；原文为社交媒体帖，无官方说明。",
       "actionSteps": [
-        "查找Cloudflare官方文档或声明核实相关策略",
-        "测试自身站点风控是否误伤隐私浏览器用户",
-        "评估反爬策略与用户隐私合规之间的平衡"
+        "查找 Anthropic 官方公告或文档核实 Rattle 用途",
+        "阅读 HN 讨论中的技术细节与反例",
+        "评估自身 ML 工作流是否依赖相关工具"
       ],
       "tags": [
-        "隐私",
-        "指纹识别",
-        "Cloudflare",
-        "风控"
+        "Anthropic",
+        "ML研究",
+        "社区传闻"
       ],
-      "trust": 30,
-      "opportunity": 30,
+      "trust": 25,
+      "opportunity": 20,
       "priority": 30,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "对隐私工具用户和网站运营者，反指纹与反爬虫的边界值得关注；企业需权衡风控与正常用户访问。",
-        "riskNotes": "帖子链接为图片，未核实具体机制、影响范围与Cloudflare官方说明；可能涉及个别案例，不能推断普遍政策。"
-      }
-    },
-    {
-      "id": "21c74e1c7af3",
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "publishedAt": "2026-12-20T03:36:13.000Z",
-      "summary": "Hacker News转载Chips and Cheese对AMD Venice SoC架构的技术分析文章，讨论其数据通道设计。",
-      "actionSteps": [
-        "阅读原文核对架构细节与数据来源",
-        "对照AMD官方路线图验证关键参数",
-        "跟踪后续评测与量产时间表"
-      ],
-      "tags": [
-        "AMD",
-        "芯片架构",
-        "技术分析"
-      ],
-      "trust": 50,
-      "opportunity": 35,
-      "priority": 30,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T05:04:17.962Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对芯片与服务器从业者而言，可了解AMD下一代SoC架构走向，但属技术解读而非产品发布。",
-        "riskNotes": "仅为第三方技术博客分析，非AMD官方规格，性能与量产信息需以官方文档核实。"
+        "whyItMatters": "若属实，可能影响使用 Anthropic 工具做 ML 研究的团队；目前仅社区讨论，难以据此判断实际限制范围。",
+        "riskNotes": "仅二手转述，未提供 Anthropic 官方声明或技术文档；标题措辞可能夸大，需核实 Rattle 的真实用途与限制。"
       }
     },
     {
@@ -1512,35 +1462,34 @@
       }
     },
     {
-      "id": "10ecccca803a",
-      "title": "银昕推出 4 口 USB-C 10Gbps 扩展卡 ECU08，可选支持 PD 3.0 版本",
+      "id": "e3f602de45b9",
+      "title": "2026 年度字词在京揭晓：国内字为“智”、国内词为“词元（Token）”",
       "category": "ai",
       "source": "IT 之家",
       "sourceFeed": "IT 之家",
-      "link": "https://www.ithome.com/1/044/819.htm",
-      "publishedAt": "2026-12-20T12:35:50.000Z",
-      "summary": "银昕推出PCIe扩展卡ECU08，基于ASM3142芯片提供4个USB-C 10Gbps接口，可选PD 3.0版本，不支持DP Alt。",
+      "link": "https://www.ithome.com/1/044/925.htm",
+      "publishedAt": "2026-12-21T03:01:18.000Z",
+      "summary": "“汉语盘点 2026”揭晓年度字词：国内字“智”、国内词“词元（Token）”，国际词为“人工智能治理”。",
       "actionSteps": [
-        "查阅银昕官网ECU08规格与PD功率参数",
-        "确认主板PCIe插槽与供电兼容性",
-        "对比同类USB-C扩展卡的价格与接口数量"
+        "关注“人工智能治理”相关官方政策动向",
+        "在企业传播中留意 Token 等术语的规范用法",
+        "将年度字词作为行业趋势的辅助参考而非依据"
       ],
       "tags": [
-        "银昕",
-        "USB-C扩展卡",
-        "PCIe",
-        "硬件"
+        "AI",
+        "年度字词",
+        "Token"
       ],
-      "trust": 60,
+      "trust": 65,
       "opportunity": 30,
       "priority": 25,
       "aiAnalysis": {
         "version": 1,
         "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
+        "analyzedAt": "2026-12-21T05:43:12.107Z",
         "basis": "headline_and_feed_summary",
-        "whyItMatters": "为需要多USB-C接口的台式机用户提供扩展方案；对接口芯片与扩展卡厂商是细分市场机会，但受众较窄。",
-        "riskNotes": "信息来自IT之家转述，未含价格、上市地区与PD功率规格；芯片配置与兼容性需以银昕官方规格页复核。"
+        "whyItMatters": "反映 AI 与 Token 概念已进入公共语汇，可作为观察 AI 产业热度与政策关注点的文化指标。",
+        "riskNotes": "据新华社报道，属年度评选结果而非政策文件；不构成任何产业或投资结论。"
       }
     },
     {
@@ -1573,38 +1522,6 @@
         "basis": "headline_and_feed_summary",
         "whyItMatters": "小屏手机爱好者可关注替代机型与外设生态，但属消费资讯。",
         "riskNotes": "会员文章，摘要不完整，未披露具体产品、价格与上市时间，需读全文核实。"
-      }
-    },
-    {
-      "id": "4bf78a3d9943",
-      "title": "40C3 – Schedule Calendar",
-      "category": "opportunity",
-      "source": "Hacker News",
-      "sourceFeed": "Hacker News",
-      "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "publishedAt": "2026-12-20T10:20:00.000Z",
-      "summary": "Hacker News分享40C3大会日程日历链接，指向CCC Congress 2026的Fahrplan日程页面。",
-      "actionSteps": [
-        "访问官方Fahrplan页面查看完整议程",
-        "筛选与自身业务相关的安全或隐私议题",
-        "确认参会方式与直播回放安排"
-      ],
-      "tags": [
-        "CCC",
-        "40C3",
-        "安全会议",
-        "日程"
-      ],
-      "trust": 40,
-      "opportunity": 25,
-      "priority": 20,
-      "aiAnalysis": {
-        "version": 1,
-        "model": "deepseek-chat",
-        "analyzedAt": "2026-12-20T14:34:55.674Z",
-        "basis": "headline_and_feed_summary",
-        "whyItMatters": "对关注安全、隐私与开源技术的从业者是获取议程与参会安排的入口，可提前规划议题与交流。",
-        "riskNotes": "仅有链接与标题，无议程内容与主办方确认信息；需访问官方fahrplan页面核实时间、议题与参会方式。"
       }
     },
     {
